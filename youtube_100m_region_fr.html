@@ -288,6 +288,11 @@ a:hover { text-decoration: underline; }
   align-items: center;
 }
 .jb-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 35px;
   background: #F6F2E9;
   color: #2B2520;
   border: 1px solid var(--border);
@@ -295,10 +300,16 @@ a:hover { text-decoration: underline; }
   padding: 8px 13px;
   font-size: 12px;
   font-weight: 700;
+  line-height: 1.2;
   cursor: pointer;
   user-select: none;
   touch-action: manipulation;
   transition: transform 0.06s, background 0.12s;
+}
+.jb-btn.icon-btn {
+  min-width: 40px;
+  padding: 8px 11px;
+  font-size: 14px;
 }
 .jb-btn:active { transform: scale(0.95); }
 .jb-btn:hover { border-color: var(--accent); background: #EAE3D6; }
@@ -624,7 +635,8 @@ tbody td {
   .jukebox-info { min-width: 0; }
   .jukebox-title { font-size: 13px; white-space: normal; }
   .jukebox-meta { font-size: 11px; margin-bottom: 6px; }
-  .jb-btn { padding: 7px 9px; font-size: 11px; }
+  .jb-btn { padding: 7px 9px; font-size: 11px; min-height: 31px; }
+  .jb-btn.icon-btn { min-width: 34px; padding: 7px 9px; font-size: 13px; }
   .site-footer { padding: 14px 12px 24px 12px; }
 }
 </style>
@@ -645,19 +657,18 @@ tbody td {
     </div>
     <div class="jukebox-info">
       <div class="jukebox-status-line">
-        <span class="ver-badge">v18</span>
         <span id="jbStateBadge" style="color:var(--green)">🎲 랜덤 첫 곡 준비 완료</span>
         <span>·</span>
         <span id="jbQueuePos">전체 208곡 목록</span>
       </div>
-      <div class="jukebox-title" id="jbTitle">[▶ 연속 재생 시작] 또는 [⏭ 다음 곡]을 누르면 현재 곡만 즉시 로드됩니다</div>
+      <div class="jukebox-title" id="jbTitle">[▶] 또는 [⏭ 다음 곡]을 누르면 현재 곡만 즉시 로드됩니다</div>
       <div class="jukebox-meta" id="jbMeta">💡 큰 화면으로 보면서 무한 랜덤 셔플을 유지하려면 새 탭 대신 아래 보라색 <strong>[⛶ 꽉 찬 전체화면]</strong> 또는 <strong>[📺 크게 보기]</strong>를 누르세요!</div>
       <div class="jukebox-controls">
-        <button class="jb-btn primary" id="jbStartBtn" onclick="startOrToggleJukebox()">▶ 연속 재생 시작</button>
+        <button class="jb-btn primary icon-btn" id="jbStartBtn" onclick="startOrToggleJukebox()" data-state="idle" aria-label="연속 재생 시작" title="연속 재생 시작"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg></button>
         <button class="jb-btn" onclick="playPrevTrack()">⏮ 이전 곡</button>
         <button class="jb-btn" onclick="playNextTrack(false)">⏭ 다음 곡</button>
         <button class="jb-btn active-mode" id="jbDeckBtn" onclick="toggleDeckShuffle()" title="중복 없이 카드를 한 장씩 뽑고 진행 위치를 브라우저에 자동 저장합니다">🃏 피셔 덱 셔플: 켜짐</button>
-        <button class="jb-btn" id="jbDiceBtn" onclick="toggleDiceShuffle()" title="저장 없이 매 곡마다 주사위를 새로 던져 완전 무작위로 뽑습니다">🎲 주사위 랜덤(무저장): 꺼짐</button>
+        <button class="jb-btn icon-btn" id="jbDiceBtn" onclick="toggleDiceShuffle()" aria-pressed="false" aria-label="주사위 랜덤(무저장): 꺼짐" title="주사위 랜덤(무저장): 꺼짐 — 저장 없이 매 곡마다 주사위를 새로 던져 완전 무작위로 뽑습니다">🎲</button>
         <button class="jb-btn" id="jbReshuffleBtn" onclick="reshuffleNewDeck(true)" title="피셔 덱 카드를 처음부터 새로 섞고 진행 기록을 1번 카드로 초기화합니다">🔄 새 덱 섞기</button>
         <button class="jb-btn screen-btn" id="jbFullscreenBtn" onclick="toggleFullscreenMode()">⛶ 꽉 찬 전체화면 (연속재생 유지)</button>
         <button class="jb-btn screen-btn" id="jbTheaterBtn" onclick="toggleTheaterMode()">📺 크게 보기 (극장 모드)</button>
@@ -902,9 +913,12 @@ function buildEmbedUrl(vid, autoplay) {
 function updateNowPlayingUI(r, titlePrefix) {
   if (!r) return;
   const pfx = titlePrefix || '';
+  const channelHtml = r[4]
+    ? `<a href="https://www.youtube.com/channel/${encodeURIComponent(r[4])}" target="_blank" rel="noopener noreferrer" style="color:#1D4ED8;font-weight:700;">${esc(r[3])}</a>`
+    : `<strong style="color:#1D4ED8">${esc(r[3])}</strong>`;
   document.getElementById('jbTitle').textContent = `${pfx}#${nf.format(r[0])} ${r[2]}`;
   document.getElementById('jbMeta').innerHTML =
-    `채널: <strong style="color:#fff">${esc(r[3])}</strong> · 조회수: <strong style="color:var(--green)">${nf.format(r[5])} (${fmtKorEok(r[5])})</strong> · 게시일: ${r[8]} · 길이: ${fmtDur(r[9])} · ` +
+    `채널: ${channelHtml} · 조회수: <strong style="color:var(--green)">${nf.format(r[5])} (${fmtKorEok(r[5])})</strong> · 게시일: ${r[8]} · 길이: ${fmtDur(r[9])} · ` +
     `<a href="https://www.youtube.com/watch?v=${r[1]}" target="_blank" rel="noopener noreferrer">↗ YouTube 원곡 보기</a> · ` +
     `<a href="#" onclick="openYouTubeQueueStartingAt('${r[1]}'); return false;">↗ 유튜브 50곡 대기열 열기</a>`;
   document.getElementById('jbQueuePos').textContent = formatQueueStatusText();
@@ -967,6 +981,30 @@ function reshuffleNewDeck(autoPlayNow) {
   badge.style.color = 'var(--green)';
 }
 
+const JB_ICON_PLAY = '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>';
+const JB_ICON_PAUSE = '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>';
+
+function setStartBtnState(mode) {
+  const btn = document.getElementById('jbStartBtn');
+  if (!btn) return;
+  if (mode === 'playing') {
+    btn.innerHTML = JB_ICON_PAUSE;
+    btn.dataset.state = 'playing';
+    btn.setAttribute('aria-label', '일시정지');
+    btn.title = '일시정지';
+  } else if (mode === 'paused') {
+    btn.innerHTML = JB_ICON_PLAY;
+    btn.dataset.state = 'paused';
+    btn.setAttribute('aria-label', '계속 재생');
+    btn.title = '계속 재생';
+  } else {
+    btn.innerHTML = JB_ICON_PLAY;
+    btn.dataset.state = 'idle';
+    btn.setAttribute('aria-label', '연속 재생 시작');
+    btn.title = '연속 재생 시작';
+  }
+}
+
 function formatQueueStatusText() {
   const total = currentFiltered.length;
   if (!total) return '목록 0곡';
@@ -974,10 +1012,10 @@ function formatQueueStatusText() {
     const pos = isFilterActive ? filterDeckPos : mainDeckPos;
     const remain = Math.max(0, total - pos - 1);
     const saveTag = (!isFilterActive && restoredFromStorage) ? ' · 💾 이어듣기' : ' · 💾 자동저장';
-    return `🃏 피셔 덱 ${nf.format(pos + 1)} / ${nf.format(total)}번째 (남은 ${nf.format(remain)}곡${saveTag} · 1곡 순차 로드)`;
+    return `🃏 ${nf.format(pos + 1)} / ${nf.format(total)}번째 (남은 ${nf.format(remain)}곡${saveTag} · 1곡 순차 로드)`;
   }
   if (shuffleMode === 'dice') {
-    return `🎲 주사위 랜덤(무저장) · 전체 ${nf.format(total)}곡 무작위 추첨 · 1곡 순차 로드`;
+    return `🎲 전체 ${nf.format(total)}곡 무작위 추첨 · 1곡 순차 로드`;
   }
   return `순차 ${nf.format(Math.max(1, currentIndex + 1))} / ${nf.format(total)}번째 곡 · 1곡 순차 로드`;
 }
@@ -1001,7 +1039,7 @@ function cueInitialDeckTrack(shouldAutoPlay) {
     document.getElementById('jbTitle').textContent = '재생 가능한 영상이 없습니다 (0곡)';
     document.getElementById('jbMeta').textContent = '선택한 조건에 해당하는 영상이 없습니다.';
     document.getElementById('jbStateBadge').textContent = '목록 비어 있음 (0곡)';
-    document.getElementById('jbStartBtn').textContent = '▶ 연속 재생 시작';
+    setStartBtnState('idle');
     return '';
   }
   const panel = document.querySelector('.jukebox-panel');
@@ -1027,10 +1065,10 @@ function cueInitialDeckTrack(shouldAutoPlay) {
   if (restoredFromStorage && mainDeckPos > 0) {
     badge.textContent = `💾 이전 종료 위치(${nf.format(mainDeckPos + 1)}번째 카드) 복원 완료 · 1곡 순차 로드`;
   } else {
-    badge.textContent = '🃏 피셔-예이츠 덱 준비 완료 ([▶ 연속 재생 시작]을 누르세요)';
+    badge.textContent = '🃏 피셔-예이츠 덱 준비 완료 ([▶] 버튼을 누르세요)';
   }
   badge.style.color = 'var(--green)';
-  document.getElementById('jbStartBtn').textContent = '▶ 연속 재생 시작';
+  setStartBtnState('idle');
   hasStartedPlayback = false;
 
   if (ytPlayerReady && ytPlayer && typeof ytPlayer.cueVideoById === 'function') {
@@ -1119,7 +1157,7 @@ function onPlayerReady() {
       try { ytPlayer.playVideo(); } catch (e) {}
     }
   } else if (badge && !hasStartedPlayback) {
-    badge.textContent = '✅ YouTube 공식 플레이어 준비 완료 ([▶ 연속 재생 시작]을 누르세요)';
+    badge.textContent = '✅ YouTube 공식 플레이어 준비 완료 ([▶] 버튼을 누르세요)';
     badge.style.color = 'var(--green)';
   }
 }
@@ -1135,12 +1173,12 @@ function handleStateCode(stateCode) {
     consecutiveErrors = 0;
     badge.textContent = '▶ 공식 플레이어 재생 중';
     badge.style.color = 'var(--green)';
-    startBtn.textContent = '⏸ 일시정지';
+    setStartBtnState('playing');
     updateMediaSessionState('playing');
   } else if (stateCode === 2) { // PAUSED
     badge.textContent = '⏸ 일시정지됨';
     badge.style.color = 'var(--gold)';
-    startBtn.textContent = '▶ 계속 재생';
+    setStartBtnState('paused');
     updateMediaSessionState('paused');
   } else if (stateCode === 3) { // BUFFERING
     badge.textContent = '⏳ 불러오는 중...';
@@ -1241,7 +1279,7 @@ function playTrackAtIndex(idx) {
   const badge = document.getElementById('jbStateBadge');
   badge.textContent = '⏳ 곡 불러오는 중...';
   badge.style.color = 'var(--accent)';
-  document.getElementById('jbStartBtn').textContent = '⏸ 일시정지';
+  setStartBtnState('playing');
   updateNowPlayingUI(r, '');
 
   loadSingleVideoIntoPlayer(currentVideoId, true);
@@ -1307,7 +1345,7 @@ function startOrToggleJukebox() {
     }
   } else {
     const startBtn = document.getElementById('jbStartBtn');
-    if (startBtn.textContent.includes('일시정지')) {
+    if (startBtn.dataset.state === 'playing') {
       sendIframeCommand('pauseVideo');
       handleStateCode(2);
     } else {
@@ -1395,8 +1433,13 @@ function syncShuffleModeButtons() {
   deckBtn.textContent = isDeck ? '🃏 피셔 덱 셔플: 켜짐' : '🃏 피셔 덱 셔플: 꺼짐';
   deckBtn.classList.toggle('active-mode', isDeck);
 
-  diceBtn.textContent = isDice ? '🎲 주사위 랜덤(무저장): 켜짐' : '🎲 주사위 랜덤(무저장): 꺼짐';
+  diceBtn.textContent = '🎲';
   diceBtn.classList.toggle('active-mode', isDice);
+  diceBtn.setAttribute('aria-pressed', isDice ? 'true' : 'false');
+  diceBtn.setAttribute('aria-label', isDice ? '주사위 랜덤(무저장): 켜짐' : '주사위 랜덤(무저장): 꺼짐');
+  diceBtn.title = isDice
+    ? '주사위 랜덤(무저장): 켜짐 — 저장 없이 매 곡마다 주사위를 새로 던져 완전 무작위로 뽑습니다'
+    : '주사위 랜덤(무저장): 꺼짐 — 저장 없이 매 곡마다 주사위를 새로 던져 완전 무작위로 뽑습니다';
 
   if (reshuffleBtn) {
     reshuffleBtn.style.opacity = isDeck ? '1' : '0.55';

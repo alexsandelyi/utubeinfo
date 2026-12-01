@@ -288,6 +288,11 @@ a:hover { text-decoration: underline; }
   align-items: center;
 }
 .jb-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 35px;
   background: #F6F2E9;
   color: #2B2520;
   border: 1px solid var(--border);
@@ -295,10 +300,16 @@ a:hover { text-decoration: underline; }
   padding: 8px 13px;
   font-size: 12px;
   font-weight: 700;
+  line-height: 1.2;
   cursor: pointer;
   user-select: none;
   touch-action: manipulation;
   transition: transform 0.06s, background 0.12s;
+}
+.jb-btn.icon-btn {
+  min-width: 40px;
+  padding: 8px 11px;
+  font-size: 14px;
 }
 .jb-btn:active { transform: scale(0.95); }
 .jb-btn:hover { border-color: var(--accent); background: #EAE3D6; }
@@ -624,7 +635,8 @@ tbody td {
   .jukebox-info { min-width: 0; }
   .jukebox-title { font-size: 13px; white-space: normal; }
   .jukebox-meta { font-size: 11px; margin-bottom: 6px; }
-  .jb-btn { padding: 7px 9px; font-size: 11px; }
+  .jb-btn { padding: 7px 9px; font-size: 11px; min-height: 31px; }
+  .jb-btn.icon-btn { min-width: 34px; padding: 7px 9px; font-size: 13px; }
   .site-footer { padding: 14px 12px 24px 12px; }
 }
 </style>
