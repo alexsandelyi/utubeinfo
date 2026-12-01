@@ -1,0 +1,1844 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🇸🇦 아랍어/중동 공식 뮤직비디오 1억 뷰+</title>
+<style>
+:root {
+  --bg: #F4EFE4;
+  --panel: #FCFAF6;
+  --panel-hover: #F1ECE1;
+  --border: #D8CFC0;
+  --text: #2B2520;
+  --muted: #635B53;
+  --accent: #8B5E34;
+  --green: #15803D;
+  --gold: #B45309;
+  --rose: #C83226;
+  --purple: #6D28D9;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Malgun Gothic', sans-serif;
+  background-color: var(--bg);
+  background-image: url("hanji.jpg?v=18");
+  background-repeat: repeat;
+  background-size: 900px 900px;
+  color: var(--text);
+  line-height: 1.45;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.top-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(244, 239, 228, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  padding: 8px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.nav-row {
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.nav-row-regions {
+  padding-top: 6px;
+  padding-bottom: 4px;
+  border-top: 1px solid rgba(216, 207, 192, 0.75);
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(139, 94, 52, 0.35) transparent;
+}
+.nav-row-regions > * {
+  flex-shrink: 0;
+}
+.nav-row-regions::-webkit-scrollbar { height: 5px; }
+.nav-row-regions::-webkit-scrollbar-thumb {
+  background: rgba(139, 94, 52, 0.35);
+  border-radius: 999px;
+}
+.top-nav .brand {
+  font-weight: 800;
+  color: #0E0C0B;
+  margin-right: 10px;
+  font-size: 14px;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.ver-badge {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  background: #EAE3D6;
+  border: 1px solid var(--border);
+  color: #3B342F;
+  vertical-align: middle;
+}
+.nav-group-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-right: 4px;
+  white-space: nowrap;
+}
+.nav-link {
+  padding: 5px 11px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+.nav-link:hover { color: #0E0C0B; border-color: var(--accent); text-decoration: none; }
+.nav-link.active {
+  background: #EAE3D6;
+  color: #0E0C0B;
+  border-color: var(--accent);
+}
+.nav-row-sources .nav-link,
+.nav-row-periods .nav-link {
+  border-radius: 999px;
+}
+.nav-row-sources .nav-link.active,
+.nav-row-periods .nav-link.active {
+  background: var(--panel);
+  color: #0E0C0B;
+  border-color: var(--accent);
+}
+.nav-link.reg-ko:hover, .nav-link.reg-ko.active { border-color: var(--accent); }
+.nav-link.reg-ko.active { background: #EAE3D6; color: #0E0C0B; }
+.nav-link.reg-en:hover, .nav-link.reg-en.active { border-color: var(--accent); }
+.nav-link.reg-en.active { background: #EAE3D6; color: #0E0C0B; }
+.nav-link.reg-ja:hover, .nav-link.reg-ja.active { border-color: var(--accent); }
+.nav-link.reg-ja.active { background: #EAE3D6; color: #0E0C0B; }
+.nav-link.reg-es:hover, .nav-link.reg-es.active { border-color: var(--accent); }
+.nav-link.reg-es.active { background: #EAE3D6; color: #0E0C0B; }
+.nav-link.reg-other:hover, .nav-link.reg-other.active { border-color: var(--accent); }
+.nav-link.reg-other.active { background: #EAE3D6; color: #0E0C0B; }
+.nav-row-regions .nav-link:hover,
+.nav-row-regions .nav-link.active {
+  background: #EAE3D6;
+  color: #0E0C0B;
+  border-color: var(--accent);
+}
+
+.container {
+  max-width: 1680px;
+  margin: 0 auto;
+  padding: 18px 20px;
+}
+.page-header h1 {
+  margin: 0 0 6px 0;
+  font-size: 23px;
+}
+.page-header p {
+  margin: 0 0 16px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.stat-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.stat-card .label { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+.stat-card .value { font-size: 22px; font-weight: 800; color: #0E0C0B; }
+.stat-card .sub { font-size: 12px; color: var(--green); margin-top: 2px; }
+
+/* Jukebox Sticky Player Panel - isolated layout containment for 0ms button response */
+.jukebox-panel {
+  position: sticky;
+  top: 84px;
+  z-index: 95;
+  contain: layout style;
+  background: rgba(252, 250, 246, 0.96);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 24px rgba(59, 52, 47, 0.09);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+.jukebox-video-box {
+  width: 400px;
+  height: 225px;
+  min-width: 200px;
+  min-height: 200px;
+  background: #000;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+}
+.jukebox-video-box iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.jukebox-panel.theater-mode {
+  position: relative;
+  top: 0;
+  flex-direction: column;
+  align-items: stretch;
+}
+.jukebox-panel.theater-mode .jukebox-video-box {
+  width: 100%;
+  height: min(68vh, 660px);
+}
+.jukebox-panel.fullscreen-mode {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 99999 !important;
+  width: 100vw !important;
+  height: 100dvh !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  border: none !important;
+  background: #000 !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: space-between !important;
+  padding: 8px 12px !important;
+  gap: 8px !important;
+}
+.jukebox-panel.fullscreen-mode .jukebox-video-box {
+  width: 100% !important;
+  flex: 1 1 auto !important;
+  height: calc(100dvh - 125px) !important;
+  border: none !important;
+  border-radius: 6px !important;
+}
+.jukebox-panel.fullscreen-mode .jukebox-info {
+  flex: 0 0 auto !important;
+  background: rgba(15, 23, 42, 0.92);
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+.jukebox-panel.fullscreen-mode .jukebox-meta {
+  display: none;
+}
+
+.jukebox-info {
+  flex: 1;
+  min-width: 260px;
+}
+.jukebox-status-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.jukebox-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: #0E0C0B;
+  margin: 0 0 4px 0;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.jukebox-meta {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.jukebox-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-items: center;
+}
+.jb-btn {
+  background: #F6F2E9;
+  color: #2B2520;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 13px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+  touch-action: manipulation;
+  transition: transform 0.06s, background 0.12s;
+}
+.jb-btn:active { transform: scale(0.95); }
+.jb-btn:hover { border-color: var(--accent); background: #EAE3D6; }
+.jb-btn.primary { background: #8B5E34; border-color: #6F4926; color: #fff; }
+.jb-btn.primary:hover { background: #6F4926; }
+.jb-btn.active-mode { background: rgba(21, 128, 61, 0.12); border-color: var(--green); color: var(--green); }
+.jb-btn.screen-btn { background: #F6F2E9; border-color: var(--border); color: #3B342F; }
+.jb-btn.screen-btn.active-mode { background: #3B342F; border-color: #2B2520; color: #fff; }
+.jukebox-panel.fullscreen-mode .jukebox-title { color: #fff; }
+.file-warn {
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: rgba(180, 83, 9, 0.12);
+  border: 1px solid rgba(180, 83, 9, 0.35);
+  color: #92400E;
+  font-size: 12px;
+  display: none;
+}
+.jb-error-notice {
+  margin-top: 8px;
+  padding: 7px 10px;
+  border-radius: 6px;
+  background: rgba(200, 50, 38, 0.1);
+  border: 1px solid rgba(200, 50, 38, 0.35);
+  color: #991B1B;
+  font-size: 12px;
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.jb-error-notice a {
+  color: var(--accent);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.jb-notice-close {
+  background: transparent;
+  border: 1px solid rgba(200, 50, 38, 0.45);
+  color: #991B1B;
+  border-radius: 4px;
+  padding: 2px 7px;
+  font-size: 11px;
+  cursor: pointer;
+}
+.jb-notice-close:hover { background: rgba(200, 50, 38, 0.15); color: #7F1D1D; }
+.site-footer {
+  max-width: 1680px;
+  margin: 28px auto 0 auto;
+  padding: 18px 20px 28px 20px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+.site-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.site-footer-links a {
+  color: var(--accent);
+  font-weight: 600;
+}
+.site-footer p {
+  margin: 4px 0;
+}
+
+.toolbar {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.toolbar input[type="search"], .toolbar select {
+  background: #F6F2E9;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 13px;
+}
+.toolbar input[type="search"] { min-width: 240px; flex: 1; }
+.btn {
+  background: #F6F2E9;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 7px 11px;
+  font-size: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  touch-action: manipulation;
+}
+.btn:hover { border-color: var(--accent); color: #0E0C0B; background: #EAE3D6; }
+.btn.active { background: #8B5E34; border-color: #6F4926; color: #fff; }
+.status-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.table-wrap {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+thead th {
+  position: sticky;
+  top: 0;
+  background: #EFE9DC;
+  color: var(--muted);
+  text-align: left;
+  padding: 10px 10px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+  font-weight: 700;
+}
+thead th.num, tbody td.num { text-align: right; font-variant-numeric: tabular-nums; }
+thead th.sortable {
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.12s, background 0.12s;
+}
+thead th.sortable:hover {
+  color: #0E0C0B;
+  background: #E5DDD0;
+}
+thead th.sortable.sort-active {
+  color: var(--accent);
+}
+.sort-arrow {
+  display: inline-block;
+  margin-left: 4px;
+  font-size: 10px;
+  opacity: 0.45;
+}
+thead th.sortable.sort-active .sort-arrow {
+  opacity: 1;
+  color: var(--accent);
+}
+tbody tr {
+  border-bottom: 1px solid #EAE3D6;
+}
+tbody tr:hover { background: var(--panel-hover); }
+tbody tr.now-playing {
+  background: rgba(139, 94, 52, 0.14) !important;
+  outline: 1px solid var(--accent);
+}
+tbody td {
+  padding: 8px 10px;
+  vertical-align: middle;
+}
+.rank-cell { font-weight: 700; color: var(--muted); width: 58px; }
+.vid-code {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12px;
+  color: var(--accent);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.play-inline-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  height: 27px;
+  background: #8B5E34;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 0 9px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-right: 6px;
+  touch-action: manipulation;
+}
+.play-inline-btn:hover { background: #6F4926; color: #fff; }
+.yt-open-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  width: 28px;
+  height: 27px;
+  border-radius: 5px;
+  background: #F6F2E9;
+  border: 1px solid var(--border);
+  color: #3B342F;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background 0.12s, color 0.12s, border-color 0.12s;
+}
+.yt-open-btn:hover {
+  background: #8B5E34;
+  border-color: #6F4926;
+  color: #fff;
+  text-decoration: none;
+}
+.thumb-img {
+  width: 72px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+  background: #EAE3D6;
+}
+.title-main { font-weight: 600; color: #0E0C0B; word-break: break-word; cursor: pointer; }
+.title-main:hover { color: var(--accent); }
+.views-strong { font-weight: 800; color: var(--green); white-space: nowrap; }
+.views-billion { font-weight: 800; color: var(--gold); white-space: nowrap; }
+.kor-unit { display: block; font-size: 11px; color: var(--muted); font-weight: 400; }
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.b-official_mv { background: rgba(21, 128, 61, 0.12); color: #166534; }
+.b-lyric_or_audio { background: rgba(3, 105, 161, 0.12); color: #075985; }
+.b-live_stage { background: rgba(109, 40, 217, 0.12); color: #5B21B6; }
+.b-art_track_audio { background: rgba(99, 91, 83, 0.14); color: #3B342F; }
+.b-performance_or_dance { background: rgba(180, 83, 9, 0.14); color: #92400E; }
+.b-shorts { background: rgba(200, 50, 38, 0.12); color: #991B1B; }
+.b-non_music { background: rgba(194, 65, 12, 0.14); color: #9A3412; }
+.b-active { background: rgba(21, 128, 61, 0.12); color: #166534; }
+.b-unavailable { background: rgba(200, 50, 38, 0.12); color: #991B1B; }
+.b-reg-ko { background: rgba(167, 139, 250, 0.18); color: #c4b5fd; }
+.b-reg-en { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; }
+.b-reg-ja { background: rgba(251, 113, 133, 0.18); color: #fda4af; }
+.b-reg-es { background: rgba(251, 191, 36, 0.18); color: #fde68a; }
+.b-reg-other { background: rgba(52, 211, 153, 0.16); color: #6ee7b7; }
+
+.src-link-btn {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  color: #7dd3fc;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.src-link-btn:hover {
+  background: #0284c7;
+  color: #fff;
+  text-decoration: none;
+}
+.load-more-bar {
+  text-align: center;
+  padding: 16px;
+  background: var(--panel);
+  border-top: 1px solid var(--border);
+}
+.schema-box {
+  background: #0b1120;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12px;
+  color: #93c5fd;
+  white-space: pre-wrap;
+  margin-bottom: 14px;
+}
+@media (max-width: 768px) {
+  .top-nav { padding: 6px 0; gap: 5px; }
+  .nav-row {
+    padding: 0 10px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .top-nav .brand, .nav-link, .nav-group-label { flex-shrink: 0; }
+  .container { padding: 10px; }
+  .jukebox-panel {
+    position: relative;
+    top: 0;
+    padding: 10px;
+    gap: 10px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .jukebox-video-box {
+    width: 100%;
+    max-width: 400px;
+    height: 225px;
+    min-width: 200px;
+    min-height: 200px;
+    margin: 0 auto;
+  }
+  .jukebox-panel.theater-mode .jukebox-video-box {
+    width: 100%;
+    max-width: none;
+    height: 260px;
+    min-height: 200px;
+  }
+  .jukebox-info { min-width: 0; }
+  .jukebox-title { font-size: 13px; white-space: normal; }
+  .jukebox-meta { font-size: 11px; margin-bottom: 6px; }
+  .jb-btn { padding: 7px 9px; font-size: 11px; }
+  .site-footer { padding: 14px 12px 24px 12px; }
+}
+</style>
+</head>
+<body>
+<nav class="top-nav"><div class="nav-row nav-row-periods"><span class="brand">YouTube 100M+ Census <span class="ver-badge">v18</span></span><a class="nav-link active" href="index.html?v=18">~ 2026/11</a><a class="nav-link" href="index.html?v=18#period=post">2026/11 ~ 2027/12</a></div><div class="nav-row nav-row-sources"><a class="nav-link" href="index.html?v=18">공식 MV (<span id="nav-cnt-official">10,054</span>)</a><a class="nav-link" href="youtube_100m_non_official_mv.html?v=18">공식 MV 외 (<span id="nav-cnt-non-official">1,686</span>)</a></div><div class="nav-row nav-row-regions"><a class="nav-link" href="index.html?v=18#tab=all">🌐 전체 (10,054)</a><a class="nav-link reg-ko" href="youtube_100m_region_ko.html?v=18">🇰🇷 한국어권 (388)</a><a class="nav-link reg-en" href="youtube_100m_region_en.html?v=18">🇺🇸 영어권 (4,198)</a><a class="nav-link reg-ja" href="youtube_100m_region_ja.html?v=18">🇯🇵 일본어권 (128)</a><a class="nav-link reg-es" href="youtube_100m_region_es.html?v=18">🇪🇸 스페인어권 (2,206)</a><a class="nav-link reg-other" href="youtube_100m_region_other.html?v=18">🌍 기타권 (3,134)</a></div></nav>
+<div class="container">
+  <div class="page-header">
+    <h1>🇸🇦 아랍어/중동 공식 뮤직비디오 1억 뷰+</h1>
+    <p>🇸🇦 아랍어/중동 언어권 순수 공식 MV 전체 목록 (159곡) — <strong>총 159개 전량 내장 · 초고속 즉시 반응 주크박스</strong></p>
+  </div>
+
+  
+  <!-- Built-in YouTube IFrame Player API Jukebox (Single-Track Sequential Load) -->
+  <div class="jukebox-panel" id="jukeboxPanel">
+    <div class="jukebox-video-box" id="jbVideoBox">
+      <iframe id="ytPlayerContainer" width="100%" height="100%" src="about:blank" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div class="jukebox-info">
+      <div class="jukebox-status-line">
+        <span class="ver-badge">v18</span>
+        <span id="jbStateBadge" style="color:var(--green)">🎲 랜덤 첫 곡 준비 완료</span>
+        <span>·</span>
+        <span id="jbQueuePos">전체 159곡 목록</span>
+      </div>
+      <div class="jukebox-title" id="jbTitle">[▶ 연속 재생 시작] 또는 [⏭ 다음 곡]을 누르면 현재 곡만 즉시 로드됩니다</div>
+      <div class="jukebox-meta" id="jbMeta">💡 큰 화면으로 보면서 무한 랜덤 셔플을 유지하려면 새 탭 대신 아래 보라색 <strong>[⛶ 꽉 찬 전체화면]</strong> 또는 <strong>[📺 크게 보기]</strong>를 누르세요!</div>
+      <div class="jukebox-controls">
+        <button class="jb-btn primary" id="jbStartBtn" onclick="startOrToggleJukebox()">▶ 연속 재생 시작</button>
+        <button class="jb-btn" onclick="playPrevTrack()">⏮ 이전 곡</button>
+        <button class="jb-btn" onclick="playNextTrack(false)">⏭ 다음 곡</button>
+        <button class="jb-btn active-mode" id="jbDeckBtn" onclick="toggleDeckShuffle()" title="중복 없이 카드를 한 장씩 뽑고 진행 위치를 브라우저에 자동 저장합니다">🃏 피셔 덱 셔플: 켜짐</button>
+        <button class="jb-btn" id="jbDiceBtn" onclick="toggleDiceShuffle()" title="저장 없이 매 곡마다 주사위를 새로 던져 완전 무작위로 뽑습니다">🎲 주사위 랜덤(무저장): 꺼짐</button>
+        <button class="jb-btn" id="jbReshuffleBtn" onclick="reshuffleNewDeck(true)" title="피셔 덱 카드를 처음부터 새로 섞고 진행 기록을 1번 카드로 초기화합니다">🔄 새 덱 섞기</button>
+        <button class="jb-btn screen-btn" id="jbFullscreenBtn" onclick="toggleFullscreenMode()">⛶ 꽉 찬 전체화면 (연속재생 유지)</button>
+        <button class="jb-btn screen-btn" id="jbTheaterBtn" onclick="toggleTheaterMode()">📺 크게 보기 (극장 모드)</button>
+        <button class="jb-btn" onclick="scrollToCurrentPlaying()">🎯 현재 곡 위치</button>
+        <button class="jb-btn" onclick="openYouTube50Queue()" title="현재 모드 기준으로 50곡을 묶어 유튜브 새 탭/앱 연속 재생목록으로 엽니다">📱 유튜브 앱 50곡 연속 열기 ↗</button>
+      </div>
+      <div class="jb-error-notice" id="jbErrorNotice">
+        <span id="jbErrorNoticeText"></span>
+        <button class="jb-notice-close" onclick="dismissErrorNotice()">✕ 닫기</button>
+      </div>
+      <div class="file-warn" id="fileProtocolWarn">
+        💡 <strong>안내:</strong> 탐색기에서 <code>file://</code>로 직접 열면 VEVO 등 일부 공식 뮤직비디오가 보안 정책(오류 153)으로 차단될 수 있습니다. 웹 주소(<code>https://ilbbang.com/utubeinfo/</code>) 또는 폴더 안의 <strong><code>play_jukebox.bat</code></strong>로 여시면 정상 재생됩니다!
+      </div>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <input type="search" id="searchInput" placeholder="제목, 채널명, Video ID 검색 (159곡 전체에서 0.01초 즉시 검색)...">
+    
+    
+    <select id="tierFilter">
+      <option value="0">전체 조회수 (1억+)</option>
+      <option value="1000000000">10억 뷰 이상만</option>
+      <option value="500000000">5억 뷰 이상만</option>
+      <option value="300000000">3억 뷰 이상만</option>
+      <option value="200000000">2억 뷰 이상만</option>
+    </select>
+    <select id="sortSelect">
+      <option value="views_desc">조회수 높은순</option>
+      <option value="views_asc">조회수 낮은순</option>
+      <option value="likes_desc">좋아요 많은순</option>
+      <option value="likes_asc">좋아요 적은순</option>
+      <option value="comments_desc">댓글 많은순</option>
+      <option value="comments_asc">댓글 적은순</option>
+      <option value="pub_desc">최신 게시일순</option>
+      <option value="pub_asc">오래된 게시일순</option>
+      <option value="dur_desc">길이 긴순</option>
+      <option value="dur_asc">길이 짧은순</option>
+      <option value="seed_desc">시드 조회수 높은순</option>
+      <option value="seed_asc">시드 조회수 낮은순</option>
+    </select>
+    <label class="btn" style="display:inline-flex;align-items:center;gap:6px;">
+      <input type="checkbox" id="thumbToggle"> 썸네일 표시
+    </label>
+    <button class="btn" onclick="renderAllRemainingRows()">📋 표 전체 159행 한 번에 다 펼치기</button>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th class="num">순위</th>
+          <th id="thumbHeader" style="display:none;">썸네일</th>
+          <th>주크박스 / 유튜브 연속열기</th>
+          <th>제목 (클릭 시 상단 주크박스 즉시 재생)</th>
+          <th>채널</th>
+          <th>언어권</th>
+          <th class="num sortable" data-sort="views" onclick="toggleColumnSort('views')" title="클릭: 내림차순 / 다시 클릭: 오름차순">실시간 조회수<span class="sort-arrow">▼</span></th>
+          <th class="num sortable" data-sort="likes" onclick="toggleColumnSort('likes')" title="클릭: 내림차순 / 다시 클릭: 오름차순">좋아요<span class="sort-arrow">⇅</span></th>
+          <th class="num sortable" data-sort="comments" onclick="toggleColumnSort('comments')" title="클릭: 내림차순 / 다시 클릭: 오름차순">댓글<span class="sort-arrow">⇅</span></th>
+          <th class="sortable" data-sort="pub" onclick="toggleColumnSort('pub')" title="클릭: 내림차순(최신순) / 다시 클릭: 오름차순(오래된순)">게시일<span class="sort-arrow">⇅</span></th>
+          <th class="num sortable" data-sort="dur" onclick="toggleColumnSort('dur')" title="클릭: 내림차순(긴순) / 다시 클릭: 오름차순(짧은순)">길이<span class="sort-arrow">⇅</span></th>
+          <th>카테고리</th>
+          <th>세부 유형</th>
+          <th class="num sortable" data-sort="seed" onclick="toggleColumnSort('seed')" title="클릭: 내림차순 / 다시 클릭: 오름차순">시드 조회수<span class="sort-arrow">⇅</span></th>
+          <th class="num">출처</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+    <div class="load-more-bar" id="loadMoreSentinel">
+      <button class="jb-btn primary" onclick="appendNextTableBatch(500)">⬇ 아래로 스크롤하면 자동 로드됩니다 (클릭 시 +500곡 더 펼치기)</button>
+      <button class="jb-btn" onclick="renderAllRemainingRows()">📋 끝까지(159위) 전부 한 번에 펼치기</button>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer" id="sitePolicyFooter">
+  <div class="site-footer-links">
+    <strong>📜 YouTube API 서비스 이용 및 정책 안내</strong>
+    <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube 서비스 약관 (Terms of Service) ↗</a>
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침 (Privacy Policy) ↗</a>
+    <span>·</span>
+    <span>데이터 리포트 생성일: <strong>2026-12-01</strong></span>
+  </div>
+  <p>
+    본 사이트는 공식 <strong>YouTube IFrame Player API</strong> 및 <strong>YouTube Data API v3</strong>를 통해 공개된 영상 정보와 공식 플레이어를 제공합니다.
+    본 사이트의 플레이어 및 기능을 이용함으로써 사용자는 <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube 서비스 약관</a>에 동의하게 됩니다.
+  </p>
+  <p>
+    <strong>개인정보 안내:</strong> 본 사이트는 별도의 회원가입이나 서버 측 개인정보 수집을 수행하지 않으며, 셔플 덱 진행 위치(비개인정보)만 사용자 브라우저의 <code>localStorage</code>에 저장합니다.
+    YouTube 임베드 플레이어 이용 과정에서 발생하는 데이터 처리는 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>을 따릅니다.
+  </p>
+  <p>
+    <strong>저작권 및 데이터 정책:</strong> 모든 영상의 저작권은 각 원저작권자(아티스트·기획사 등)에게 있으며, 본 사이트는 영상을 복제·저장·다운로드하지 않고 공식 임베드 플레이어 및 YouTube 원곡 링크만 제공합니다.
+    외부 퍼가기(Embed)가 제한된 영상은 우회하지 않고 YouTube 원곡 링크 안내 후 다음 곡으로 전환되며, YouTube API 통계 데이터는 정책에 따라 30일 이내 정기 갱신을 원칙으로 합니다.
+  </p>
+</footer>
+
+<script>
+const INITIAL_ROWS = [[1,"H6qNS9toSWk","أغنية هالصيصان شو حلوين 2018","Katakit Baby TV","UChDk1SYEDyC4s74mKwfBUKQ",4037785201,13478664,0,"2018-01-05",303,"10","official_mv",0,1,"other","ar"],[2,"_Fwf45pIAtM","Saad Lamjarred - LM3ALLEM (Exclusive Music Video) |  (سعد لمجرد - لمعلم (فيديو كليب حصري","Saad Lamjarred | سعد لمجرد","UC9hJ5XcjHXYjwDOqrlQUuow",1260168376,8573482,820680,"2015-05-02",255,"10","official_mv",1259992877,9,"other","ar"],[3,"ejvpVhvKesM","Abu Ft. Yousra - 3 Daqat | Official Music Video | أبو و يسرا - ثلاث دقات","ABU","UCjQFgnpxDY2b86b0sKp36dg",980600070,4078866,171383,"2017-10-12",311,"10","official_mv",980591434,6,"other","ar"],[4,"Ph_tbASm31Y","Zouhair Bahaoui - DÉCAPOTABLE (EXCLUSIVE Music Video) | (زهير البهاوي - دكابوطابل (فيديو كليب حصري","Zouhair Bahaoui | زهير بهاوي","UCzPpr_J4zgu6QKLJEBk31mw",808103505,5110417,220873,"2018-08-08",250,"10","official_mv",807896398,7,"other","ar"],[5,"IJHPpTYtIqk","Balti feat. Hamouda - Ya Lili (Official Music Video)","Thisiz Balti","UCV9x1Bo83ByXbqJga1ZxaJg",800449277,6289999,308861,"2017-10-28",201,"10","official_mv",800351468,6,"other","ar"],[6,"QUBvVTNRp4Q","حسين الجسمي - بشرة خير (فيديو كليب) | Hussain Al Jassmi - Boshret Kheir | 2014","Hussain Al Jassmi | حسين الجسمي","UC3WI3Ut8Hvc6kzlLcG0IJHw",792731948,0,1483,"2014-05-16",227,"10","official_mv",792417281,5,"other","ar"],[7,"uHBaHQau8b4","مهرجان بنت الجيران \" بهوايا انتي قاعده معايا \" حسن شاكوش و عمر كمال - توزيع اسلام ساسو","حسن شاكوش - Hassan Shakosh","UChruvnbwqZ1J1-skg4R5bVQ",730172268,6042459,288144,"2019-12-05",196,"10","official_mv",730153627,7,"other","ar"],[8,"BGkL2Pq-g3A","MUSliM - Etnaset | Music Video - 2021 | مسلم - اتنسيت","MUSliM - مُسلِم ","UCnbJEBPENQtBfUHcix1R6UQ",702316675,4117728,113142,"2021-10-21",189,"10","official_mv",702305218,4,"other","ar"],[9,"M3sxUE4eIac","حسين الجسمي -  بالبنط العريض (حصرياً) | 2020","Hussain Al Jassmi | حسين الجسمي","UC3WI3Ut8Hvc6kzlLcG0IJHw",678040766,4441440,237547,"2020-08-15",202,"10","official_mv",677981195,7,"other","ar"],[10,"Vqfy4ScRXFQ","Maher Zain - Ya Nabi Salam Alayka (Arabic) | ماهر زين - يا نبي سلام عليك | Official Music Video","Awakening Music","UCBq5hp6DvwWam2XOXw6lYJA",663471314,5583345,284658,"2011-08-16",337,"10","official_mv",663454941,3,"other","ar"],[11,"m0_SMiOecko","MOUH MILANO - Machafouhach (Official Music Video) | موح ميلانو - ماشافوهاش","MOUH MILANO","UCZKR-Nt5Cwr4kRYhnFRObLQ",645401648,3769536,169105,"2020-11-03",338,"10","official_mv",645397822,4,"other","ar"],[12,"qn3ITODjLiw","حلا الترك و مشاعل بنيتي الحبوبة | Hala Alturk & Mashael - Bnayty ElHabooba","Platinum Records","UCaTEzQ2l5uvEIVg5diys6dw",637422832,2413988,0,"2011-11-06",242,"10","official_mv",637347529,5,"other","ar"],[13,"O--o-O-ABBw","Elissa & Saad Lamjarred - Min Awel Dekika [Official Video] (2022) / اليسا وسعد لمجرد - من أول دقيقة","Elissa","UCwVXB9hCnLiarr3pZLmnr2w",632985075,4129595,163056,"2022-05-04",299,"10","official_mv",632768745,8,"other","ar"],[14,"X_DeGCloQWg","Hala Al Turk - Happy Happy  #حلا_الترك - هابي هابي","Platinum Records","UCaTEzQ2l5uvEIVg5diys6dw",632682372,1519623,0,"2013-10-24",267,"10","official_mv",632673648,5,"other","ar"],[15,"0I9-NJZ8Vxk","احمد شيبة - اه لو لعبت يا زهر - و الراقصة الا كوشنير من  فيلم اوشن 14 (فيديو كليب)","السبكي للانتاج السينمائي - ELSOBKY","UCog_OCIsfABgX_e9OPZaeoQ",551691609,0,422,"2016-01-27",375,"10","official_mv",551685453,4,"other","ar"],[16,"SDHESzxUbnQ","نور الزين + غزوان الفهد / جيناك بهاية","الـريماس - Al-Remas","UCVrstuGnHjpUXr9G98wwKow",541976222,2408510,205908,"2015-04-25",247,"10","official_mv",541930472,4,"other","ar"],[17,"zNOgNM0cRKI","Noor Alzain And Mohamed Alfaras - Ydk Blras (Offical Video) | نور الزين ومحمد الفارس - يدك بالراس","الـريماس - Al-Remas","UCVrstuGnHjpUXr9G98wwKow",515886292,2766428,269772,"2017-12-31",168,"10","official_mv",515838599,5,"other","ar"],[18,"23ruEfLScnM","Hamza Namira - Dari Ya Alby | حمزة نمرة - داري يا قلبي","Hamza Namira","UChJW2HOHc5eWZi1X9jf9hTQ",466843495,3304985,148028,"2018-02-09",280,"10","official_mv",466688295,4,"other","ar"],[19,"KZYqugtbcG0","Sherine - El Watar El Hassas | شيرين - الوتر الحساس","Sherine","UC4FPEho0zT1W9gftBydPWIw",455480526,2055250,65270,"2018-10-24",262,"10","official_mv",455464770,5,"other","ar"],[20,"uVxij4NespQ","أصيل هميم - سر الحياة | 2019 | Aseel Hameem - Ser Alhayah","Qanawat Music l قنوات ميوزك","UCTvgMlBJWgcr5kVtxsl6RuA",448098654,2807700,218270,"2019-06-11",209,"10","official_mv",448085734,4,"other","ar"],[21,"7iSJbEUuRnE","Mohamed Ramadan & Saad Lamjarred - Ensay [ Official Music Video ] /  محمد رمضان وسعد المجرد - إنساي","Mohamed Ramadan I محمد رمضان","UCJCj2HtcnbOyCj1rmKaxwJg",447057359,4392391,201246,"2019-07-17",467,"10","official_mv",447011841,6,"other","ar"],[22,"9A4_GnALZd4","Lamis Kan - Mesaytara (Official Music Video)| لميس كان - مسيطرة","Lamis Kan","UCz5O7BUQHIvEZevuCIHasfQ",444844215,2990715,75561,"2021-07-27",202,"10","official_mv",444834523,4,"other","ar"],[23,"ZulwKDO-6B4","Saad Lamjarred - GHALTANA (EXCLUSIVE Music Video) | (سعد لمجرد - غلطانة (فيديو كليب حصري","Saad Lamjarred | سعد لمجرد","UC9hJ5XcjHXYjwDOqrlQUuow",433539952,2906776,184732,"2016-08-25",320,"10","official_mv",433483060,4,"other","ar"],[24,"pcKK10ikF2c","Lazaro - MAHBOUL ANA (Official Music Video)","LAZARO","UCfnrvl8n_u1hbunMXhH0sXA",425791243,1390366,46327,"2024-07-14",187,"10","official_mv",425760285,1,"other","ar"],[25,"qKVW_wJs91Q","Humood - Kun Anta | حمود الخضر - كن أنت | Official Music Video","Awakening Music","UCBq5hp6DvwWam2XOXw6lYJA",417233892,3751157,147952,"2016-02-02",246,"10","official_mv",417218603,2,"other","ar"],[26,"HDv-A4-ad0k","فرحة مهدوية | سيد فاقد الموسوي | Video Clip 2023","سيد فاقد الموسوي","UCcg5Y8NL7g6tYHZPpYzw3bQ",408443364,1660855,110339,"2023-03-04",202,"10","official_mv",408435162,2,"other","ar"],[27,"fyMtQbr_17g","Mohamed Ramadan - BUM BUM [ Official Music Video ] / محمد رمضان - رايحين نسهر","Mohamed Ramadan I محمد رمضان","UCJCj2HtcnbOyCj1rmKaxwJg",404331398,3072854,85199,"2020-01-01",287,"10","official_mv",404231390,4,"other","ar"],[28,"gnMdTTeY1FY","ياسر عبد الوهاب & زيد الحبيب - قلبي ( حصرياً ) Yaser Abd Alwahab ft Zaid Alhabeeb - Qalby - 2022","Yaser Abd Alwahab | ياسر عبد الوهاب","UCDlwWZY0FUgcP23jIDjc0HA",392478081,1443428,41123,"2022-10-12",185,"10","official_mv",392465481,2,"other","ar"],[29,"vEfW9sm70tg","Sherine - Masha'er | شيرين - مشاعر","Sherine","UC4FPEho0zT1W9gftBydPWIw",377059373,1420916,77266,"2013-07-10",292,"10","official_mv",377044954,4,"other","ar"],[30,"guCwdHngTmM","Hamza Namira - Fady Shewaya | حمزة نمرة - فاضي شوية","Hamza Namira","UChJW2HOHc5eWZi1X9jf9hTQ",373838190,2586602,95253,"2020-12-30",248,"10","official_mv",373690937,4,"other","ar"],[31,"cTXLxXj88kw","Ahmed Saad - Aleky Eyoun ( Full Version - 2022 ) احمد سعد - عليكي عيون","Ahmed Saad","UCBzJgJllSsZunDTD1ekAciA",370977721,1994797,37833,"2022-02-23",210,"10","official_mv",370935180,4,"other","ar"],[32,"-kC9ZRTR6D4","Karim Mahmoud Abdelaziz Ft Mohamed Osama |  الغزالة رايقة -  كريم محمود عبد العزيز ومحمد أسامة","Craft Media | كرافت ميديا","UCVZQOtm4J3uOY5xSaHo_Ccw",366860693,2208915,50648,"2021-12-23",158,"10","official_mv",366841640,2,"other","ar"],[33,"jV1sjm9Lz_Q","NETTA - \"Bassa Sababa\" (Official Music Video) נטע ברזילי - באסה סבבה","NETTA","UC1-uIm6HCLwNqKpLYVvEE5w",363348217,1609757,63059,"2019-02-01",187,"10","official_mv",363242966,4,"other","ar"],[34,"9HbgGc7YBqo","مهرجان \" عود البنات عالى \" حسن شاكوش و عمر كمال - توزيع اسلام ساسو 2020","حسن شاكوش - Hassan Shakosh","UChruvnbwqZ1J1-skg4R5bVQ",361949031,2441652,77104,"2020-03-03",190,"10","official_mv",361943654,5,"other","ar"],[35,"Mme9REVuidw","Zouhair Bahaoui - Hasta Luego ft TiiwTiiw & CHK #DreamTiiw2k17","Iliass TiiwTiiw","UCBOGNP-uP69PV7Ufh7da7Rw",357580625,1814061,69341,"2017-07-01",201,"10","official_mv",357540442,3,"other","ar"],[36,"3koMzPZTRVE","Saad Lamjarred & Zouhair Bahaoui - Lewjah Tani | 2021 | سعد لمجرد و زهير بهاوي -  لوجه التاني","Saad Lamjarred | سعد لمجرد","UC9hJ5XcjHXYjwDOqrlQUuow",357387350,2082315,167787,"2021-01-01",221,"10","official_mv",357333436,5,"other","ar"],[37,"aKCL3I5iQ18","Ahmed Saad - Wasa3 Wasa3 | Official Music Video - 2022 | احمد سعد - وسع وسع","Ahmed Saad","UCBzJgJllSsZunDTD1ekAciA",347680173,1438487,24470,"2022-07-06",243,"10","official_mv",347651223,4,"other","ar"],[38,"EgmXTmj62ic","@AmrDiab - Tamally Maak | Official Music Video - HD Version | عمرو دياب - تملي معاك","Mazzika - مزيكا","UCxIoihijwX4BvHjPGjKrovg",343275388,1501657,77113,"2012-04-11",260,"10","official_mv",343156406,3,"other","ar"],[39,"rjla7Lf9nms","Esraa Alasel - Arosa (Offical Music Video) | اسراء الاصيل - عروسة - الكليب الرسمي","الـريماس - Al-Remas","UCVrstuGnHjpUXr9G98wwKow",338312830,2522154,268804,"2018-08-06",248,"10","official_mv",338287562,2,"other","ar"],[40,"sqCLVS1GgJs","Noor Alzien - Qafel (Official Music Video) | نور الزين - قافل - الكليب الرسمي","الـريماس - Al-Remas","UCVrstuGnHjpUXr9G98wwKow",337268377,2364186,272568,"2018-05-01",221,"10","official_mv",337253766,4,"other","ar"],[41,"tBbdSzwxqyY","Maher Zain - Rahmatun Lil’Alameen (Official Music Video) ماهر زين - رحمةٌ للعالمين","Maher Zain","UCMBXjVFU51CJ047U1Wp3JKQ",336062444,3373904,111802,"2022-05-29",261,"10","official_mv",336034845,3,"other","ar"],[42,"eiCL5YTzPv4","كليب اندال اندال ( مع انها لسعة شوية ) احمد موزه السلطان - انتاج لايك استديو","احمد موزه - Ahmed Moza","UCI-KqRUQkc9amTqU43qHKzQ",314831145,2068295,52753,"2020-11-13",244,"10","official_mv",314830168,3,"other","ar"],[43,"XBnltkGV0wg","اوراس ستار #ياجمالك oras sattar ya gmalk","Oras Sattar | أوراس ستار  ","UC1FGmioe0wx4aBYEa-RqfQg",313072552,1663653,178041,"2017-01-08",270,"10","official_mv",313038420,3,"other","ar"],[44,"PUUvj9CxUYU","محمد السالم - نعم انته (النسخة الأصلية) | 2016 | (Mohamed Alsalim - Naam Enta (EXCLUSIVE Lyric Clip","Mohamed AlSalim | محمد السالم","UCd3PaZEcxNru29bA4--WL_A",312036691,1543507,148943,"2015-12-28",315,"10","official_mv",312003750,4,"other","ar"],[45,"gwPgsWKeSr4","Sherine - Kadabeen | شيرين - كدابين","Sherine","UC4FPEho0zT1W9gftBydPWIw",311394627,1431865,57965,"2018-10-24",248,"10","official_mv",311386875,4,"other","ar"],[46,"b3unvqHR9m8","Al Shami - Ya Leil W Yal Ein [Official Music Video] (2023) / الشامي - يا ليل ويالعين","Al Shami - الشامي","UCO-OdMztI8WPVoz_Dq9n48Q",310563995,1569340,93221,"2023-09-20",211,"10","official_mv",310554186,1,"other","ar"],[47,"QQ5PFmXB-Tg","Moustafa Hagag - Ya Mna3n3 (Official Video) | مصطفى حجاج - يا منعنع (فيديو كليب)","Nj Music Productions","UC0QVO2otcYs0pHm-ytPUEmA",305675164,1037252,31587,"2015-09-23",306,"10","official_mv",305674340,2,"other","ar"],[48,"Kax_tVLW7TU","حبيبتي افتحي شباكك انا جيت - حسن شاكوش و ياسمين رئيس Hassan Shakosh Ft Yasmin Raeis - Habibty","حسن شاكوش - Hassan Shakosh","UChruvnbwqZ1J1-skg4R5bVQ",303940352,1834767,46306,"2021-05-26",218,"10","official_mv",303933935,4,"other","ar"],[49,"mbrjP5UDL64","محمود التركي - عاشق مجنون ( فيديو كليب ) | 2023","  Mahmoud Alturki   l   محمود التركي","UCIsJg7LGbGH66m1ngFGqDCg",294976603,1611852,66363,"2023-04-24",265,"10","official_mv",294970017,2,"other","ar"],[50,"tS8nzAQg_8k","Balti - Ya Hasra (Official Music Video)","Thisiz Balti","UCV9x1Bo83ByXbqJga1ZxaJg",294817417,1362259,47349,"2021-02-13",342,"10","official_mv",294605901,3,"other","ar"],[51,"MamJtYJKdPU","Najwa Karam - Maloun Abou L Echeq | Official Music Video | نجوى كرم - ملعون ابو العشق","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",293983668,1974597,100600,"2019-04-11",264,"10","official_mv",293859309,2,"other","ar"],[52,"lb9tezRaAHo","محمود الغياث - ربي رزقني (فيديو كليب حصري) | 2019 | Mahmod AlGayath - Rabe Razakne","الـريماس - Al-Remas","UCVrstuGnHjpUXr9G98wwKow",293312175,1874518,104854,"2019-08-13",188,"10","official_mv",293285781,3,"other","ar"],[53,"ygHkJmTnmvo","Saad Lamjarred - CASABLANCA (EXCLUSIVE Music Video) | (فيديو كليب حصري) CASABLANCA - سعد لمجرد","Saad Lamjarred | سعد لمجرد","UC9hJ5XcjHXYjwDOqrlQUuow",288889478,2126022,151251,"2018-07-31",168,"10","official_mv",288859645,2,"other","ar"],[54,"V-GE78Vy6Lk","RedOne ft. Enrique Iglesias, Aseel and Shaggy | Don't You Need Somebody","Platinum Records","UCaTEzQ2l5uvEIVg5diys6dw",286405234,1820836,89951,"2016-07-28",211,"10","official_mv",286368033,3,"other","ar"],[55,"osCw73O_WMo","Marwan Khoury - Kol El Qassayed | Official Music Video | مروان خوري - كل القصايد","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",282091261,1052176,49905,"2012-10-16",271,"10","official_mv",281720209,1,"other","ar"],[56,"6Q8e8tmKWMI","حسين الجسمي - أحبّك (حصرياً) | 2018","Hussain Al Jassmi | حسين الجسمي","UC3WI3Ut8Hvc6kzlLcG0IJHw",282032907,1271646,0,"2017-12-31",303,"10","official_mv",281965312,2,"other","ar"],[57,"8zCwFCKOfJY","Saad Lamjarred - MAL HBIBI MALOU ( Official Music Video) | ( سعد لمجرد - مال حبيبي مالو ( فيديو كليب","Anouar NACH","UCV_nFeknyeGhSliMbtMFqKA",277386792,1277603,55709,"2013-12-13",258,"10","official_mv",277382189,2,"other","ar"],[58,"5mJ1xTHYFEw","Cyrine Abdul Noor - Law Bass Fe Eyne | Official Music Video | سيرين عبد النور - لو بص في عيني","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",276025515,1191759,45391,"2012-10-05",283,"10","official_mv",275719458,1,"other","ar"],[59,"ucNF2GHhk2k","Saad Lamjarred - Ana Machi Sahel (EXCLUSIVE Music Video) | (سعد لمجرد - انا ماشي ساهل (حصريأ","Saad Lamjarred | سعد لمجرد","UC9hJ5XcjHXYjwDOqrlQUuow",271455046,1188409,96836,"2016-07-08",220,"10","official_mv",271434926,3,"other","ar"],[60,"j94TPOjUFh4","Saad Lamjarred - ADDA ELKALAM (EXCLUSIVE Music Video) | 2020 | (سعد لمجرد - عدى الكلام (فيديو كليب","Saad Lamjarred | سعد لمجرد","UC9hJ5XcjHXYjwDOqrlQUuow",270912558,2249339,190436,"2020-07-15",233,"10","official_mv",270883371,2,"other","ar"],[61,"9lfH7vV2YLQ","أصيل هميم - المفروض | 2019 | Aseel Hameem - Almafroth","Qanawat Music l قنوات ميوزك","UCTvgMlBJWgcr5kVtxsl6RuA",270178634,1676956,98595,"2019-02-24",242,"10","official_mv",270154655,1,"other","ar"],[62,"ROhKkih6Z8Y","جميلة - بلاش بلاش | Jamila Blach Blach","Platinum Records","UCaTEzQ2l5uvEIVg5diys6dw",269221930,1280865,81913,"2015-10-18",220,"10","official_mv",269039630,1,"other","ar"],[63,"lhnmVSB-Rxc","Saad Lamjarred - Ghazali (EXCLUSIVE Music Video) | 2018 | ( سعد لمجرد - غزالي ( فيديو كليب حصرياً","Saad Lamjarred | سعد لمجرد","UC9hJ5XcjHXYjwDOqrlQUuow",268157044,2102769,171045,"2018-03-09",237,"10","official_mv",268133990,1,"other","ar"],[64,"CqjZPnmcBCA","Mohamed Ramadan - Mafia [ Official Music Video ] / محمد رمضان - مافيا","Mohamed Ramadan I محمد رمضان","UCJCj2HtcnbOyCj1rmKaxwJg",265786362,2314702,78611,"2019-01-01",275,"10","official_mv",265765252,3,"other","ar"],[65,"P1dr_FLN07g","حلا الترك - زهقانة | Hala AL Turk - Zahgana","Platinum Records","UCaTEzQ2l5uvEIVg5diys6dw",263338677,749678,0,"2012-08-19",281,"10","official_mv",263316975,3,"other","ar"],[66,"mK1LJXdWf5Y","Assala - Fouq | Official Music Video 2023 | أصالة - فوووق","Assala Nasri","UCkToh0AM-mn01WOT2TFR6JQ",263083645,690859,17410,"2023-10-01",189,"10","official_mv",263057746,1,"other","ar"],[67,"INJSYLVA_fg","Fadl Shaker & Yara - Akhedni Maak | Official Music Video | فضل شاكر و يارا - خدنى معك","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",260462654,942874,43094,"2012-10-07",346,"10","official_mv",259974288,1,"other","ar"],[68,"D9JxlYg1XVI","Ahmed Saad - Ekhtayaraty | Official Music Video - 2023 | احمد سعد - اختياراتي","Ahmed Saad","UCBzJgJllSsZunDTD1ekAciA",260073793,813897,12579,"2023-06-22",186,"10","official_mv",260045966,3,"other","ar"],[69,"QqiqISFT15w","Wael Kfoury - El Bint El Awiye ( Music Video - 2021) وائل كفوري - البنت القوية","Wael Kfoury | وائل كفوري","UC1F4CV2YjvxKgNOOFqd_dfQ",257926090,997701,25349,"2021-07-11",240,"10","official_mv",257921586,2,"other","ar"],[70,"33OQmHXCB3A","Jabara Fan – Grini | Arabic FAN Song Anthem | Shah Rukh Khan | الأغنية العربية","YRF Music","UCjeD2I8jwXg2l_nvXb_6Hzw",247003472,1518315,65000,"2016-03-18",194,"10","official_mv",246966115,1,"other","ar"],[71,"AspEaxovpWA","أصيل هميم - يشبهك قلبي (حصرياً) | 2020 | Aseel Hameem - Yeshbahak Galbi","Qanawat Music l قنوات ميوزك","UCTvgMlBJWgcr5kVtxsl6RuA",242069595,1292745,55119,"2020-10-07",288,"10","official_mv",242062714,1,"other","ar"],[72,"s3_jm0aMktQ","Mẹ Ơi Tại Sao | Bé Bảo An | اغنية اطفال | เพลงเด็กå","Ruby Bảo An","UCSkZeVTfy_emZf_7lujP2bg",233250317,227848,0,"2012-12-05",264,"10","official_mv",233241429,3,"other","ar"],[73,"EvHW5vBSPjk","Saad Lamjarred - LET GO (EXCLUSIVE Music Video) | (فيديو كليب حصري) LET GO - سعد لمجرد","Saad Lamjarred | سعد لمجرد","UC9hJ5XcjHXYjwDOqrlQUuow",226610884,1885074,168862,"2017-08-08",298,"10","official_mv",226601613,1,"other","ar"],[74,"0Qr7sP7G5RQ","Marwa Loud, @MohaK - Ghir Ntiya (Clip Officiel)","Marwa Loud","UC2kfDKWZai6IrtmSq60YawQ",219015957,1054600,19656,"2022-05-06",220,"10","official_mv",218968601,3,"other","ar"],[75,"WQShxpc3KLA","انتي بسكوتايه مقرمشه \" حسن شاكوش و حماده مجدي - توزيع اسلام ساسو انتاج مزيكا Baskotaya M2rmsha","حسن شاكوش - Hassan Shakosh","UChruvnbwqZ1J1-skg4R5bVQ",218522485,1641614,43644,"2020-10-15",247,"10","official_mv",218517882,2,"other","ar"],[76,"_a-THDfbZ3I","Mohamed Ramadan - NUMBER ONE (Official Music Video) / محمد رمضان - نمبر وان","Mohamed Ramadan I محمد رمضان","UCJCj2HtcnbOyCj1rmKaxwJg",217361639,1996993,82683,"2018-06-22",338,"10","official_mv",217334662,1,"other","ar"],[77,"TnV5H5MD_74","حلا الترك - بابا نزل معاشه |  Hala Al Turk - Baba Nezel Ma'asheh","Platinum Records","UCaTEzQ2l5uvEIVg5diys6dw",215118639,435420,0,"2011-08-25",252,"10","official_mv",215094493,2,"other","ar"],[78,"elKpkk_I-_U","Fadl Shaker - Law Ala Albi | Official Music Video | فضل شاكر - لو على قلبي","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",213330244,549203,17301,"2012-10-08",327,"10","official_mv",213108830,1,"other","ar"],[79,"OTd28lXLEfc","Siilawy - لما تكوني (Official Music Video)","Siilawy - سيلاوي","UCJO1mAZZyib8bYHAlNFjSBQ",205094296,1160844,48010,"2022-08-19",206,"10","official_mv",205082615,1,"other","ar"],[80,"DH6D7KwB_I8","مهرجان \" عود البطل ملفوف \" حسن شاكوش و عمر كمال - توزيع اسلام ساسو 3od AlBatl","حسن شاكوش - Hassan Shakosh","UChruvnbwqZ1J1-skg4R5bVQ",203084466,2091257,67736,"2020-03-04",196,"10","official_mv",203083703,2,"other","ar"],[81,"KLJA-srM_yM","Amr Diab - Nour El Ein | Official Music Video - HD Version | عمرو دياب - نور العين","Mazzika - مزيكا","UCxIoihijwX4BvHjPGjKrovg",199253712,1184518,50293,"2012-04-10",407,"10","official_mv",199200770,2,"other","ar"],[82,"UUBf8bSGq54","Elissa - Betmoun | Official Music Video | اليسا - بتمون","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",198419631,639025,27721,"2012-10-07",343,"10","official_mv",198232953,2,"other","ar"],[83,"WOGWZD5iT10","Saad Lamjarred - YKHALIK LILI (Lyrics Music Video) سعد لمجرد - يخليك للي","Saad Lamjarred | سعد لمجرد","UC9hJ5XcjHXYjwDOqrlQUuow",198344062,1528414,124698,"2019-09-18",228,"10","official_mv",198327606,1,"other","ar"],[84,"UJdtg-XtG1c","Fares Karam - El Tannoura | Official Music Video | فارس كرم - التنورة","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",188411293,643704,14818,"2012-10-07",250,"10","official_mv",188078022,1,"other","ar"],[85,"h41o8G74n2s","Ya Betfaker Ya Bet7es | يا بتفكر يا بتحس","Sherine","UC4FPEho0zT1W9gftBydPWIw",185362757,938792,30831,"2019-04-27",212,"10","official_mv",185361156,1,"other","ar"],[86,"3440XgqAU04","Mohamed Ramadan - EL MALEK [ Official Music Video ] / محمد رمضان - الملك","Mohamed Ramadan I محمد رمضان","UCJCj2HtcnbOyCj1rmKaxwJg",181716465,1514874,93189,"2018-08-04",292,"10","official_mv",181698764,1,"other","ar"],[87,"JJDCRkze6eo","Mohamed Alsalim - Aaouf El Denia (EXCLUSIVE Lyric Clip) | محمد السالم - اعوف الدنيا","Mohamed AlSalim | محمد السالم","UCd3PaZEcxNru29bA4--WL_A",181463566,1042290,65935,"2017-03-05",227,"10","official_mv",181312394,1,"other","ar"],[88,"fWJ5Y05BKzo","محمود التركي - اشمك (حصرياً) | 2021 | Mahmoud Al Turky - Ashmk","  Mahmoud Alturki   l   محمود التركي","UCIsJg7LGbGH66m1ngFGqDCg",180463517,1306757,58796,"2021-06-02",227,"10","official_mv",180415231,1,"other","ar"],[89,"6tVcbbMcVuw","Saad Lamjarred - MAL HBIBI MALOU ( Music Video) | ( سعد لمجرد - مال حبيبي مالو ( فيديو كليب","Saad Lamjarred | سعد لمجرد","UC9hJ5XcjHXYjwDOqrlQUuow",174663102,1829823,46017,"2019-07-28",258,"10","official_mv",174594639,1,"other","ar"],[90,"vFGGMYhzvIg","Marwan Khoury & Carole Samaha - Ya Rabb | Official Music Video | كارول سماحة و مروان خوري -  يارب","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",174467693,741812,32235,"2012-10-16",308,"10","official_mv",174323566,1,"other","ar"],[91,"BYKWNazJFpU","Chawki - Tsunami (EXCLUSIVE Music Video) | (شوقي - تسونامي (فيديو كليب حصري","ChawkiOfficial","UCP3u0KjDS-jzj730y6ocogw",173182314,1196322,58802,"2016-02-27",277,"10","official_mv",173163028,1,"other","ar"],[92,"7PVUkGWcprU","حسين الجسمي - مهم جداً | 2019 | Hussain Al Jassmi - Very Important","Hussain Al Jassmi | حسين الجسمي","UC3WI3Ut8Hvc6kzlLcG0IJHw",172376436,817621,22754,"2019-08-10",245,"10","official_mv",172351278,1,"other","ar"],[93,"Vmq8os0Llpk","Hamaki - Adrenaline | حماقي - ادرينالين","Mohamed Hamaki","UCwTGMDozfRy35__tkvlRc_g",171686731,611973,8729,"2022-07-28",195,"10","official_mv",171681223,1,"other","ar"],[94,"Fepv48SoA-4","حسين الجسمي - اجا الليل (حصرياً) | 2018","Hussain Al Jassmi | حسين الجسمي","UC3WI3Ut8Hvc6kzlLcG0IJHw",171169103,1184185,80445,"2018-11-12",379,"10","official_mv",171133233,1,"other","ar"],[95,"ZgItUF9_I2Q","Elissa - Ya Reit from \"Ya Reit\" series / \"اليسا - اغنية يا ريت من مسلسل \"يا ريت\"","Elissa","UCwVXB9hCnLiarr3pZLmnr2w",165532629,637344,1,"2016-05-20",248,"10","official_mv",165480525,1,"other","ar"],[96,"NP9hWXSpKJE","Husain Al Jassmi - Seta El Sobah | حسين الجسمي -  سته الصبح","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",164661527,601959,17340,"2014-03-27",268,"10","official_mv",164424686,1,"other","ar"],[97,"TAqsEbvud8k","Assala - Aktar | Official Music Video | اصالة - اكتر","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",163420699,693501,27217,"2012-10-05",270,"10","official_mv",163267624,1,"other","ar"],[98,"teswQTJIxAI","محمد السالم - ذاك من ذاك (حصريا) | 2016 | (Mohamed Alsalim - Zak Mn Zak(Exclusive Lyric Clip","Mohamed AlSalim | محمد السالم","UCd3PaZEcxNru29bA4--WL_A",163128087,973129,84601,"2015-12-28",237,"10","official_mv",163118589,1,"other","ar"],[99,"R8I3FOX7aZY","Sherine - Kalam Eineh | شيرين - كلام عينيه","Sherine","UC4FPEho0zT1W9gftBydPWIw",162750128,1128651,26900,"2018-10-24",238,"10","official_mv",162741734,1,"other","ar"],[100,"xMZzUvpAaeI","حلا - كليب ممنوع اللمس | Hala Mamnoo Ellames music video","Platinum Records","UCaTEzQ2l5uvEIVg5diys6dw",160289251,1623761,128103,"2018-07-22",235,"10","official_mv",160278092,1,"other","ar"],[101,"cgh4KYkLA1s","Ahmed Saad | احمد سعد - اعلان زين العيد 2022","Ahmed Saad","UCBzJgJllSsZunDTD1ekAciA",159693084,595101,12323,"2022-04-29",171,"10","official_mv",159652337,2,"other","ar"],[102,"Lex4NKotiw4","Saif Nabeel & Balqees - Momken [Official Music Video] (2021) / سيف نبيل وبلقيس - ممكن","Saif Nabeel سيف نبيل","UC51-7nXoc-Mlh0U7TF1Yo2g",159270336,1523439,78252,"2021-05-13",208,"10","official_mv",159266154,2,"other","ar"],[103,"22lBZpuyZxA","Balti - Allo (Official Music Video)","Thisiz Balti","UCV9x1Bo83ByXbqJga1ZxaJg",156842460,744303,24172,"2022-05-28",259,"10","official_mv",156588207,2,"other","ar"],[104,"roBR-DKdHbI","نور الزين - مو حالفين ( النسخة الاصلية ) - Offical Video","الـريماس - Al-Remas","UCVrstuGnHjpUXr9G98wwKow",154711304,917353,147129,"2017-01-21",178,"10","official_mv",154691212,1,"other","ar"],[105,"C0cgGRDD2Mw","Cheb Hichem Tgv 2024 ( ALLO OUI - ALLO MA ) Hani Mirigé & Houssem Magic [CLIP-OFFICIEL] SON ORIGINAL","Cheb Hichem - Tgv - الشاب هشام","UCSYnccraclZuyv5Szd2ZU7Q",153759302,674043,20930,"2023-11-24",218,"10","official_mv",153743909,1,"other","ar"],[106,"dWahuREerq0","Elissa - Asaad Wahda | Official Music Video | اليسا - أسعد واحدة","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",151586977,614480,25082,"2013-01-10",333,"10","official_mv",151439544,2,"other","ar"],[107,"klE3dc_NFtc","Juody Elhouti - Wesh Jabak  (Exclusive Music Video) |  جودي الحوتي -  ويش جابك","Joudy Alhouti - جودي الحوتي","UCF5FFIkj2YfMhCNn61-mC_g",151354157,942768,33683,"2022-07-12",194,"10","official_mv",151350398,1,"other","ar"],[108,"SEhSs5Uemsk","Wegz x Molotof - Dorak Gai (Official Music Video) | ويجز و مولوتوف - دورك جي","Wegz - ويجز","UC9gXps6xggAzxjjzquNXIaQ",150891514,1323601,49525,"2020-03-11",258,"10","official_mv",150845056,1,"other","ar"],[109,"-k-UwO4nW2Y","Muslim - RMADI (Official Music Video)  مسلم ـ رمادي","Muslim مسلم","UCorJO8dvFhfPLXsLfonUrTw",150520622,519835,17949,"2023-06-30",235,"10","official_mv",150495691,1,"other","ar"],[110,"QBmqmkxXUAo","حسين الجسمي - أما براوه (جلسات وناسة) | Hussain Al Jassmi - Jalsat Wanasa","Hussain Al Jassmi | حسين الجسمي","UC3WI3Ut8Hvc6kzlLcG0IJHw",150348510,500267,14680,"2014-07-27",454,"10","official_mv",150322432,1,"other","ar"],[111,"3pWHW-sItTg","Balti ft. Akram Mag - Chafouni Zawali (Official Music Video)","Thisiz Balti","UCV9x1Bo83ByXbqJga1ZxaJg",149552894,546562,15917,"2015-02-22",314,"10","official_mv",149452457,1,"other","ar"],[112,"rkapwtQwies","كليب مهرجان - أنتى قلبى وربنا ( غيري منى وولعي ) عمر كمال و شيماء المغربي","Omar Kamal","UCnBLTjVEtEX4Ry7yqQaEYXg",148881230,814362,11646,"2021-12-23",191,"10","official_mv",148877702,1,"other","ar"],[113,"H7E0MUj4_Ik","حسين الجسمي – أما براوه (دار الأوبرا المصرية) | 2019","Hussain Al Jassmi | حسين الجسمي","UC3WI3Ut8Hvc6kzlLcG0IJHw",148802446,287111,9168,"2019-06-06",430,"10","official_mv",148643759,1,"other","ar"],[114,"y1yv4NwInQw","#حلا_الترك | #HalaAlturk - Live In The Moment","Platinum Records","UCaTEzQ2l5uvEIVg5diys6dw",148328685,887101,0,"2015-01-13",216,"10","official_mv",148322189,1,"other","ar"],[115,"jnJdXj3P26M","Maher Zain - Ramadan (Arabic) | ماهر زين - رمضان | Official Music Video","Awakening Music","UCBq5hp6DvwWam2XOXw6lYJA",143942233,1251171,95373,"2013-07-02",308,"10","official_mv",143940155,1,"other","ar"],[116,"7Rx6wDS286s","Elissa - Aa Baly Habibi | Official Music Video | اليسا - ع بالي حبيبي","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",142631675,1017090,53253,"2012-10-07",394,"10","official_mv",142563029,2,"other","ar"],[117,"CzYC478U2HE","نور الزين وغزوان الفهد - شايل غدارة / Offical Video","الـريماس - Al-Remas","UCVrstuGnHjpUXr9G98wwKow",142071066,1164426,110394,"2018-03-29",275,"10","official_mv",142065630,1,"other","ar"],[118,"Rovy6Vqz7S4","Ahmed Saad - Mekassarat (Official Music Video) | أحمد سعد - مكسرات","Ahmed Saad","UCBzJgJllSsZunDTD1ekAciA",141714922,326270,7468,"2025-07-16",191,"10","official_mv",141591252,1,"other","ar"],[119,"Nd683xzf728","اغنية هدلعني - تامر حسني من فيلم بحبك / Hadl3any -Tamer Hosny","Tamer Hosny","UC0PClesNONq7W_h1Mvj1z2g",140577356,454796,7302,"2022-07-06",281,"10","official_mv",140575424,1,"other","ar"],[120,"oegQSfjsQ0Q","نور الزين - هذا الوافيتة / Video Clip","الـريماس - Al-Remas","UCVrstuGnHjpUXr9G98wwKow",140356573,714933,67918,"2015-08-18",207,"10","official_mv",140352338,1,"other","ar"],[121,"amy2fttDCb8","Amr Diab - We Malo | Official Music Video | عمرو دياب - وماله","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",140044746,559650,18318,"2012-10-04",285,"10","official_mv",139927748,1,"other","ar"],[122,"Bbf7lvAsM7A","احمد سعد | أغنية ( كل يوم ) من مسلسل ملوك الجدعنة | رمضان ٢٠٢١","Ahmed Saad","UCBzJgJllSsZunDTD1ekAciA",137358791,683428,14017,"2021-04-22",206,"10","official_mv",137344743,1,"other","ar"],[123,"k8m5GNpK8lI","Soolking - Vroom Vroom [Clip Officiel] Prod by Diias","Soolking Officiel","UCz6JjQtnK9XjMwKuqlEkRxw",135541786,1348849,60084,"2018-11-02",298,"10","official_mv",135526551,1,"other","ar"],[124,"98gCJostAcI","Saad Lamjarred - El Hala' | 2022 | سعد لمجرد  - الحلق","Saad Lamjarred | سعد لمجرد","UC9hJ5XcjHXYjwDOqrlQUuow",129847025,540807,32147,"2022-09-01",212,"10","official_mv",129825674,2,"other","ar"],[125,"q-D_pgCIRqw","Zouhair Bahaoui - MUCHAS GRACIAS (Exclusive Music Video) | زهير البهاوي","Zouhair Bahaoui | زهير بهاوي","UCzPpr_J4zgu6QKLJEBk31mw",128847827,915256,34032,"2017-12-09",253,"10","official_mv",128838952,1,"other","ar"],[126,"-VHdg12ndjM","Wael Kfoury - Tabke Al Toyour | Official Music Video | وائل كفوري  - تبكي الطيور","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",128627934,529763,40574,"2012-11-12",236,"10","official_mv",128622987,2,"other","ar"],[127,"1iWTl8DM7Rg","Maher Zain & Humood - Tahayya | World Cup 2022 | ماهر زين و حمود الخضر - تهيّا","Awakening Music","UCBq5hp6DvwWam2XOXw6lYJA",128487294,815041,37661,"2022-11-23",201,"10","official_mv",128481856,1,"other","ar"],[128,"zJ7Q7bIVd_4","إعلان وي رمضان 2022 | ياسمين عبد العزيز وكريم محمود عبد العزيز","Telecom Egypt","UCLl_SOH0KD8-Hv1H1yetEyw",128263095,336285,19770,"2022-04-02",156,"10","official_mv",128257733,1,"other","ar"],[129,"MncUWFtg1_U","Ahmed Saad Ft. @therubyegy  - Ya Layaly | Official Music Video - 2023 | احمد سعد و روبي - يا ليالي","Ahmed Saad","UCBzJgJllSsZunDTD1ekAciA",127853983,400837,7911,"2023-07-18",206,"10","official_mv",127839371,2,"other","ar"],[130,"WnYGOX98Ma0","Kazem Al Saher & Asma Lmnawar - Al Mahkamah | Music Video | كاظم الساهر و اسماء المنور - المحكمة","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",127454283,696989,31074,"2012-10-15",478,"10","official_mv",127316604,1,"other","ar"],[131,"f54g9F05ld8","حسين الجسمي -  حته من قلبي (حصرياً) | 2021 | Hussain Al Jassmi - Piece Of My Heart","Hussain Al Jassmi | حسين الجسمي","UC3WI3Ut8Hvc6kzlLcG0IJHw",126632269,731561,11649,"2021-07-15",193,"10","official_mv",126621345,1,"other","ar"],[132,"F7K5xF7pt9k","Nancy Ajram - Aala Shanak (Official Music Video) / نانسي عجرم - على شانك (حبك سفاح)","Nancy Ajram","UChnf7fs7mlfbzsJpwWnJBYA",126142949,575394,19412,"2022-10-06",224,"10","official_mv",126139620,1,"other","ar"],[133,"qLMucd5sMXQ","نور الزين - اطك روحي / Offical Video","الـريماس - Al-Remas","UCVrstuGnHjpUXr9G98wwKow",125782997,692673,96565,"2017-12-02",185,"10","official_mv",125778702,1,"other","ar"],[134,"JbtAdvqNXbk","كليب سيبك من اللي خلع ( كان فقري مش وش دلع ) عصام صاصا الكروان - محمود الليثي 2024","El Sobky production السبكي للإنتاج الفني","UCSVSS5aSyHh7ChJlICx_Gkg",124861425,368445,7360,"2023-09-28",160,"10","official_mv",124860370,1,"other","ar"],[135,"4A21QqKboe0","محمد السالم - اغار اغار( فيديو كليب/ حصري ) |ألبوم محمد السالم 2020","Mohamed AlSalim | محمد السالم","UCd3PaZEcxNru29bA4--WL_A",124443929,1234636,56825,"2020-02-11",220,"10","official_mv",124434165,1,"other","ar"],[136,"T46Vk0KhD48","محمد السالم - اعوف الدنيا (فيديو كليب)| 2017 | (Mohamed Alsalim - Aaouf El Denia (EXCLUSIVE","Mohamed AlSalim | محمد السالم","UCd3PaZEcxNru29bA4--WL_A",124066465,982296,85518,"2017-04-30",270,"10","official_mv",123997325,1,"other","ar"],[137,"_GAoA42--jk","Zouhair Bahaoui - Lazem Alina Nsebro (EXCLUSIVE) | (زهير البهاوي - لازم علينا نصبروا (فيديو كليب","Zouhair Bahaoui | زهير بهاوي","UCzPpr_J4zgu6QKLJEBk31mw",123979602,1496312,65645,"2020-02-14",277,"10","official_mv",123952352,1,"other","ar"],[138,"jCUbp-BCWR0","Elissa - Aaks Elli Shayfenha | Official Music Video | إليسا - عكس إللي شايفينها","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",122785502,796764,35788,"2017-07-19",380,"10","official_mv",122754010,1,"other","ar"],[139,"vUmaIkt-JKg","Saad Lamjarred ft. CALEMA - ENTY HAYATY | 2021 | سعد لمجرد و كاليما  - انتي حياتي","Saad Lamjarred | سعد لمجرد","UC9hJ5XcjHXYjwDOqrlQUuow",122523623,766456,76837,"2021-07-31",263,"10","official_mv",122508543,1,"other","ar"],[140,"eUMjEOIO7Cs","Sherine - Hobbo Ganna | شيرين - حبه جنة","Sherine","UC4FPEho0zT1W9gftBydPWIw",121587641,717002,25911,"2019-02-01",302,"10","official_mv",121580334,1,"other","ar"],[141,"l5dwntmqOLU","Saif Nabeel - Loo [Music Video] (2020) / سيف نبيل - لو","Saif Nabeel سيف نبيل","UC51-7nXoc-Mlh0U7TF1Yo2g",120451439,863698,43156,"2020-07-29",232,"10","official_mv",120445581,1,"other","ar"],[142,"DXw9bDiRizw","Saif Nabeel - Kol Youm Elk Ashtak [Music Video] (2019) / سيف نبيل - كل يوم الك اشتاق","Saif Nabeel سيف نبيل","UC51-7nXoc-Mlh0U7TF1Yo2g",119912130,1248705,90067,"2019-08-14",352,"10","official_mv",119906680,1,"other","ar"],[143,"hedls7Tavbg","Wael Kfoury - Law Hobna Ghalta | وائل كفوري - لو حبنا غلطة","Wael Kfoury | وائل كفوري","UC1F4CV2YjvxKgNOOFqd_dfQ",118399384,457081,11424,"2017-06-29",228,"10","official_mv",118392452,1,"other","ar"],[144,"ssZ8vlY1rJU","Fnaïre Ft. Saad Lamjarred - ASIF HABIBI (Music Video) (فناير و سعد لمجرد - آسف حبيبي (فيديو كليب","Saad Lamjarred | سعد لمجرد","UC9hJ5XcjHXYjwDOqrlQUuow",118372057,1082642,71003,"2020-02-23",242,"10","official_mv",118364380,1,"other","ar"],[145,"2X3nIMc1K2Y","Hamada Helal - Ashrab Shai (Official Music Video) | حمادة هلال - أشرب شاي - الكليب الرسمي","Hamada Helal - حماده هلال","UCpr-V-C5NyiIJ5gaAexOeyg",116321683,758194,22244,"2019-02-04",204,"10","official_mv",0,1,"other","ar"],[146,"NVK4azNT8kk","Mohamed Ramadan - Enta Gad3 [ Official Music Video ] / محمد رمضان - أنت جدع","Mohamed Ramadan I محمد رمضان","UCJCj2HtcnbOyCj1rmKaxwJg",115933563,1283870,29804,"2020-03-01",113,"10","official_mv",115924622,1,"other","ar"],[147,"4_vtOKcfCG8","Ahmed Saad Ft. 3enba & Double Zuksh - El Melouk ( Music Video ) احمد سعد وعنبة و دبل زوكش - الملوك","Ahmed Saad","UCBzJgJllSsZunDTD1ekAciA",113853436,1009601,21658,"2021-06-23",250,"10","official_mv",113845719,1,"other","ar"],[148,"q-IbSyudfPw","Yasmin Niazy - Kalil l Hila | Official Music Video | ياسمين نيازي - قليل الحيلة","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",112733097,536480,11817,"2012-11-12",294,"10","official_mv",112662310,1,"other","ar"],[149,"-CC7d2JOYAI","حسين الجسمي -  دق القلب ( حصريا ) | 2021 | Hussain Al Jassmi - Dag El Galb","Hussain Al Jassmi | حسين الجسمي","UC3WI3Ut8Hvc6kzlLcG0IJHw",111933535,590631,15177,"2021-10-13",187,"10","official_mv",111905662,1,"other","ar"],[150,"KfXIF2Mm2Kc","Maher Zain - Insha Allah | Insya Allah | ماهر زين - إن شاء الله | Official Music Video","Awakening Music","UCBq5hp6DvwWam2XOXw6lYJA",111533057,640451,40303,"2010-05-01",288,"10","official_mv",111532065,1,"other","ar"],[151,"qGWn3Hdxo2c","اغنية انا اصلا جن من فيلم قلب الاسد غناء محمد رمضان / المدفعجية","El Sobky production السبكي للإنتاج الفني","UCSVSS5aSyHh7ChJlICx_Gkg",110994789,415262,1,"2013-08-09",303,"10","official_mv",110963146,1,"other","ar"],[152,"HtmOJFrDKog","نور الزين - ايا ليله ولو / جلسات الرماس I 2016","الـريماس - Al-Remas","UCVrstuGnHjpUXr9G98wwKow",108632662,584529,140181,"2016-09-12",279,"10","official_mv",108627903,1,"other","ar"],[153,"6sVxpn_6ReQ","Douzi - AMAR   أمر  ( Exclusive Music Video )","Douzi دوزي","UCAptYoIT2v03gxBVcZ1Qa6Q",108512121,498048,25077,"2018-07-09",285,"10","official_mv",108507455,1,"other","ar"],[154,"2vY0pSbl2-M","Elissa - Maktooba Leek / إليسا - مكتوبة ليك","Elissa","UCwVXB9hCnLiarr3pZLmnr2w",107600451,260064,1,"2016-09-23",317,"10","official_mv",107442493,1,"other","ar"],[155,"sDpRQWs74AE","Oras Sattar - of ya hodnak# - \" اوراس ستار\"اوف ياحضنك","Oras Sattar | أوراس ستار  ","UC1FGmioe0wx4aBYEa-RqfQg",107260276,491380,34180,"2016-02-08",249,"10","official_mv",107247284,1,"other","ar"],[156,"fMA_fyqPeEg","Saad Lamjarred - Salina Salina (Exclusive Music Video) | (سعد لمجرد - سلينا سلينا (فيديو كليب حصري","Saad Lamjarred | سعد لمجرد","UC9hJ5XcjHXYjwDOqrlQUuow",107199764,731417,31611,"2016-01-25",286,"10","official_mv",107184055,1,"other","ar"],[157,"ZZwdBV1SDIg","Elissa - Te3ebt Mennak | Official Music Video | إليسا - تعبت منك","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",104272770,429333,24192,"2013-08-10",367,"10","official_mv",104205727,1,"other","ar"],[158,"U9fX-F4aIUg","Fares Karam - Khetyar Al Akkaze | Official Music Video | فارس كرم - ختيار عالعكازة","Rotana","UCNhqvQMXIgRfjAGmxQqdNRw",101525458,293212,6929,"2012-10-07",250,"10","official_mv",101331944,1,"other","ar"],[159,"oYy752k6Uow","حسين الجسمي - وتبقى لي (النسخة الأصلية) | 2014","Hussain Al Jassmi | حسين الجسمي","UC3WI3Ut8Hvc6kzlLcG0IJHw",101366230,375143,14205,"2014-04-20",274,"10","official_mv",101337879,1,"other","ar"]];
+const CAT_MAP = {"1":"영화/애니메이션","2":"자동차","10":"음악","15":"반려동물","17":"스포츠","19":"여행/이벤트","20":"게임","22":"인물/블로그","23":"코미디","24":"엔터테인먼트","25":"뉴스/정치","26":"노하우/스타일","27":"교육","28":"과학/기술","29":"비영리/사회운동"};
+const SUB_REG_MAP = {"en":"🇺🇸 영어","ja":"🇯🇵 일본어","es":"🇪🇸 스페인어","ko":"🇰🇷 한국어/K-POP","in":"🇮🇳 인도권","br":"🇧🇷 브라질/포르투갈어","fr":"🇫🇷 프랑스어","tr":"🇹🇷 터키어","it":"🇮🇹 이탈리아어","de":"🇩🇪 독일어","ru":"🇷🇺 러시아/슬라브","ar":"🇸🇦 아랍어/중동","th":"🇹🇭 태국어","id":"🇮🇩 인도네시아/말레이","vi":"🇻🇳 베트남어","zh":"🇹🇼 중화권","eu":"🇪🇺 유럽 기타","other":"🌐 기타"};
+
+const nf = new Intl.NumberFormat('ko-KR');
+
+if (location.protocol === 'file:') {
+  const fw = document.getElementById('fileProtocolWarn');
+  if (fw) fw.style.display = 'block';
+}
+
+function esc(s) {
+  if (!s) return '';
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function fmtDur(sec) {
+  if (!sec) return '-';
+  const h = Math.floor(sec / 3600);
+  const m = Math.floor((sec % 3600) / 60);
+  const s = sec % 60;
+  return h > 0
+    ? h + ':' + String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0')
+    : m + ':' + String(s).padStart(2,'0');
+}
+
+function fmtKorEok(n) {
+  return (n / 100000000).toFixed(2) + '억';
+}
+
+// ================= SINGLE-TRACK SEQUENTIAL + FISHER-YATES DECK JUKEBOX ENGINE =================
+let RAW_ROWS = [];
+let PAGE_STORAGE_KEY = 'utubeinfo_fy_deck_v1_default';
+let ytPlayer = null;
+let ytPlayerReady = false;
+let ytSdkEventsWorking = false;
+let pendingVideoId = '';
+let pendingAutoPlay = false;
+let currentFiltered = [];
+let currentIndex = -1;
+let currentVideoId = '';
+let lastHighlightedEl = null;
+// shuffleMode: 'deck' (Fisher-Yates + localStorage) | 'dice' (Independent random, no save) | 'seq' (1->2->3)
+let shuffleMode = 'deck';
+let diceHistory = [];
+let hasStartedPlayback = false;
+let skipTimer = null;
+let consecutiveErrors = 0;
+let lastEndedKey = '';
+let lastEndedTime = 0;
+
+// Persistent Fisher-Yates Deck State (for full unfiltered dataset of active view/tab)
+let mainDeck = [];
+let mainDeckPos = 0;
+let restoredFromStorage = false;
+
+// Temporary Fisher-Yates Deck State (when search/filter is active)
+let filterDeck = [];
+let filterDeckPos = 0;
+let isFilterActive = false;
+
+function buildFisherYatesDeck(size) {
+  const deck = new Array(size);
+  for (let i = 0; i < size; i++) deck[i] = i;
+  for (let i = size - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const tmp = deck[i];
+    deck[i] = deck[j];
+    deck[j] = tmp;
+  }
+  return deck;
+}
+
+function saveMainDeckToStorage() {
+  try {
+    localStorage.setItem(PAGE_STORAGE_KEY + '_deck', JSON.stringify(mainDeck));
+    localStorage.setItem(PAGE_STORAGE_KEY + '_pos', String(mainDeckPos));
+  } catch (e) {}
+}
+
+function saveMainPosToStorage() {
+  try {
+    localStorage.setItem(PAGE_STORAGE_KEY + '_pos', String(mainDeckPos));
+  } catch (e) {}
+}
+
+function loadOrInitMainDeck() {
+  const total = RAW_ROWS.length;
+  if (!total) {
+    mainDeck = [];
+    mainDeckPos = 0;
+    restoredFromStorage = false;
+    return;
+  }
+  try {
+    const rawDeck = localStorage.getItem(PAGE_STORAGE_KEY + '_deck');
+    const rawPos = localStorage.getItem(PAGE_STORAGE_KEY + '_pos');
+    if (rawDeck) {
+      const parsed = JSON.parse(rawDeck);
+      if (Array.isArray(parsed) && parsed.length === total) {
+        mainDeck = parsed;
+        const p = parseInt(rawPos || '0', 10);
+        mainDeckPos = (!isNaN(p) && p >= 0 && p < total) ? p : 0;
+        restoredFromStorage = true;
+        return;
+      }
+    }
+  } catch (e) {}
+  mainDeck = buildFisherYatesDeck(total);
+  mainDeckPos = 0;
+  restoredFromStorage = false;
+  saveMainDeckToStorage();
+}
+
+function syncDeckCursorToRowIdx(idx) {
+  if (shuffleMode === 'deck') {
+    if (isFilterActive) {
+      const foundPos = filterDeck.indexOf(idx);
+      if (foundPos !== -1) filterDeckPos = foundPos;
+    } else {
+      if (mainDeck[mainDeckPos] !== idx) {
+        const foundPos = mainDeck.indexOf(idx);
+        if (foundPos !== -1) mainDeckPos = foundPos;
+      }
+      saveMainPosToStorage();
+    }
+  } else if (shuffleMode === 'dice') {
+    if (!diceHistory.length || diceHistory[diceHistory.length - 1] !== idx) {
+      diceHistory.push(idx);
+      if (diceHistory.length > 300) diceHistory.shift();
+    }
+  }
+}
+
+function buildEmbedUrl(vid, autoplay) {
+  const originParam = (location.protocol === 'http:' || location.protocol === 'https:')
+    ? '&origin=' + encodeURIComponent(location.origin)
+    : '';
+  return `https://www.youtube.com/embed/${vid}?enablejsapi=1&playsinline=1&rel=0&fs=1&autoplay=${autoplay ? 1 : 0}${originParam}`;
+}
+
+function updateNowPlayingUI(r, titlePrefix) {
+  if (!r) return;
+  const pfx = titlePrefix || '';
+  document.getElementById('jbTitle').textContent = `${pfx}#${nf.format(r[0])} ${r[2]}`;
+  document.getElementById('jbMeta').innerHTML =
+    `채널: <strong style="color:#fff">${esc(r[3])}</strong> · 조회수: <strong style="color:var(--green)">${nf.format(r[5])} (${fmtKorEok(r[5])})</strong> · 게시일: ${r[8]} · 길이: ${fmtDur(r[9])} · ` +
+    `<a href="https://www.youtube.com/watch?v=${r[1]}" target="_blank" rel="noopener noreferrer">↗ YouTube 원곡 보기</a> · ` +
+    `<a href="#" onclick="openYouTubeQueueStartingAt('${r[1]}'); return false;">↗ 유튜브 50곡 대기열 열기</a>`;
+  document.getElementById('jbQueuePos').textContent = formatQueueStatusText();
+  highlightPlayingRow(r[1]);
+  setupMediaSession(r);
+}
+
+function dismissErrorNotice() {
+  const box = document.getElementById('jbErrorNotice');
+  if (box) box.style.display = 'none';
+}
+
+function showErrorNotice(code, failedRow) {
+  const box = document.getElementById('jbErrorNotice');
+  const txt = document.getElementById('jbErrorNoticeText');
+  if (!box || !txt) return;
+  let reason = `재생 오류(코드 ${code})`;
+  if (code === 101 || code === 150) {
+    reason = `외부 퍼가기 제한 곡(오류 ${code})`;
+  } else if (code === 100) {
+    reason = `삭제 또는 비공개 전환 영상(오류 ${code})`;
+  } else if (code === 153) {
+    reason = `플레이어 리퍼러/보안 제한(오류 ${code})`;
+  }
+  if (failedRow) {
+    const vid = failedRow[1];
+    txt.innerHTML =
+      `⚠ <strong>${esc(reason)}</strong>: ${esc(failedRow[2])} — 저작권자 정책을 준수해 우회하지 않고 다음 곡으로 전환합니다. ` +
+      `<a href="https://www.youtube.com/watch?v=${vid}" target="_blank" rel="noopener noreferrer">▶ YouTube에서 직접 보기 ↗</a>`;
+  } else {
+    txt.textContent = `⚠ ${reason} — 다음 곡으로 전환합니다.`;
+  }
+  box.style.display = 'flex';
+}
+
+function reshuffleNewDeck(autoPlayNow) {
+  if (shuffleMode !== 'deck') {
+    shuffleMode = 'deck';
+    syncShuffleModeButtons();
+  }
+  if (isFilterActive) {
+    if (!currentFiltered.length) return;
+    filterDeck = buildFisherYatesDeck(currentFiltered.length);
+    filterDeckPos = 0;
+    playTrackAtIndex(filterDeck[0]);
+    return;
+  }
+  if (!RAW_ROWS.length) return;
+  mainDeck = buildFisherYatesDeck(RAW_ROWS.length);
+  mainDeckPos = 0;
+  restoredFromStorage = false;
+  saveMainDeckToStorage();
+  if (autoPlayNow) {
+    playTrackAtIndex(mainDeck[0]);
+  } else {
+    cueInitialDeckTrack(false);
+  }
+  const badge = document.getElementById('jbStateBadge');
+  badge.textContent = '🃏 카드 새 덱 셔플 완료 (1번 카드부터 시작)';
+  badge.style.color = 'var(--green)';
+}
+
+function formatQueueStatusText() {
+  const total = currentFiltered.length;
+  if (!total) return '목록 0곡';
+  if (shuffleMode === 'deck') {
+    const pos = isFilterActive ? filterDeckPos : mainDeckPos;
+    const remain = Math.max(0, total - pos - 1);
+    const saveTag = (!isFilterActive && restoredFromStorage) ? ' · 💾 이어듣기' : ' · 💾 자동저장';
+    return `🃏 피셔 덱 ${nf.format(pos + 1)} / ${nf.format(total)}번째 (남은 ${nf.format(remain)}곡${saveTag} · 1곡 순차 로드)`;
+  }
+  if (shuffleMode === 'dice') {
+    return `🎲 주사위 랜덤(무저장) · 전체 ${nf.format(total)}곡 무작위 추첨 · 1곡 순차 로드`;
+  }
+  return `순차 ${nf.format(Math.max(1, currentIndex + 1))} / ${nf.format(total)}번째 곡 · 1곡 순차 로드`;
+}
+
+function cueInitialDeckTrack(shouldAutoPlay) {
+  loadOrInitMainDeck();
+  clearTimeout(skipTimer);
+  dismissErrorNotice();
+  if (!currentFiltered.length) {
+    currentIndex = -1;
+    currentVideoId = '';
+    pendingVideoId = '';
+    pendingAutoPlay = false;
+    hasStartedPlayback = false;
+    if (ytPlayer && typeof ytPlayer.stopVideo === 'function') {
+      try { ytPlayer.stopVideo(); } catch (e) {}
+    }
+    const panel = document.querySelector('.jukebox-panel');
+    if (panel) panel.style.display = 'none';
+    document.getElementById('jbQueuePos').textContent = '목록 0곡';
+    document.getElementById('jbTitle').textContent = '재생 가능한 영상이 없습니다 (0곡)';
+    document.getElementById('jbMeta').textContent = '선택한 조건에 해당하는 영상이 없습니다.';
+    document.getElementById('jbStateBadge').textContent = '목록 비어 있음 (0곡)';
+    document.getElementById('jbStartBtn').textContent = '▶ 연속 재생 시작';
+    return '';
+  }
+  const panel = document.querySelector('.jukebox-panel');
+  if (panel) panel.style.display = '';
+  const targetRowIdx = mainDeck[mainDeckPos] || 0;
+  if (shouldAutoPlay) {
+    playTrackAtIndex(targetRowIdx);
+    return currentVideoId;
+  }
+  currentIndex = targetRowIdx;
+  const r = currentFiltered[targetRowIdx];
+  currentVideoId = r[1];
+  pendingVideoId = '';
+  pendingAutoPlay = false;
+
+  const prefix = restoredFromStorage && mainDeckPos > 0
+    ? `💾 이어듣기 (${nf.format(mainDeckPos + 1)}번째 카드): `
+    : `🃏 첫 카드 선곡 (${nf.format(mainDeckPos + 1)}번째 카드): `;
+
+  updateNowPlayingUI(r, prefix);
+
+  const badge = document.getElementById('jbStateBadge');
+  if (restoredFromStorage && mainDeckPos > 0) {
+    badge.textContent = `💾 이전 종료 위치(${nf.format(mainDeckPos + 1)}번째 카드) 복원 완료 · 1곡 순차 로드`;
+  } else {
+    badge.textContent = '🃏 피셔-예이츠 덱 준비 완료 ([▶ 연속 재생 시작]을 누르세요)';
+  }
+  badge.style.color = 'var(--green)';
+  document.getElementById('jbStartBtn').textContent = '▶ 연속 재생 시작';
+  hasStartedPlayback = false;
+
+  if (ytPlayerReady && ytPlayer && typeof ytPlayer.cueVideoById === 'function') {
+    try { ytPlayer.cueVideoById(currentVideoId); } catch (e) {}
+  } else {
+    const iframeEl = document.getElementById('ytPlayerContainer');
+    if (iframeEl) {
+      iframeEl.src = buildEmbedUrl(currentVideoId, false);
+    }
+  }
+  return currentVideoId;
+}
+
+function initYouTubePlayerInstance() {
+  if (ytPlayer || !(window.YT && window.YT.Player)) return;
+  const iframeEl = document.getElementById('ytPlayerContainer');
+  if (!iframeEl || iframeEl.src === 'about:blank') return;
+  try {
+    ytPlayer = new YT.Player('ytPlayerContainer', {
+      events: {
+        onReady: onPlayerReady,
+        onStateChange: onPlayerStateChange,
+        onError: onPlayerError
+      }
+    });
+  } catch (e) {}
+}
+
+window.onYouTubeIframeAPIReady = function() {
+  initYouTubePlayerInstance();
+};
+
+function safeGetCurrentPlayerVideoId() {
+  if (ytPlayerReady && ytPlayer && typeof ytPlayer.getVideoData === 'function') {
+    try {
+      const vd = ytPlayer.getVideoData();
+      if (vd && vd.video_id) return vd.video_id;
+    } catch (e) {}
+  }
+  return '';
+}
+
+function loadSingleVideoIntoPlayer(vid, autoPlay) {
+  if (!vid) return;
+  if (ytPlayerReady && ytPlayer) {
+    try {
+      if (autoPlay && typeof ytPlayer.loadVideoById === 'function') {
+        ytPlayer.loadVideoById(vid);
+        pendingVideoId = '';
+        pendingAutoPlay = false;
+        return;
+      }
+      if (!autoPlay && typeof ytPlayer.cueVideoById === 'function') {
+        ytPlayer.cueVideoById(vid);
+        pendingVideoId = '';
+        pendingAutoPlay = false;
+        return;
+      }
+    } catch (e) {}
+  }
+  pendingVideoId = vid;
+  pendingAutoPlay = autoPlay;
+  const iframeEl = document.getElementById('ytPlayerContainer');
+  if (iframeEl) {
+    iframeEl.src = buildEmbedUrl(vid, autoPlay);
+    if (!ytPlayer && window.YT && window.YT.Player) {
+      initYouTubePlayerInstance();
+    }
+  }
+}
+
+function onPlayerReady() {
+  ytPlayerReady = true;
+  const badge = document.getElementById('jbStateBadge');
+  if (pendingVideoId) {
+    const targetVid = pendingVideoId;
+    const ap = pendingAutoPlay;
+    pendingVideoId = '';
+    pendingAutoPlay = false;
+    hasStartedPlayback = ap;
+    const loadedVid = safeGetCurrentPlayerVideoId();
+    const curState = (ytPlayer && typeof ytPlayer.getPlayerState === 'function') ? ytPlayer.getPlayerState() : -1;
+    if (loadedVid !== targetVid) {
+      loadSingleVideoIntoPlayer(targetVid, ap);
+    } else if (ap && curState !== 1 && curState !== 3 && typeof ytPlayer.playVideo === 'function') {
+      try { ytPlayer.playVideo(); } catch (e) {}
+    }
+  } else if (badge && !hasStartedPlayback) {
+    badge.textContent = '✅ YouTube 공식 플레이어 준비 완료 ([▶ 연속 재생 시작]을 누르세요)';
+    badge.style.color = 'var(--green)';
+  }
+}
+
+function handleStateCode(stateCode) {
+  const badge = document.getElementById('jbStateBadge');
+  const startBtn = document.getElementById('jbStartBtn');
+  if (!badge || !startBtn) return;
+
+  if (stateCode === 1) { // PLAYING
+    clearTimeout(skipTimer);
+    hasStartedPlayback = true;
+    consecutiveErrors = 0;
+    badge.textContent = '▶ 공식 플레이어 재생 중';
+    badge.style.color = 'var(--green)';
+    startBtn.textContent = '⏸ 일시정지';
+    updateMediaSessionState('playing');
+  } else if (stateCode === 2) { // PAUSED
+    badge.textContent = '⏸ 일시정지됨';
+    badge.style.color = 'var(--gold)';
+    startBtn.textContent = '▶ 계속 재생';
+    updateMediaSessionState('paused');
+  } else if (stateCode === 3) { // BUFFERING
+    badge.textContent = '⏳ 불러오는 중...';
+    badge.style.color = 'var(--accent)';
+  } else if (stateCode === 5) { // CUED
+    if (hasStartedPlayback && ytPlayerReady && ytPlayer && typeof ytPlayer.playVideo === 'function') {
+      try { ytPlayer.playVideo(); } catch (e) {}
+    }
+  } else if (stateCode === 0) { // ENDED
+    // Deduplicate rapid ENDED signals (prevents double-skipping)
+    const now = Date.now();
+    const endKey = currentVideoId;
+    if (endKey && endKey === lastEndedKey && (now - lastEndedTime) < 1500) {
+      return;
+    }
+    lastEndedKey = endKey;
+    lastEndedTime = now;
+
+    badge.textContent = '⏭ 다음 곡 불러오는 중...';
+    badge.style.color = 'var(--accent)';
+    playNextTrack(true);
+  }
+}
+
+function onPlayerStateChange(event) {
+  ytSdkEventsWorking = true;
+  handleStateCode(event.data);
+}
+
+// Fallback postMessage listener ONLY when YouTube IFrame SDK events aren't attached
+window.addEventListener('message', (e) => {
+  if (!e.origin || !e.origin.includes('youtube.com')) return;
+  try {
+    const data = typeof e.data === 'string' ? JSON.parse(e.data) : e.data;
+    if (!data) return;
+    if (data.event === 'infoDelivery' && data.info) {
+      if (!ytSdkEventsWorking && typeof data.info.playerState === 'number') {
+        handleStateCode(data.info.playerState);
+      }
+    } else if (!ytSdkEventsWorking && data.event === 'onStateChange' && typeof data.info === 'number') {
+      handleStateCode(data.info);
+    } else if (!ytSdkEventsWorking && data.event === 'onError' && typeof data.info === 'number') {
+      onPlayerError({ data: data.info });
+    }
+  } catch (err) {}
+});
+
+function onPlayerError(event) {
+  ytSdkEventsWorking = true;
+  consecutiveErrors++;
+  const code = event ? event.data : 0;
+  const failedRow = (currentIndex >= 0 && currentFiltered[currentIndex]) ? currentFiltered[currentIndex] : null;
+  showErrorNotice(code, failedRow);
+
+  const badge = document.getElementById('jbStateBadge');
+  clearTimeout(skipTimer);
+  if (consecutiveErrors > 15) {
+    if (badge) {
+      badge.textContent = '⚠ 연속 재생 제한 감지 — 위 YouTube 원곡 링크 또는 [유튜브 앱 50곡 연속 열기]를 이용해 주세요';
+      badge.style.color = 'var(--rose)';
+    }
+    return;
+  }
+  if (badge) {
+    badge.textContent = `⚠ 외부 퍼가기 제한 곡(코드 ${code}) → 잠시 후 다음 곡으로 이동합니다`;
+    badge.style.color = 'var(--rose)';
+  }
+  skipTimer = setTimeout(() => {
+    playNextTrack(true);
+  }, 1800);
+}
+
+function highlightPlayingRow(vid) {
+  if (lastHighlightedEl) {
+    lastHighlightedEl.classList.remove('now-playing');
+    lastHighlightedEl = null;
+  }
+  const row = document.getElementById('vid-row-' + vid);
+  if (row) {
+    row.classList.add('now-playing');
+    lastHighlightedEl = row;
+  }
+}
+
+function playTrackAtIndex(idx) {
+  if (!currentFiltered.length) return;
+  if (idx < 0) idx = currentFiltered.length - 1;
+  if (idx >= currentFiltered.length) idx = 0;
+
+  clearTimeout(skipTimer);
+  currentIndex = idx;
+  const r = currentFiltered[idx];
+  currentVideoId = r[1];
+  hasStartedPlayback = true;
+
+  syncDeckCursorToRowIdx(idx);
+
+  const badge = document.getElementById('jbStateBadge');
+  badge.textContent = '⏳ 곡 불러오는 중...';
+  badge.style.color = 'var(--accent)';
+  document.getElementById('jbStartBtn').textContent = '⏸ 일시정지';
+  updateNowPlayingUI(r, '');
+
+  loadSingleVideoIntoPlayer(currentVideoId, true);
+}
+
+function sendIframeCommand(funcName) {
+  const iframeEl = document.getElementById('ytPlayerContainer');
+  if (iframeEl && iframeEl.contentWindow) {
+    iframeEl.contentWindow.postMessage(JSON.stringify({ event: 'command', func: funcName, args: [] }), '*');
+  }
+}
+
+function pauseJukeboxSafely() {
+  clearTimeout(skipTimer);
+  if (ytPlayerReady && ytPlayer && typeof ytPlayer.pauseVideo === 'function') {
+    try { ytPlayer.pauseVideo(); } catch (e) {}
+  } else {
+    sendIframeCommand('pauseVideo');
+  }
+}
+
+function playByVideoId(vid) {
+  const idx = currentFiltered.findIndex(r => r[1] === vid);
+  if (idx !== -1) {
+    consecutiveErrors = 0;
+    dismissErrorNotice();
+    playTrackAtIndex(idx);
+  }
+}
+
+function startOrToggleJukebox() {
+  if (!currentFiltered.length) return;
+  if (currentIndex === -1) {
+    let firstIdx = 0;
+    if (shuffleMode === 'deck') {
+      firstIdx = isFilterActive ? filterDeck[filterDeckPos] : mainDeck[mainDeckPos];
+    } else if (shuffleMode === 'dice') {
+      firstIdx = Math.floor(Math.random() * currentFiltered.length);
+    }
+    playTrackAtIndex(firstIdx);
+    return;
+  }
+  if (!hasStartedPlayback) {
+    if (ytPlayerReady && ytPlayer && typeof ytPlayer.playVideo === 'function') {
+      const loadedVid = safeGetCurrentPlayerVideoId();
+      if (!loadedVid || loadedVid === currentVideoId) {
+        hasStartedPlayback = true;
+        try {
+          ytPlayer.playVideo();
+          return;
+        } catch (e) {}
+      }
+    }
+    playTrackAtIndex(currentIndex);
+    return;
+  }
+  if (ytPlayerReady && ytPlayer && typeof ytPlayer.getPlayerState === 'function') {
+    const st = ytPlayer.getPlayerState();
+    if (st === 1 || st === 3) {
+      ytPlayer.pauseVideo();
+    } else {
+      ytPlayer.playVideo();
+    }
+  } else {
+    const startBtn = document.getElementById('jbStartBtn');
+    if (startBtn.textContent.includes('일시정지')) {
+      sendIframeCommand('pauseVideo');
+      handleStateCode(2);
+    } else {
+      sendIframeCommand('playVideo');
+      handleStateCode(1);
+    }
+  }
+}
+
+function playNextTrack(fromAutoAdvance) {
+  if (!currentFiltered.length) return;
+  if (!fromAutoAdvance) {
+    consecutiveErrors = 0;
+    dismissErrorNotice();
+  }
+  clearTimeout(skipTimer);
+
+  if (shuffleMode === 'deck') {
+    if (isFilterActive) {
+      filterDeckPos++;
+      if (filterDeckPos >= filterDeck.length) {
+        filterDeck = buildFisherYatesDeck(currentFiltered.length);
+        filterDeckPos = 0;
+      }
+      playTrackAtIndex(filterDeck[filterDeckPos]);
+    } else {
+      mainDeckPos++;
+      if (mainDeckPos >= mainDeck.length) {
+        mainDeck = buildFisherYatesDeck(RAW_ROWS.length);
+        mainDeckPos = 0;
+        saveMainDeckToStorage();
+      } else {
+        saveMainPosToStorage();
+      }
+      playTrackAtIndex(mainDeck[mainDeckPos]);
+    }
+  } else if (shuffleMode === 'dice') {
+    let nextIdx = Math.floor(Math.random() * currentFiltered.length);
+    if (currentFiltered.length > 1 && nextIdx === currentIndex) {
+      nextIdx = (nextIdx + 1) % currentFiltered.length;
+    }
+    playTrackAtIndex(nextIdx);
+  } else {
+    playTrackAtIndex((currentIndex + 1) % currentFiltered.length);
+  }
+}
+
+function playPrevTrack() {
+  if (!currentFiltered.length) return;
+  consecutiveErrors = 0;
+  dismissErrorNotice();
+  clearTimeout(skipTimer);
+
+  if (shuffleMode === 'deck') {
+    if (isFilterActive) {
+      filterDeckPos = filterDeckPos > 0 ? filterDeckPos - 1 : 0;
+      playTrackAtIndex(filterDeck[filterDeckPos]);
+    } else {
+      mainDeckPos = mainDeckPos > 0 ? mainDeckPos - 1 : 0;
+      saveMainPosToStorage();
+      playTrackAtIndex(mainDeck[mainDeckPos]);
+    }
+  } else if (shuffleMode === 'dice') {
+    if (diceHistory.length >= 2) {
+      diceHistory.pop();
+      const prevIdx = diceHistory.pop();
+      playTrackAtIndex(prevIdx);
+    } else {
+      playNextTrack(false);
+    }
+  } else {
+    playTrackAtIndex(currentIndex > 0 ? currentIndex - 1 : 0);
+  }
+}
+
+function syncShuffleModeButtons() {
+  const deckBtn = document.getElementById('jbDeckBtn');
+  const diceBtn = document.getElementById('jbDiceBtn');
+  const reshuffleBtn = document.getElementById('jbReshuffleBtn');
+  if (!deckBtn || !diceBtn) return;
+
+  const isDeck = (shuffleMode === 'deck');
+  const isDice = (shuffleMode === 'dice');
+
+  deckBtn.textContent = isDeck ? '🃏 피셔 덱 셔플: 켜짐' : '🃏 피셔 덱 셔플: 꺼짐';
+  deckBtn.classList.toggle('active-mode', isDeck);
+
+  diceBtn.textContent = isDice ? '🎲 주사위 랜덤(무저장): 켜짐' : '🎲 주사위 랜덤(무저장): 꺼짐';
+  diceBtn.classList.toggle('active-mode', isDice);
+
+  if (reshuffleBtn) {
+    reshuffleBtn.style.opacity = isDeck ? '1' : '0.55';
+  }
+  const qEl = document.getElementById('jbQueuePos');
+  if (qEl) qEl.textContent = formatQueueStatusText();
+}
+
+function toggleDeckShuffle() {
+  if (shuffleMode === 'deck') {
+    shuffleMode = 'seq';
+    syncShuffleModeButtons();
+  } else {
+    shuffleMode = 'deck';
+    const targetIdx = isFilterActive ? filterDeck[filterDeckPos] : mainDeck[mainDeckPos];
+    syncShuffleModeButtons();
+    if (hasStartedPlayback && targetIdx !== undefined) {
+      playTrackAtIndex(targetIdx);
+    }
+  }
+}
+
+function toggleDiceShuffle() {
+  if (shuffleMode === 'dice') {
+    shuffleMode = 'seq';
+    syncShuffleModeButtons();
+  } else {
+    shuffleMode = 'dice';
+    syncShuffleModeButtons();
+    if (currentFiltered.length) {
+      const randIdx = Math.floor(Math.random() * currentFiltered.length);
+      playTrackAtIndex(randIdx);
+    }
+  }
+}
+
+function toggleTheaterMode() {
+  const panel = document.getElementById('jukeboxPanel');
+  const tBtn = document.getElementById('jbTheaterBtn');
+  const fBtn = document.getElementById('jbFullscreenBtn');
+
+  panel.classList.remove('fullscreen-mode');
+  fBtn.classList.remove('active-mode');
+  fBtn.textContent = '⛶ 꽉 찬 전체화면 (연속재생 유지)';
+
+  const isTheater = panel.classList.toggle('theater-mode');
+  tBtn.classList.toggle('active-mode', isTheater);
+  tBtn.textContent = isTheater ? '📺 기본 크기로 줄이기' : '📺 크게 보기 (극장 모드)';
+  if (isTheater) {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+}
+
+function toggleFullscreenMode() {
+  const panel = document.getElementById('jukeboxPanel');
+  const fBtn = document.getElementById('jbFullscreenBtn');
+  const tBtn = document.getElementById('jbTheaterBtn');
+
+  panel.classList.remove('theater-mode');
+  tBtn.classList.remove('active-mode');
+  tBtn.textContent = '📺 크게 보기 (극장 모드)';
+
+  const isFs = panel.classList.toggle('fullscreen-mode');
+  fBtn.classList.toggle('active-mode', isFs);
+  fBtn.textContent = isFs ? '✕ 전체화면 닫기 (목록 보기)' : '⛶ 꽉 찬 전체화면 (연속재생 유지)';
+
+  if (isFs) {
+    if (panel.requestFullscreen) {
+      panel.requestFullscreen().catch(() => {});
+    } else if (panel.webkitRequestFullscreen) {
+      panel.webkitRequestFullscreen();
+    }
+  } else {
+    if (document.fullscreenElement && document.exitFullscreen) {
+      document.exitFullscreen().catch(() => {});
+    }
+  }
+}
+
+document.addEventListener('fullscreenchange', () => {
+  const panel = document.getElementById('jukeboxPanel');
+  const fBtn = document.getElementById('jbFullscreenBtn');
+  if (panel && fBtn && !document.fullscreenElement && panel.classList.contains('fullscreen-mode')) {
+    panel.classList.remove('fullscreen-mode');
+    fBtn.classList.remove('active-mode');
+    fBtn.textContent = '⛶ 꽉 찬 전체화면 (연속재생 유지)';
+  }
+});
+
+function scrollToCurrentPlaying() {
+  const panel = document.getElementById('jukeboxPanel');
+  if (panel && panel.classList.contains('fullscreen-mode')) {
+    toggleFullscreenMode();
+  }
+  if (currentIndex < 0) return;
+  if (renderedCount <= currentIndex) {
+    appendNextTableBatch(currentIndex - renderedCount + 100);
+  }
+  const row = document.getElementById('vid-row-' + currentVideoId);
+  if (row) {
+    row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+}
+
+function build50QueueIds(startVideoId) {
+  if (!currentFiltered.length) return [];
+  const ids = [];
+  if (shuffleMode === 'deck') {
+    const deck = isFilterActive ? filterDeck : mainDeck;
+    let startPos = isFilterActive ? filterDeckPos : mainDeckPos;
+    if (startVideoId) {
+      const rowIdx = currentFiltered.findIndex(r => r[1] === startVideoId);
+      if (rowIdx !== -1) {
+        const foundPos = deck.indexOf(rowIdx);
+        if (foundPos !== -1) startPos = foundPos;
+      }
+    }
+    for (let i = 0; i < deck.length && ids.length < 50; i++) {
+      const rIdx = deck[(startPos + i) % deck.length];
+      if (currentFiltered[rIdx]) ids.push(currentFiltered[rIdx][1]);
+    }
+  } else if (shuffleMode === 'dice') {
+    const used = new Set();
+    if (startVideoId) {
+      used.add(startVideoId);
+      ids.push(startVideoId);
+    }
+    const maxTarget = Math.min(50, currentFiltered.length);
+    let guard = 0;
+    while (ids.length < maxTarget && guard < 500) {
+      guard++;
+      const rIdx = Math.floor(Math.random() * currentFiltered.length);
+      const vid = currentFiltered[rIdx][1];
+      if (!used.has(vid)) {
+        used.add(vid);
+        ids.push(vid);
+      }
+    }
+  } else {
+    let startIdx = currentIndex >= 0 ? currentIndex : 0;
+    if (startVideoId) {
+      const found = currentFiltered.findIndex(r => r[1] === startVideoId);
+      if (found !== -1) startIdx = found;
+    }
+    for (let i = 0; i < currentFiltered.length && ids.length < 50; i++) {
+      ids.push(currentFiltered[(startIdx + i) % currentFiltered.length][1]);
+    }
+  }
+  return ids;
+}
+
+function openYouTubeQueueStartingAt(startVid) {
+  const ids = build50QueueIds(startVid);
+  if (!ids.length) return;
+  const url = 'https://www.youtube.com/watch_videos?video_ids=' + ids.join(',');
+  window.open(url, '_blank', 'noopener');
+}
+
+function openYouTube50Queue() {
+  const startVid = currentVideoId || (shuffleMode !== 'seq' ? '' : (currentFiltered[0] ? currentFiltered[0][1] : ''));
+  const ids = build50QueueIds(startVid);
+  if (!ids.length) return;
+  const url = 'https://www.youtube.com/watch_videos?video_ids=' + ids.join(',');
+  window.open(url, '_blank', 'noopener');
+}
+
+function setupMediaSession(r) {
+  if (!('mediaSession' in navigator)) return;
+  try {
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: r[2],
+      artist: r[3],
+      album: 'YouTube 100M+ Music Videos',
+      artwork: [
+        { src: `https://i.ytimg.com/vi/${r[1]}/mqdefault.jpg`, sizes: '320x180', type: 'image/jpeg' },
+        { src: `https://i.ytimg.com/vi/${r[1]}/hqdefault.jpg`, sizes: '480x360', type: 'image/jpeg' }
+      ]
+    });
+    navigator.mediaSession.setActionHandler('play', () => { if (ytPlayer) ytPlayer.playVideo(); });
+    navigator.mediaSession.setActionHandler('pause', () => { if (ytPlayer) ytPlayer.pauseVideo(); });
+    navigator.mediaSession.setActionHandler('previoustrack', () => playPrevTrack());
+    navigator.mediaSession.setActionHandler('nexttrack', () => playNextTrack(false));
+  } catch (e) {}
+}
+
+function updateMediaSessionState(state) {
+  if ('mediaSession' in navigator) {
+    try { navigator.mediaSession.playbackState = state; } catch (e) {}
+  }
+}
+
+// ================= ULTRA-LIGHT PROGRESSIVE TABLE ENGINE =================
+let renderedCount = 0;
+let showThumbGlobal = false;
+let activeRegionGroupFilter = 'all';
+
+function switchRegionGroupTab(rg) {
+  activeRegionGroupFilter = rg || 'all';
+  document.querySelectorAll('.nav-row-regions a').forEach(a => a.classList.remove('active'));
+  const target = document.getElementById('nav-tab-' + activeRegionGroupFilter);
+  if (target) target.classList.add('active');
+  applyFiltersAndRender(false);
+}
+
+function buildRowHtml(r, showThumb, displayRank) {
+  const vid = r[1];
+  const views = r[5];
+  const vCls = views >= 1000000000 ? 'views-billion' : 'views-strong';
+  const activeCls = (vid === currentVideoId) ? ' class="now-playing"' : '';
+  const thumbTd = showThumb
+    ? `<td><img class="thumb-img" style="cursor:pointer" onclick="playByVideoId('${vid}')" loading="lazy" decoding="async" src="https://i.ytimg.com/vi/${vid}/mqdefault.jpg" alt=""></td>`
+    : '';
+  const catLabel = CAT_MAP[r[10]] ? `${r[10]} (${CAT_MAP[r[10]]})` : r[10];
+  const rg = r[14] || 'other';
+  const sr = r[15] || rg;
+  const regLabel = SUB_REG_MAP[sr] || sr;
+  const srcHtml = r[13] > 0
+    ? `<a class="src-link-btn" href="video_sources.html?v=${vid}" target="_blank" title="클릭하여 수집 출처 ${r[13]}곳 보기">🔗 ${r[13]}곳</a>`
+    : '-';
+
+  return `<tr id="vid-row-${vid}"${activeCls}>` +
+    `<td class="num rank-cell">${nf.format(displayRank)}</td>` +
+    thumbTd +
+    `<td style="white-space:nowrap">` +
+      `<button class="play-inline-btn" onclick="playByVideoId('${vid}')" title="상단 주크박스에서 즉시 연속 재생">▶ 재생</button>` +
+      `<a class="yt-open-btn" href="https://www.youtube.com/watch?v=${vid}" onclick="openYouTubeQueueStartingAt('${vid}'); return false;" aria-label="이 곡부터 50곡 연속 재생 대기열로 유튜브 새 탭에서 열기" title="이 곡부터 50곡 연속 재생 대기열로 유튜브 새 탭에서 열기"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>` +
+    `</td>` +
+    `<td class="title-main" onclick="playByVideoId('${vid}')" title="클릭하면 상단 주크박스에서 즉시 재생됩니다">${esc(r[2])}</td>` +
+    `<td><a style="color:var(--muted)" href="https://www.youtube.com/channel/${r[4]}" target="_blank" rel="noopener">${esc(r[3])}</a></td>` +
+    `<td><span class="badge b-reg-${rg}">${esc(regLabel)}</span></td>` +
+    `<td class="num ${vCls}">${nf.format(views)}<span class="kor-unit">${fmtKorEok(views)}</span></td>` +
+    `<td class="num">${nf.format(r[6])}</td>` +
+    `<td class="num">${nf.format(r[7])}</td>` +
+    `<td style="white-space:nowrap">${r[8]}</td>` +
+    `<td class="num">${fmtDur(r[9])}</td>` +
+    `<td style="white-space:nowrap">${esc(catLabel)}</td>` +
+    `<td><span class="badge b-${r[11]}">${r[11]}</span></td>` +
+    `<td class="num" style="color:var(--muted)">${r[12] ? nf.format(r[12]) : '-'}</td>` +
+    `<td class="num">${srcHtml}</td>` +
+    `</tr>`;
+}
+
+function updateStatusText() {
+  const total = currentFiltered.length;
+  const sentinel = document.getElementById('loadMoreSentinel');
+  if (total === 0) {
+    const tb = document.getElementById('tableBody');
+    if (tb) {
+      tb.innerHTML = '<tr><td colspan="15" style="text-align:center;padding:24px;color:var(--muted);">조건에 일치하는 영상이 없습니다 (0개).</td></tr>';
+    }
+    if (sentinel) sentinel.style.display = 'none';
+    return;
+  }
+  if (sentinel) {
+    sentinel.style.display = (renderedCount >= total) ? 'none' : 'block';
+  }
+}
+
+function appendNextTableBatch(batchSize) {
+  const total = currentFiltered.length;
+  if (renderedCount >= total) return;
+  const end = Math.min(renderedCount + batchSize, total);
+  const parts = new Array(end - renderedCount);
+  for (let i = renderedCount; i < end; i++) {
+    parts[i - renderedCount] = buildRowHtml(currentFiltered[i], showThumbGlobal, i + 1);
+  }
+  document.getElementById('tableBody').insertAdjacentHTML('beforeend', parts.join(''));
+  renderedCount = end;
+  if (currentVideoId) highlightPlayingRow(currentVideoId);
+  updateStatusText();
+}
+
+function renderAllRemainingRows() {
+  const total = currentFiltered.length;
+  if (renderedCount >= total) return;
+  const CHUNK = 1500;
+  function step() {
+    if (renderedCount < currentFiltered.length) {
+      appendNextTableBatch(CHUNK);
+      if (renderedCount < currentFiltered.length) {
+        requestAnimationFrame(step);
+      }
+    }
+  }
+  step();
+}
+
+function syncSortHeaderIndicators(sortKey) {
+  const parts = String(sortKey || 'views_desc').split('_');
+  const activeCol = parts[0];
+  const activeDir = parts[1] || 'desc';
+  document.querySelectorAll('thead th.sortable').forEach(th => {
+    const col = th.getAttribute('data-sort');
+    const arrow = th.querySelector('.sort-arrow');
+    if (col === activeCol) {
+      th.classList.add('sort-active');
+      if (arrow) arrow.textContent = activeDir === 'asc' ? '▲' : '▼';
+    } else {
+      th.classList.remove('sort-active');
+      if (arrow) arrow.textContent = '⇅';
+    }
+  });
+}
+
+function toggleColumnSort(col) {
+  const sortEl = document.getElementById('sortSelect');
+  const cur = sortEl ? sortEl.value : 'views_desc';
+  const next = (cur === col + '_desc') ? (col + '_asc') : (col + '_desc');
+  if (sortEl) sortEl.value = next;
+  applyFiltersAndRender(false);
+}
+
+function applyFiltersAndRender(isInitialSync) {
+  const searchEl = document.getElementById('searchInput');
+  const subEl = document.getElementById('subtypeFilter');
+  const subRegEl = document.getElementById('subRegionFilter');
+  const tierEl = document.getElementById('tierFilter');
+  const sortEl = document.getElementById('sortSelect');
+  const thumbEl = document.getElementById('thumbToggle');
+
+  const q = searchEl ? searchEl.value.trim().toLowerCase() : '';
+  const sub = subEl ? subEl.value : '';
+  const subReg = subRegEl ? subRegEl.value : '';
+  const minV = Number(tierEl ? (tierEl.value || 0) : 0);
+  const sortKey = sortEl ? sortEl.value : 'views_desc';
+  showThumbGlobal = thumbEl ? thumbEl.checked : false;
+  syncSortHeaderIndicators(sortKey);
+
+  const thEl = document.getElementById('thumbHeader');
+  if (thEl) thEl.style.display = showThumbGlobal ? '' : 'none';
+
+  let list = RAW_ROWS.filter(r => {
+    if (activeRegionGroupFilter !== 'all' && r[14] !== activeRegionGroupFilter) return false;
+    if (sub && r[11] !== sub) return false;
+    if (subReg && r[15] !== subReg) return false;
+    if (minV > 0 && r[5] < minV) return false;
+    if (q) {
+      const hay = (r[1] + ' ' + r[2] + ' ' + r[3] + ' ' + (SUB_REG_MAP[r[15]] || '')).toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  const cmpAscPos = (va, vb) => (!va && !vb) ? 0 : !va ? 1 : !vb ? -1 : va - vb;
+  list = list.slice();
+  if (sortKey === 'views_desc') list.sort((a,b) => b[5] - a[5]);
+  else if (sortKey === 'views_asc') list.sort((a,b) => cmpAscPos(a[5], b[5]));
+  else if (sortKey === 'likes_desc') list.sort((a,b) => b[6] - a[6]);
+  else if (sortKey === 'likes_asc') list.sort((a,b) => cmpAscPos(a[6], b[6]));
+  else if (sortKey === 'comments_desc') list.sort((a,b) => b[7] - a[7]);
+  else if (sortKey === 'comments_asc') list.sort((a,b) => cmpAscPos(a[7], b[7]));
+  else if (sortKey === 'pub_desc') list.sort((a,b) => (!a[8] && !b[8]) ? 0 : !a[8] ? 1 : !b[8] ? -1 : b[8].localeCompare(a[8]));
+  else if (sortKey === 'pub_asc') list.sort((a,b) => (!a[8] && !b[8]) ? 0 : !a[8] ? 1 : !b[8] ? -1 : a[8].localeCompare(b[8]));
+  else if (sortKey === 'dur_desc') list.sort((a,b) => b[9] - a[9]);
+  else if (sortKey === 'dur_asc') list.sort((a,b) => cmpAscPos(a[9], b[9]));
+  else if (sortKey === 'seed_desc') list.sort((a,b) => b[12] - a[12]);
+  else if (sortKey === 'seed_asc') list.sort((a,b) => cmpAscPos(a[12], b[12]));
+
+  currentFiltered = list;
+  isFilterActive = Boolean(activeRegionGroupFilter !== 'all' || q || sub || subReg || minV > 0 || sortKey !== 'views_desc');
+  if (isFilterActive) {
+    filterDeck = buildFisherYatesDeck(currentFiltered.length);
+    filterDeckPos = 0;
+  }
+  if (currentVideoId) {
+    currentIndex = currentFiltered.findIndex(r => r[1] === currentVideoId);
+  }
+  const qPosEl = document.getElementById('jbQueuePos');
+  if (qPosEl) qPosEl.textContent = formatQueueStatusText();
+
+  document.getElementById('tableBody').innerHTML = '';
+  renderedCount = 0;
+  lastHighlightedEl = null;
+
+  appendNextTableBatch(250);
+  if (currentFiltered.length === 0) updateStatusText();
+}
+
+function jumpToRow(rankNum) {
+  if (!currentFiltered.length) return;
+  const targetIdx = Math.min(Math.max(0, rankNum - 1), currentFiltered.length - 1);
+  if (renderedCount <= targetIdx) {
+    appendNextTableBatch(targetIdx - renderedCount + 50);
+  }
+  const rows = document.querySelectorAll('#tableBody tr');
+  if (!rows.length) return;
+  const el = rows[Math.min(targetIdx, rows.length - 1)];
+  el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  el.style.outline = '2px solid var(--accent)';
+  setTimeout(() => { if (el) el.style.outline = ''; }, 1800);
+}
+
+function initTableObserverAndListeners() {
+  if ('IntersectionObserver' in window) {
+    const sentinel = document.getElementById('loadMoreSentinel');
+    if (sentinel) {
+      const io = new IntersectionObserver((entries) => {
+        if (entries[0] && entries[0].isIntersecting) {
+          appendNextTableBatch(300);
+        }
+      }, { rootMargin: '600px' });
+      io.observe(sentinel);
+    }
+  }
+  let debounceTimer = null;
+  const searchEl = document.getElementById('searchInput');
+  if (searchEl) {
+    searchEl.addEventListener('input', () => {
+      clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(() => applyFiltersAndRender(false), 120);
+    });
+  }
+  ['subtypeFilter', 'subRegionFilter', 'tierFilter', 'sortSelect'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener('change', () => applyFiltersAndRender(false));
+  });
+  const thumbEl = document.getElementById('thumbToggle');
+  if (thumbEl) thumbEl.addEventListener('change', () => applyFiltersAndRender(true));
+}
+
+function loadYouTubeIframeApiScript() {
+  if (window.YT && window.YT.Player) {
+    initYouTubePlayerInstance();
+    return;
+  }
+  if (document.getElementById('yt-iframe-api-script')) return;
+  const tag = document.createElement('script');
+  tag.id = 'yt-iframe-api-script';
+  tag.src = 'https://www.youtube.com/iframe_api';
+  tag.async = true;
+  document.head.appendChild(tag);
+}
+
+
+RAW_ROWS = INITIAL_ROWS;
+currentFiltered = RAW_ROWS;
+PAGE_STORAGE_KEY = 'utubeinfo_fy_deck_v1_region_ar';
+
+initTableObserverAndListeners();
+cueInitialDeckTrack(false);
+applyFiltersAndRender(true);
+loadYouTubeIframeApiScript();
+</script>
+</body>
+</html>

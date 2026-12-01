@@ -1,0 +1,1844 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🇹🇷 터키어 공식 뮤직비디오 1억 뷰+</title>
+<style>
+:root {
+  --bg: #F4EFE4;
+  --panel: #FCFAF6;
+  --panel-hover: #F1ECE1;
+  --border: #D8CFC0;
+  --text: #2B2520;
+  --muted: #635B53;
+  --accent: #8B5E34;
+  --green: #15803D;
+  --gold: #B45309;
+  --rose: #C83226;
+  --purple: #6D28D9;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Malgun Gothic', sans-serif;
+  background-color: var(--bg);
+  background-image: url("hanji.jpg?v=18");
+  background-repeat: repeat;
+  background-size: 900px 900px;
+  color: var(--text);
+  line-height: 1.45;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.top-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(244, 239, 228, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  padding: 8px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.nav-row {
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.nav-row-regions {
+  padding-top: 6px;
+  padding-bottom: 4px;
+  border-top: 1px solid rgba(216, 207, 192, 0.75);
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(139, 94, 52, 0.35) transparent;
+}
+.nav-row-regions > * {
+  flex-shrink: 0;
+}
+.nav-row-regions::-webkit-scrollbar { height: 5px; }
+.nav-row-regions::-webkit-scrollbar-thumb {
+  background: rgba(139, 94, 52, 0.35);
+  border-radius: 999px;
+}
+.top-nav .brand {
+  font-weight: 800;
+  color: #0E0C0B;
+  margin-right: 10px;
+  font-size: 14px;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.ver-badge {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  background: #EAE3D6;
+  border: 1px solid var(--border);
+  color: #3B342F;
+  vertical-align: middle;
+}
+.nav-group-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-right: 4px;
+  white-space: nowrap;
+}
+.nav-link {
+  padding: 5px 11px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+.nav-link:hover { color: #0E0C0B; border-color: var(--accent); text-decoration: none; }
+.nav-link.active {
+  background: #EAE3D6;
+  color: #0E0C0B;
+  border-color: var(--accent);
+}
+.nav-row-sources .nav-link,
+.nav-row-periods .nav-link {
+  border-radius: 999px;
+}
+.nav-row-sources .nav-link.active,
+.nav-row-periods .nav-link.active {
+  background: var(--panel);
+  color: #0E0C0B;
+  border-color: var(--accent);
+}
+.nav-link.reg-ko:hover, .nav-link.reg-ko.active { border-color: var(--accent); }
+.nav-link.reg-ko.active { background: #EAE3D6; color: #0E0C0B; }
+.nav-link.reg-en:hover, .nav-link.reg-en.active { border-color: var(--accent); }
+.nav-link.reg-en.active { background: #EAE3D6; color: #0E0C0B; }
+.nav-link.reg-ja:hover, .nav-link.reg-ja.active { border-color: var(--accent); }
+.nav-link.reg-ja.active { background: #EAE3D6; color: #0E0C0B; }
+.nav-link.reg-es:hover, .nav-link.reg-es.active { border-color: var(--accent); }
+.nav-link.reg-es.active { background: #EAE3D6; color: #0E0C0B; }
+.nav-link.reg-other:hover, .nav-link.reg-other.active { border-color: var(--accent); }
+.nav-link.reg-other.active { background: #EAE3D6; color: #0E0C0B; }
+.nav-row-regions .nav-link:hover,
+.nav-row-regions .nav-link.active {
+  background: #EAE3D6;
+  color: #0E0C0B;
+  border-color: var(--accent);
+}
+
+.container {
+  max-width: 1680px;
+  margin: 0 auto;
+  padding: 18px 20px;
+}
+.page-header h1 {
+  margin: 0 0 6px 0;
+  font-size: 23px;
+}
+.page-header p {
+  margin: 0 0 16px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.stat-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.stat-card .label { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+.stat-card .value { font-size: 22px; font-weight: 800; color: #0E0C0B; }
+.stat-card .sub { font-size: 12px; color: var(--green); margin-top: 2px; }
+
+/* Jukebox Sticky Player Panel - isolated layout containment for 0ms button response */
+.jukebox-panel {
+  position: sticky;
+  top: 84px;
+  z-index: 95;
+  contain: layout style;
+  background: rgba(252, 250, 246, 0.96);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 24px rgba(59, 52, 47, 0.09);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+.jukebox-video-box {
+  width: 400px;
+  height: 225px;
+  min-width: 200px;
+  min-height: 200px;
+  background: #000;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+}
+.jukebox-video-box iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.jukebox-panel.theater-mode {
+  position: relative;
+  top: 0;
+  flex-direction: column;
+  align-items: stretch;
+}
+.jukebox-panel.theater-mode .jukebox-video-box {
+  width: 100%;
+  height: min(68vh, 660px);
+}
+.jukebox-panel.fullscreen-mode {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 99999 !important;
+  width: 100vw !important;
+  height: 100dvh !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  border: none !important;
+  background: #000 !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: space-between !important;
+  padding: 8px 12px !important;
+  gap: 8px !important;
+}
+.jukebox-panel.fullscreen-mode .jukebox-video-box {
+  width: 100% !important;
+  flex: 1 1 auto !important;
+  height: calc(100dvh - 125px) !important;
+  border: none !important;
+  border-radius: 6px !important;
+}
+.jukebox-panel.fullscreen-mode .jukebox-info {
+  flex: 0 0 auto !important;
+  background: rgba(15, 23, 42, 0.92);
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+.jukebox-panel.fullscreen-mode .jukebox-meta {
+  display: none;
+}
+
+.jukebox-info {
+  flex: 1;
+  min-width: 260px;
+}
+.jukebox-status-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.jukebox-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: #0E0C0B;
+  margin: 0 0 4px 0;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.jukebox-meta {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.jukebox-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-items: center;
+}
+.jb-btn {
+  background: #F6F2E9;
+  color: #2B2520;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 13px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+  touch-action: manipulation;
+  transition: transform 0.06s, background 0.12s;
+}
+.jb-btn:active { transform: scale(0.95); }
+.jb-btn:hover { border-color: var(--accent); background: #EAE3D6; }
+.jb-btn.primary { background: #8B5E34; border-color: #6F4926; color: #fff; }
+.jb-btn.primary:hover { background: #6F4926; }
+.jb-btn.active-mode { background: rgba(21, 128, 61, 0.12); border-color: var(--green); color: var(--green); }
+.jb-btn.screen-btn { background: #F6F2E9; border-color: var(--border); color: #3B342F; }
+.jb-btn.screen-btn.active-mode { background: #3B342F; border-color: #2B2520; color: #fff; }
+.jukebox-panel.fullscreen-mode .jukebox-title { color: #fff; }
+.file-warn {
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: rgba(180, 83, 9, 0.12);
+  border: 1px solid rgba(180, 83, 9, 0.35);
+  color: #92400E;
+  font-size: 12px;
+  display: none;
+}
+.jb-error-notice {
+  margin-top: 8px;
+  padding: 7px 10px;
+  border-radius: 6px;
+  background: rgba(200, 50, 38, 0.1);
+  border: 1px solid rgba(200, 50, 38, 0.35);
+  color: #991B1B;
+  font-size: 12px;
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.jb-error-notice a {
+  color: var(--accent);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.jb-notice-close {
+  background: transparent;
+  border: 1px solid rgba(200, 50, 38, 0.45);
+  color: #991B1B;
+  border-radius: 4px;
+  padding: 2px 7px;
+  font-size: 11px;
+  cursor: pointer;
+}
+.jb-notice-close:hover { background: rgba(200, 50, 38, 0.15); color: #7F1D1D; }
+.site-footer {
+  max-width: 1680px;
+  margin: 28px auto 0 auto;
+  padding: 18px 20px 28px 20px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+.site-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.site-footer-links a {
+  color: var(--accent);
+  font-weight: 600;
+}
+.site-footer p {
+  margin: 4px 0;
+}
+
+.toolbar {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.toolbar input[type="search"], .toolbar select {
+  background: #F6F2E9;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 13px;
+}
+.toolbar input[type="search"] { min-width: 240px; flex: 1; }
+.btn {
+  background: #F6F2E9;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 7px 11px;
+  font-size: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  touch-action: manipulation;
+}
+.btn:hover { border-color: var(--accent); color: #0E0C0B; background: #EAE3D6; }
+.btn.active { background: #8B5E34; border-color: #6F4926; color: #fff; }
+.status-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.table-wrap {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+thead th {
+  position: sticky;
+  top: 0;
+  background: #EFE9DC;
+  color: var(--muted);
+  text-align: left;
+  padding: 10px 10px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+  font-weight: 700;
+}
+thead th.num, tbody td.num { text-align: right; font-variant-numeric: tabular-nums; }
+thead th.sortable {
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.12s, background 0.12s;
+}
+thead th.sortable:hover {
+  color: #0E0C0B;
+  background: #E5DDD0;
+}
+thead th.sortable.sort-active {
+  color: var(--accent);
+}
+.sort-arrow {
+  display: inline-block;
+  margin-left: 4px;
+  font-size: 10px;
+  opacity: 0.45;
+}
+thead th.sortable.sort-active .sort-arrow {
+  opacity: 1;
+  color: var(--accent);
+}
+tbody tr {
+  border-bottom: 1px solid #EAE3D6;
+}
+tbody tr:hover { background: var(--panel-hover); }
+tbody tr.now-playing {
+  background: rgba(139, 94, 52, 0.14) !important;
+  outline: 1px solid var(--accent);
+}
+tbody td {
+  padding: 8px 10px;
+  vertical-align: middle;
+}
+.rank-cell { font-weight: 700; color: var(--muted); width: 58px; }
+.vid-code {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12px;
+  color: var(--accent);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.play-inline-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  height: 27px;
+  background: #8B5E34;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 0 9px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-right: 6px;
+  touch-action: manipulation;
+}
+.play-inline-btn:hover { background: #6F4926; color: #fff; }
+.yt-open-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  width: 28px;
+  height: 27px;
+  border-radius: 5px;
+  background: #F6F2E9;
+  border: 1px solid var(--border);
+  color: #3B342F;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background 0.12s, color 0.12s, border-color 0.12s;
+}
+.yt-open-btn:hover {
+  background: #8B5E34;
+  border-color: #6F4926;
+  color: #fff;
+  text-decoration: none;
+}
+.thumb-img {
+  width: 72px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+  background: #EAE3D6;
+}
+.title-main { font-weight: 600; color: #0E0C0B; word-break: break-word; cursor: pointer; }
+.title-main:hover { color: var(--accent); }
+.views-strong { font-weight: 800; color: var(--green); white-space: nowrap; }
+.views-billion { font-weight: 800; color: var(--gold); white-space: nowrap; }
+.kor-unit { display: block; font-size: 11px; color: var(--muted); font-weight: 400; }
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.b-official_mv { background: rgba(21, 128, 61, 0.12); color: #166534; }
+.b-lyric_or_audio { background: rgba(3, 105, 161, 0.12); color: #075985; }
+.b-live_stage { background: rgba(109, 40, 217, 0.12); color: #5B21B6; }
+.b-art_track_audio { background: rgba(99, 91, 83, 0.14); color: #3B342F; }
+.b-performance_or_dance { background: rgba(180, 83, 9, 0.14); color: #92400E; }
+.b-shorts { background: rgba(200, 50, 38, 0.12); color: #991B1B; }
+.b-non_music { background: rgba(194, 65, 12, 0.14); color: #9A3412; }
+.b-active { background: rgba(21, 128, 61, 0.12); color: #166534; }
+.b-unavailable { background: rgba(200, 50, 38, 0.12); color: #991B1B; }
+.b-reg-ko { background: rgba(167, 139, 250, 0.18); color: #c4b5fd; }
+.b-reg-en { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; }
+.b-reg-ja { background: rgba(251, 113, 133, 0.18); color: #fda4af; }
+.b-reg-es { background: rgba(251, 191, 36, 0.18); color: #fde68a; }
+.b-reg-other { background: rgba(52, 211, 153, 0.16); color: #6ee7b7; }
+
+.src-link-btn {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  color: #7dd3fc;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.src-link-btn:hover {
+  background: #0284c7;
+  color: #fff;
+  text-decoration: none;
+}
+.load-more-bar {
+  text-align: center;
+  padding: 16px;
+  background: var(--panel);
+  border-top: 1px solid var(--border);
+}
+.schema-box {
+  background: #0b1120;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12px;
+  color: #93c5fd;
+  white-space: pre-wrap;
+  margin-bottom: 14px;
+}
+@media (max-width: 768px) {
+  .top-nav { padding: 6px 0; gap: 5px; }
+  .nav-row {
+    padding: 0 10px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .top-nav .brand, .nav-link, .nav-group-label { flex-shrink: 0; }
+  .container { padding: 10px; }
+  .jukebox-panel {
+    position: relative;
+    top: 0;
+    padding: 10px;
+    gap: 10px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .jukebox-video-box {
+    width: 100%;
+    max-width: 400px;
+    height: 225px;
+    min-width: 200px;
+    min-height: 200px;
+    margin: 0 auto;
+  }
+  .jukebox-panel.theater-mode .jukebox-video-box {
+    width: 100%;
+    max-width: none;
+    height: 260px;
+    min-height: 200px;
+  }
+  .jukebox-info { min-width: 0; }
+  .jukebox-title { font-size: 13px; white-space: normal; }
+  .jukebox-meta { font-size: 11px; margin-bottom: 6px; }
+  .jb-btn { padding: 7px 9px; font-size: 11px; }
+  .site-footer { padding: 14px 12px 24px 12px; }
+}
+</style>
+</head>
+<body>
+<nav class="top-nav"><div class="nav-row nav-row-periods"><span class="brand">YouTube 100M+ Census <span class="ver-badge">v18</span></span><a class="nav-link active" href="index.html?v=18">~ 2026/11</a><a class="nav-link" href="index.html?v=18#period=post">2026/11 ~ 2027/12</a></div><div class="nav-row nav-row-sources"><a class="nav-link" href="index.html?v=18">공식 MV (<span id="nav-cnt-official">10,054</span>)</a><a class="nav-link" href="youtube_100m_non_official_mv.html?v=18">공식 MV 외 (<span id="nav-cnt-non-official">1,686</span>)</a></div><div class="nav-row nav-row-regions"><a class="nav-link" href="index.html?v=18#tab=all">🌐 전체 (10,054)</a><a class="nav-link reg-ko" href="youtube_100m_region_ko.html?v=18">🇰🇷 한국어권 (388)</a><a class="nav-link reg-en" href="youtube_100m_region_en.html?v=18">🇺🇸 영어권 (4,198)</a><a class="nav-link reg-ja" href="youtube_100m_region_ja.html?v=18">🇯🇵 일본어권 (128)</a><a class="nav-link reg-es" href="youtube_100m_region_es.html?v=18">🇪🇸 스페인어권 (2,206)</a><a class="nav-link reg-other" href="youtube_100m_region_other.html?v=18">🌍 기타권 (3,134)</a></div></nav>
+<div class="container">
+  <div class="page-header">
+    <h1>🇹🇷 터키어 공식 뮤직비디오 1억 뷰+</h1>
+    <p>🇹🇷 터키어 언어권 순수 공식 MV 전체 목록 (233곡) — <strong>총 233개 전량 내장 · 초고속 즉시 반응 주크박스</strong></p>
+  </div>
+
+  
+  <!-- Built-in YouTube IFrame Player API Jukebox (Single-Track Sequential Load) -->
+  <div class="jukebox-panel" id="jukeboxPanel">
+    <div class="jukebox-video-box" id="jbVideoBox">
+      <iframe id="ytPlayerContainer" width="100%" height="100%" src="about:blank" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div class="jukebox-info">
+      <div class="jukebox-status-line">
+        <span class="ver-badge">v18</span>
+        <span id="jbStateBadge" style="color:var(--green)">🎲 랜덤 첫 곡 준비 완료</span>
+        <span>·</span>
+        <span id="jbQueuePos">전체 233곡 목록</span>
+      </div>
+      <div class="jukebox-title" id="jbTitle">[▶ 연속 재생 시작] 또는 [⏭ 다음 곡]을 누르면 현재 곡만 즉시 로드됩니다</div>
+      <div class="jukebox-meta" id="jbMeta">💡 큰 화면으로 보면서 무한 랜덤 셔플을 유지하려면 새 탭 대신 아래 보라색 <strong>[⛶ 꽉 찬 전체화면]</strong> 또는 <strong>[📺 크게 보기]</strong>를 누르세요!</div>
+      <div class="jukebox-controls">
+        <button class="jb-btn primary" id="jbStartBtn" onclick="startOrToggleJukebox()">▶ 연속 재생 시작</button>
+        <button class="jb-btn" onclick="playPrevTrack()">⏮ 이전 곡</button>
+        <button class="jb-btn" onclick="playNextTrack(false)">⏭ 다음 곡</button>
+        <button class="jb-btn active-mode" id="jbDeckBtn" onclick="toggleDeckShuffle()" title="중복 없이 카드를 한 장씩 뽑고 진행 위치를 브라우저에 자동 저장합니다">🃏 피셔 덱 셔플: 켜짐</button>
+        <button class="jb-btn" id="jbDiceBtn" onclick="toggleDiceShuffle()" title="저장 없이 매 곡마다 주사위를 새로 던져 완전 무작위로 뽑습니다">🎲 주사위 랜덤(무저장): 꺼짐</button>
+        <button class="jb-btn" id="jbReshuffleBtn" onclick="reshuffleNewDeck(true)" title="피셔 덱 카드를 처음부터 새로 섞고 진행 기록을 1번 카드로 초기화합니다">🔄 새 덱 섞기</button>
+        <button class="jb-btn screen-btn" id="jbFullscreenBtn" onclick="toggleFullscreenMode()">⛶ 꽉 찬 전체화면 (연속재생 유지)</button>
+        <button class="jb-btn screen-btn" id="jbTheaterBtn" onclick="toggleTheaterMode()">📺 크게 보기 (극장 모드)</button>
+        <button class="jb-btn" onclick="scrollToCurrentPlaying()">🎯 현재 곡 위치</button>
+        <button class="jb-btn" onclick="openYouTube50Queue()" title="현재 모드 기준으로 50곡을 묶어 유튜브 새 탭/앱 연속 재생목록으로 엽니다">📱 유튜브 앱 50곡 연속 열기 ↗</button>
+      </div>
+      <div class="jb-error-notice" id="jbErrorNotice">
+        <span id="jbErrorNoticeText"></span>
+        <button class="jb-notice-close" onclick="dismissErrorNotice()">✕ 닫기</button>
+      </div>
+      <div class="file-warn" id="fileProtocolWarn">
+        💡 <strong>안내:</strong> 탐색기에서 <code>file://</code>로 직접 열면 VEVO 등 일부 공식 뮤직비디오가 보안 정책(오류 153)으로 차단될 수 있습니다. 웹 주소(<code>https://ilbbang.com/utubeinfo/</code>) 또는 폴더 안의 <strong><code>play_jukebox.bat</code></strong>로 여시면 정상 재생됩니다!
+      </div>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <input type="search" id="searchInput" placeholder="제목, 채널명, Video ID 검색 (233곡 전체에서 0.01초 즉시 검색)...">
+    
+    
+    <select id="tierFilter">
+      <option value="0">전체 조회수 (1억+)</option>
+      <option value="1000000000">10억 뷰 이상만</option>
+      <option value="500000000">5억 뷰 이상만</option>
+      <option value="300000000">3억 뷰 이상만</option>
+      <option value="200000000">2억 뷰 이상만</option>
+    </select>
+    <select id="sortSelect">
+      <option value="views_desc">조회수 높은순</option>
+      <option value="views_asc">조회수 낮은순</option>
+      <option value="likes_desc">좋아요 많은순</option>
+      <option value="likes_asc">좋아요 적은순</option>
+      <option value="comments_desc">댓글 많은순</option>
+      <option value="comments_asc">댓글 적은순</option>
+      <option value="pub_desc">최신 게시일순</option>
+      <option value="pub_asc">오래된 게시일순</option>
+      <option value="dur_desc">길이 긴순</option>
+      <option value="dur_asc">길이 짧은순</option>
+      <option value="seed_desc">시드 조회수 높은순</option>
+      <option value="seed_asc">시드 조회수 낮은순</option>
+    </select>
+    <label class="btn" style="display:inline-flex;align-items:center;gap:6px;">
+      <input type="checkbox" id="thumbToggle"> 썸네일 표시
+    </label>
+    <button class="btn" onclick="renderAllRemainingRows()">📋 표 전체 233행 한 번에 다 펼치기</button>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th class="num">순위</th>
+          <th id="thumbHeader" style="display:none;">썸네일</th>
+          <th>주크박스 / 유튜브 연속열기</th>
+          <th>제목 (클릭 시 상단 주크박스 즉시 재생)</th>
+          <th>채널</th>
+          <th>언어권</th>
+          <th class="num sortable" data-sort="views" onclick="toggleColumnSort('views')" title="클릭: 내림차순 / 다시 클릭: 오름차순">실시간 조회수<span class="sort-arrow">▼</span></th>
+          <th class="num sortable" data-sort="likes" onclick="toggleColumnSort('likes')" title="클릭: 내림차순 / 다시 클릭: 오름차순">좋아요<span class="sort-arrow">⇅</span></th>
+          <th class="num sortable" data-sort="comments" onclick="toggleColumnSort('comments')" title="클릭: 내림차순 / 다시 클릭: 오름차순">댓글<span class="sort-arrow">⇅</span></th>
+          <th class="sortable" data-sort="pub" onclick="toggleColumnSort('pub')" title="클릭: 내림차순(최신순) / 다시 클릭: 오름차순(오래된순)">게시일<span class="sort-arrow">⇅</span></th>
+          <th class="num sortable" data-sort="dur" onclick="toggleColumnSort('dur')" title="클릭: 내림차순(긴순) / 다시 클릭: 오름차순(짧은순)">길이<span class="sort-arrow">⇅</span></th>
+          <th>카테고리</th>
+          <th>세부 유형</th>
+          <th class="num sortable" data-sort="seed" onclick="toggleColumnSort('seed')" title="클릭: 내림차순 / 다시 클릭: 오름차순">시드 조회수<span class="sort-arrow">⇅</span></th>
+          <th class="num">출처</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+    <div class="load-more-bar" id="loadMoreSentinel">
+      <button class="jb-btn primary" onclick="appendNextTableBatch(500)">⬇ 아래로 스크롤하면 자동 로드됩니다 (클릭 시 +500곡 더 펼치기)</button>
+      <button class="jb-btn" onclick="renderAllRemainingRows()">📋 끝까지(233위) 전부 한 번에 펼치기</button>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer" id="sitePolicyFooter">
+  <div class="site-footer-links">
+    <strong>📜 YouTube API 서비스 이용 및 정책 안내</strong>
+    <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube 서비스 약관 (Terms of Service) ↗</a>
+    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침 (Privacy Policy) ↗</a>
+    <span>·</span>
+    <span>데이터 리포트 생성일: <strong>2026-12-01</strong></span>
+  </div>
+  <p>
+    본 사이트는 공식 <strong>YouTube IFrame Player API</strong> 및 <strong>YouTube Data API v3</strong>를 통해 공개된 영상 정보와 공식 플레이어를 제공합니다.
+    본 사이트의 플레이어 및 기능을 이용함으로써 사용자는 <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube 서비스 약관</a>에 동의하게 됩니다.
+  </p>
+  <p>
+    <strong>개인정보 안내:</strong> 본 사이트는 별도의 회원가입이나 서버 측 개인정보 수집을 수행하지 않으며, 셔플 덱 진행 위치(비개인정보)만 사용자 브라우저의 <code>localStorage</code>에 저장합니다.
+    YouTube 임베드 플레이어 이용 과정에서 발생하는 데이터 처리는 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>을 따릅니다.
+  </p>
+  <p>
+    <strong>저작권 및 데이터 정책:</strong> 모든 영상의 저작권은 각 원저작권자(아티스트·기획사 등)에게 있으며, 본 사이트는 영상을 복제·저장·다운로드하지 않고 공식 임베드 플레이어 및 YouTube 원곡 링크만 제공합니다.
+    외부 퍼가기(Embed)가 제한된 영상은 우회하지 않고 YouTube 원곡 링크 안내 후 다음 곡으로 전환되며, YouTube API 통계 데이터는 정책에 따라 30일 이내 정기 갱신을 원칙으로 합니다.
+  </p>
+</footer>
+
+<script>
+const INITIAL_ROWS = [[1,"GcGPedcPsOs","Emrah Karaduman - Cevapsız Çınlama ft. Aleyna Tilki","netd müzik","UCR5wZcXtOUka8jTA57flzMg",627978481,1808023,91420,"2016-08-19",215,"10","official_mv",627880260,8,"other","tr"],[2,"yJpJCZYTL74","Aleyna Tilki - Sen Olsan Bari","netd müzik","UCR5wZcXtOUka8jTA57flzMg",532861809,1965480,249312,"2017-07-27",189,"10","official_mv",532832762,7,"other","tr"],[3,"icZ-OlVSvb4","Gülşen - Bangır Bangır","netd müzik","UCR5wZcXtOUka8jTA57flzMg",520921023,1251070,63568,"2015-04-28",234,"10","official_mv",520768957,7,"other","tr"],[4,"fdg2OG8zFiM","Ben Fero - Demet Akalın [Official Video]","Ben Fero","UCKMTRoD5hevbfTMYX_QhW6w",484596504,2451381,131547,"2019-06-28",227,"10","official_mv",484595515,5,"other","tr"],[5,"U66ixhdbxEI","Tarkan - Yolla","netd müzik","UCR5wZcXtOUka8jTA57flzMg",417414642,1260961,138063,"2017-06-27",286,"10","official_mv",417411569,4,"other","tr"],[6,"INBFgDVUUj0","Ebru Yaşar - Ben Ne Yangınlar Gördüm","netd müzik","UCR5wZcXtOUka8jTA57flzMg",416695524,779284,25695,"2017-08-04",275,"10","official_mv",416378912,2,"other","tr"],[7,"K7z3590-Mt0","Mümin Sarıkaya - Ben Yoruldum Hayat (Official Video)","DokuzSekiz Müzik","UCbCFxJq-fCwiEo9CgowI7CQ",408019477,1511313,96572,"2015-12-29",276,"10","official_mv",407994925,2,"other","tr"],[8,"SCZgGVqVsbY","TARKAN - Dudu (Official Music Video)","Tarkan","UCnxZBLfmnZwjh8vSg6Kt-Dg",402619171,1218482,50624,"2012-05-01",264,"10","official_mv",402442598,3,"other","tr"],[9,"zBAjrCc_6ws","Reynmen - Ela (Official Video)","Reynmen","UCRBLdLVbiPnKYZ94qE4z3gg",390473028,3618088,357398,"2019-07-12",191,"10","official_mv",390458162,4,"other","tr"],[10,"aWDFlYTOAyU","Gece Gölgenin Rahatına Bak -  Çağatay Akman (Official  Video)","2645 Records","UCVEEi9j6w-4x_i4w2hvRf4Q",389635487,2298926,249811,"2016-12-12",166,"10","official_mv",389552606,5,"other","tr"],[11,"kXBunIe_PSw","Sila - Yan Benimle","SilaVEVO","UCeuoFXaWe6pHygcFrRF3Fbw",375806363,760789,28690,"2017-03-03",300,"10","official_mv",375521129,4,"other","tr"],[12,"PPWl1FK2BRQ","Çağla - Saz mı Caz mı?","netd müzik","UCR5wZcXtOUka8jTA57flzMg",374779842,674743,19123,"2018-06-11",206,"10","official_mv",374633286,2,"other","tr"],[13,"Ul0qEpswXj8","Eypio & Burak King - #Günah Benim ( Official Video )","3 Adım Müzik","UCtWd7k5O4PeEvJdrGCV9llw",374299574,1343743,100371,"2015-12-28",209,"10","official_mv",373985483,5,"other","tr"],[14,"W1obTj5uso8","MERO - OLABILIR (OFFICIAL VIDEO)","MERO","UCeKMrU5GECquXiJl6tnTgPA",374210680,3133246,177361,"2019-06-13",236,"10","official_mv",374141946,4,"other","tr"],[15,"1W5BA0lDVLM","Mahmut Orhan & Colonel Bagshot - 6 Days (Official Video) [Ultra Records]","Ultra Records","UC4rasfm9J-X4jNl9SvXp8xA",372922081,1937212,45116,"2018-04-20",229,"10","official_mv",372903925,3,"other","tr"],[16,"qUsE49lUQUY","Mabel Matiz - Öyle Kolaysa (Official Video Clip)","Zoom Music & Management","UC44W_Bfy0m0YCFRwR6TvPgw",367749041,984493,51180,"2018-02-02",280,"10","official_mv",367723593,5,"other","tr"],[17,"Ofy0aAXiVpg","Reynmen - Derdim Olsun (Official Video)","Reynmen","UCRBLdLVbiPnKYZ94qE4z3gg",367455586,3873262,461342,"2019-01-25",219,"10","official_mv",367441035,4,"other","tr"],[18,"BVzsT0Apa5I","Ece Mumay - Galaksi","Dark'n Dark Music","UCzad_O8o8K2Oa30JihXaxxQ",358755249,1255612,66233,"2020-06-19",171,"10","official_mv",358711236,4,"other","tr"],[19,"ScZFzmN-8XY","Rafet El Roman & Derya - Unuturum Elbet","netd müzik","UCR5wZcXtOUka8jTA57flzMg",350124398,1872693,77195,"2018-11-07",215,"10","official_mv",350098341,2,"other","tr"],[20,"_NoTqg152B0","Sefo, Demet Akalın - Yerinde Dur (Official Video)","Sefo","UCD4eRzEPeQBgRLwFtL8ORQQ",350038234,789479,43242,"2025-06-26",148,"10","official_mv",349995980,2,"other","tr"],[21,"DcgPCU10Bek","Ümit Besen feat. Pamela - Seni Unutmaya Ömrüm Yeter mi?","netd müzik","UCR5wZcXtOUka8jTA57flzMg",342146668,875203,36668,"2016-06-20",231,"10","official_mv",342088994,2,"other","tr"],[22,"UEbSQiYFRBM","Fatih Bulut - Çok Sevdim Yalan Oldu","Dark'n Dark Music","UCzad_O8o8K2Oa30JihXaxxQ",340574401,1888414,101878,"2019-08-29",241,"10","official_mv",340542035,3,"other","tr"],[23,"4OkiH2yD-eQ","Zehra - Cennetten Çiçek","netd müzik","UCR5wZcXtOUka8jTA57flzMg",337158377,1335925,76847,"2020-06-25",213,"10","official_mv",337137696,4,"other","tr"],[24,"jeDBZpT7-RI","Simge - Üzülmedin mi?","netd müzik","UCR5wZcXtOUka8jTA57flzMg",336164586,690324,26373,"2017-11-29",304,"10","official_mv",336072104,4,"other","tr"],[25,"mTZRQltuHRc","İrem Derici - Kalbimin Tek Sahibine","netd müzik","UCR5wZcXtOUka8jTA57flzMg",333929146,1276612,56326,"2014-05-15",213,"10","official_mv",333852328,5,"other","tr"],[26,"BebQwqnk0hM","Mustafa Ceceli & Nigar Muharrem- Salıncak","Mustafa Ceceli","UCr1ryPolBh-nSzfaPE1RMcw",331957656,1125745,33974,"2022-01-08",169,"10","official_mv",331925259,4,"other","tr"],[27,"l_HAOSBGYKc","Buray - Sen Sevda Mısın","BurayVEVO","UCafkm3qubuux_YsrUlhbe7A",328618534,1325557,44060,"2015-12-25",218,"10","official_mv",328571025,3,"other","tr"],[28,"qtVsVJ9V338","Hadise - Prenses (Official Video)","paga play","UClRC4y1C7Ub_FbzzhUlR2Bg",326549250,874362,48281,"2014-12-02",233,"10","official_mv",326514698,5,"other","tr"],[29,"5xIvwtFPK3E","Burak King - Yanıyoruz (Official Video)","Burak King","UCr5Xg-nfn7qfkbc75z_p3wg",323359804,1220734,98733,"2017-12-20",238,"10","official_mv",323231091,3,"other","tr"],[30,"rbjAilk31Sg","Kurtuluş Kuş & Burak Bulut - Sevmedim Deme","Mahzen Fabrick","UCKUwIEjEWOK8MnQ23q8MMNQ",311010970,1836824,53792,"2021-06-03",152,"10","official_mv",310948735,3,"other","tr"],[31,"vyXOEGyjQ0Q","Manuş Baba - Eteği Belinde","netd müzik","UCR5wZcXtOUka8jTA57flzMg",310073557,908860,51247,"2017-10-20",219,"10","official_mv",310034638,2,"other","tr"],[32,"BokbpfhV8O8","Reynmen - Leila ( Official Video )","Reynmen","UCRBLdLVbiPnKYZ94qE4z3gg",309789483,2613816,158219,"2020-02-02",171,"10","official_mv",309765401,4,"other","tr"],[33,"j-T4hRJNFJI","Güliz Ayla - Olmazsan Olmaz","GulizAylaVEVO","UCcGNQitMq20p-yD7kStVTLA",298820119,1245798,42720,"2015-04-16",173,"10","official_mv",298817089,4,"other","tr"],[34,"_ePP54z-w98","Koray Avcı - Sen (Official Video)","DokuzSekiz Müzik","UCbCFxJq-fCwiEo9CgowI7CQ",289844586,580641,23676,"2015-09-21",239,"10","official_mv",289814584,3,"other","tr"],[35,"MJOw24mP4X8","Semicenk - Düşer Aklıma","Eva Records","UCcSC5SQ7WeTZbSLEdPcgPAg",287563272,859139,17778,"2021-12-08",157,"10","official_mv",287243141,2,"other","tr"],[36,"gi80-tmEduI","Aleyna Tilki YALNIZ ÇİÇEK ft. Emrah Karaduman","netd müzik","UCR5wZcXtOUka8jTA57flzMg",284039565,1047839,145939,"2018-06-05",240,"10","official_mv",284016857,7,"other","tr"],[37,"rMHx_iUAGd0","Irmak Arıcı & Mustafa Ceceli - Mühür","netd müzik","UCR5wZcXtOUka8jTA57flzMg",283747569,1743839,53432,"2019-07-10",221,"10","official_mv",283697994,2,"other","tr"],[38,"NS6z1QTTnds","Ebru Yaşar & Siyam - Yoksun","netd müzik","UCR5wZcXtOUka8jTA57flzMg",281151765,535568,13893,"2024-02-02",135,"10","official_mv",280989067,1,"other","tr"],[39,"JprU54xX2aM","Simge - Yankı","netd müzik","UCR5wZcXtOUka8jTA57flzMg",278355241,619945,24535,"2016-02-01",267,"10","official_mv",278267973,4,"other","tr"],[40,"50QA4OsXcKc","Feride Hilal Akın & Hakan Tunçbilek - Gizli Aşk","Wovie","UCr1YUBJMTXpX_N1ydlWRlnw",278151621,1616634,45981,"2018-02-17",173,"10","official_mv",278079633,2,"other","tr"],[41,"cGYr_WHuLcs","Ayaz Erdoğan - Hep Mi Ben?","netd müzik","UCR5wZcXtOUka8jTA57flzMg",277111753,1107708,20077,"2022-03-16",224,"10","official_mv",276977441,2,"other","tr"],[42,"gRdaIqQM-Js","Simge - Miş Miş","netd müzik","UCR5wZcXtOUka8jTA57flzMg",276586479,670813,21885,"2015-06-11",194,"10","official_mv",276567191,4,"other","tr"],[43,"nbWFQIp1ku4","Serdar Ortaç feat. Yıldız Tilbe - Havalı Yarim","netd müzik","UCR5wZcXtOUka8jTA57flzMg",276063946,507996,20717,"2017-11-13",229,"10","official_mv",275960975,2,"other","tr"],[44,"l61SKSxzw5s","Burak King - Koştum Hekime (Official Video)","Burak King","UCr5Xg-nfn7qfkbc75z_p3wg",274022493,961234,55905,"2017-08-18",217,"10","official_mv",273946903,3,"other","tr"],[45,"-8cFfkyk7vA","Edis - Çok Çok","netd müzik","UCR5wZcXtOUka8jTA57flzMg",270786272,838729,40982,"2017-06-22",202,"10","official_mv",270755555,1,"other","tr"],[46,"3CdH2OZXq-A","Banu Parlak - Narin Yarim","Arpej Müzik Yapım","UCiYTSI6QIT0zmpr9xcEsiug",270020828,790000,42103,"2016-11-10",228,"10","official_mv",269986058,2,"other","tr"],[47,"ibwSWfbaW0I","Ersay Üner - İki Aşık","netd müzik","UCR5wZcXtOUka8jTA57flzMg",266309758,1243322,68098,"2017-11-24",216,"10","official_mv",266246483,1,"other","tr"],[48,"OFWBSpsqYM8","Zerrin Özer - Basit Numaralar (Official Music Video)","Grand Müzik","UCrrAi03gOqhOSPaLyla6zXw",264178726,635463,24755,"2023-08-03",174,"10","official_mv",0,1,"other","tr"],[49,"YqNqw4o-JBY","Emrah Karaduman feat. Murat Dalkılıç - Kırk Yılda Bir Gibisin","netd müzik","UCR5wZcXtOUka8jTA57flzMg",263641058,609868,17891,"2015-06-18",219,"10","official_mv",263595783,3,"other","tr"],[50,"_fTE4NFEPI0","Ozan Doğulu feat. Ece Seçkin - Hoşuna mı Gidiyor","Ozan Doğulu","UC9xcN9l1r41S30J909gVipw",259674365,526501,25422,"2014-09-24",228,"10","official_mv",259671683,4,"other","tr"],[51,"rvdwMJDpeuY","Burak Bulut & Kurtuluş Kuş & Mustafa Ceceli feat. İrem Derici - Rastgele","Mahzen Fabrick","UCKUwIEjEWOK8MnQ23q8MMNQ",258090427,644464,20008,"2022-05-26",140,"10","official_mv",258030957,3,"other","tr"],[52,"KDV_-rXGy7A","Semicenk & Rast - Canın Sağ Olsun (prod. by Büken)","Eva Records","UCcSC5SQ7WeTZbSLEdPcgPAg",256202738,619537,19165,"2023-04-21",187,"10","official_mv",256194643,1,"other","tr"],[53,"-dpdsuewpYI","İrem Derici - Evlenmene Bak","netd müzik","UCR5wZcXtOUka8jTA57flzMg",255265082,562801,26271,"2016-05-24",193,"10","official_mv",255217377,5,"other","tr"],[54,"rv3mZNzZ6PI","İdo Tatlıses - Sen","netd müzik","UCR5wZcXtOUka8jTA57flzMg",252512840,625173,29725,"2018-02-07",242,"10","official_mv",252498036,1,"other","tr"],[55,"TsYavJnZe8k","Ebru Yaşar & Burak Bulut - Kehribar","Mahzen Fabrick","UCKUwIEjEWOK8MnQ23q8MMNQ",252462835,458402,10066,"2023-09-29",170,"10","official_mv",252435615,1,"other","tr"],[56,"wRVekDWb47I","Merve Özbey - Vuracak","netd müzik","UCR5wZcXtOUka8jTA57flzMg",251097231,547243,20401,"2018-07-11",220,"10","official_mv",251060566,1,"other","tr"],[57,"z3wAjJXbYzA","Norm Ender - Mekanın Sahibi","Norm Ender","UCiAr3BkNuPdjP-sT1W-uK-w",250506580,2131860,326706,"2019-07-18",190,"10","official_mv",250487653,3,"other","tr"],[58,"HkWO1yuYnLU","İlyas Yalçıntaş - İçimdeki Duman","netd müzik","UCR5wZcXtOUka8jTA57flzMg",246272838,787536,28660,"2016-03-01",224,"10","official_mv",246152291,2,"other","tr"],[59,"wt2wOLbRKDA","Koray Avcı - Adaletin Bu Mu Dünya (Official Video)","DokuzSekiz Müzik","UCbCFxJq-fCwiEo9CgowI7CQ",245735403,754191,27526,"2018-05-29",191,"10","official_mv",245730613,2,"other","tr"],[60,"JlV7dM4TxkY","Kurtuluş Kuş & Feryal Sepin & Burak Bulut - Karalaya Karalaya","netd müzik","UCR5wZcXtOUka8jTA57flzMg",243936543,413132,16806,"2022-06-30",168,"10","official_mv",243845793,2,"other","tr"],[61,"eFutYdmi2gc","Sefo - Bilmem Mi? (prod.by Aerro)","Sefo","UCD4eRzEPeQBgRLwFtL8ORQQ",241084961,1008183,642334,"2021-07-08",187,"10","official_mv",241082003,3,"other","tr"],[62,"ME1WaoCudmw","Mabel Matiz - Gel","netd müzik","UCR5wZcXtOUka8jTA57flzMg",240073149,661630,27397,"2015-03-03",283,"10","official_mv",240044035,3,"other","tr"],[63,"xBuIozO3Vjw","Gülşen - Bir İhtimal Biliyorum","netd müzik","UCR5wZcXtOUka8jTA57flzMg",239104607,577870,17646,"2018-12-15",215,"10","official_mv",238985041,2,"other","tr"],[64,"0-SCNDwGcgE","Emrah Karaduman - Dipsiz Kuyum feat. Aleyna Tilki","netd müzik","UCR5wZcXtOUka8jTA57flzMg",236374269,925175,106048,"2018-09-03",160,"10","official_mv",236352548,3,"other","tr"],[65,"uWPhVk_lHdM","Oğuzhan Koç - Bulutlara Esir Olduk","netd müzik","UCR5wZcXtOUka8jTA57flzMg",235256473,655791,34170,"2016-10-17",330,"10","official_mv",235234947,2,"other","tr"],[66,"NudUovOABjQ","Mustafa Ceceli - Gül Rengi","netd müzik","UCR5wZcXtOUka8jTA57flzMg",226925357,725328,30199,"2015-04-07",227,"10","official_mv",226905168,3,"other","tr"],[67,"HirFutbbIWg","Ufuk Beydemir - Ay Tenli Kadın (Official Video Clip)","Zoom Music & Management","UC44W_Bfy0m0YCFRwR6TvPgw",225646125,1173973,47341,"2018-03-26",197,"10","official_mv",225596634,1,"other","tr"],[68,"gVfkzZSpmNc","Semicenk feat. Doğu Swag - Pişman Değilim (prod. by Büken)","Eva Records","UCcSC5SQ7WeTZbSLEdPcgPAg",225272888,509888,13952,"2023-06-02",144,"10","official_mv",225264438,2,"other","tr"],[69,"jcWmC1oa4KQ","Veysel Mutlu - Vay Delikanlı Gönlüm - (Official Video)","Poll Production","UCzZ1I1j--g9sFVB-6-1yzWw",225257750,1364272,96620,"2018-01-19",296,"10","official_mv",225239230,2,"other","tr"],[70,"NdtzZYxMcKA","Ziynet Sali - Kalbim Tatilde","netd müzik","UCR5wZcXtOUka8jTA57flzMg",225132810,644505,19806,"2020-07-24",166,"10","official_mv",225116908,2,"other","tr"],[71,"LfEK1pDDJew","Kerim Araz & Sevgim Yılmaz - Dayanamıyorum","Eva Records","UCcSC5SQ7WeTZbSLEdPcgPAg",225043691,481717,9705,"2023-03-06",175,"10","official_mv",224875041,2,"other","tr"],[72,"4DrFH5_QVj4","Gülben Ergen & Oğuzhan Koç - Aşkla Aynı Değil","netd müzik","UCR5wZcXtOUka8jTA57flzMg",220412279,617107,22012,"2015-04-14",298,"10","official_mv",220381321,3,"other","tr"],[73,"fn0TjVY6Y1w","Koray Avcı - Aşk Sana Benzer (Official Video)","DokuzSekiz Müzik","UCbCFxJq-fCwiEo9CgowI7CQ",219451068,542324,18127,"2016-09-02",246,"10","official_mv",219429960,3,"other","tr"],[74,"Tb-zjsEqr1k","Tuğba Yurt - İnceden İnceden","netd müzik","UCR5wZcXtOUka8jTA57flzMg",216985241,409219,13296,"2017-09-20",192,"10","official_mv",216874117,1,"other","tr"],[75,"ySjUV1rd-Kg","Ziynet Sali - Bana da Söyle","netd müzik","UCR5wZcXtOUka8jTA57flzMg",216649614,481849,13602,"2019-03-14",247,"10","official_mv",216625299,1,"other","tr"],[76,"JiaWCah7Nfs","Sefo, Capo - ISABELLE (Official Video)","Sefo","UCD4eRzEPeQBgRLwFtL8ORQQ",215531687,681044,18875,"2022-06-08",146,"10","official_mv",215528847,3,"other","tr"],[77,"vwFpGHwFNKY","Emir Şamur - Saçma Sapan","Furkan Eroğlu","UCf0P78XgP8KbhpPA8nmJrSg",215519862,823677,57445,"2015-03-01",254,"10","official_mv",215511536,2,"other","tr"],[78,"GfTBpCuu6yI","Semicenk - Herkes Gibisin","Eva Records","UCcSC5SQ7WeTZbSLEdPcgPAg",214062176,627556,12803,"2022-05-06",186,"10","official_mv",213961679,2,"other","tr"],[79,"2g3-Ba0NA5E","Ece Seçkin - Adeyyo","Ozan Doğulu","UC9xcN9l1r41S30J909gVipw",213597227,593334,45124,"2016-07-15",224,"10","official_mv",213596441,4,"other","tr"],[80,"U7lb2WC3FAA","Bilal Sonses & Tuğçe Kandemir - İçimdeki Sen","Bilal Sonses","UCOl9SHRJDRy4ARKVa5w1Law",213413814,829766,31180,"2018-12-21",263,"10","official_mv",213379410,1,"other","tr"],[81,"OgJ8GnXsXis","Kurtuluş Kuş & Burak Bulut - Baba Yak","Mahzen Fabrick","UCKUwIEjEWOK8MnQ23q8MMNQ",212284760,615151,19649,"2021-09-01",139,"10","official_mv",212252945,2,"other","tr"],[82,"fQBqaga9ElU","Dilan Polat - Enercii","Dilan Polat","UClPQJT_SHTfp8vb_8VcdShw",211944562,771507,42141,"2023-07-23",171,"10","official_mv",211941413,2,"other","tr"],[83,"bglg8rlrTo8","Erol Evgin & Sıla - Ateşle Oynama (Official Video)","Erol Evgin","UCitkN9NMdljzFXIynceY8Og",209631644,478034,17005,"2016-12-21",295,"10","official_mv",209593527,3,"other","tr"],[84,"Bsi5uvBtd3Q","Sila, Mabel Matiz - Muhbir (Harbiye Açıkhava Konseri)","SilaVEVO","UCeuoFXaWe6pHygcFrRF3Fbw",209535027,406767,19096,"2017-07-28",394,"10","official_mv",209512720,3,"other","tr"],[85,"b4FZ8og276c","Buray - İstersen (Official Music Video)","BurayVEVO","UCafkm3qubuux_YsrUlhbe7A",208139939,912578,28422,"2015-08-14",229,"10","official_mv",208101612,3,"other","tr"],[86,"Y0KPriWfNXw","Sinan Akçıl feat. Ferah Zeydan - Şarttır","netd müzik","UCR5wZcXtOUka8jTA57flzMg",207898999,473805,24970,"2016-08-25",193,"10","official_mv",207885018,2,"other","tr"],[87,"HxTYReOlLkc","Feride Hilal Akın & İlyas Yalçıntaş - Şehrin Yolu","Wovie","UCr1YUBJMTXpX_N1ydlWRlnw",206825312,970158,36023,"2018-05-11",210,"10","official_mv",206797246,1,"other","tr"],[88,"4-sxRVTKNUU","Oğuzhan Koç - Beni İyi Sanıyorlar","netd müzik","UCR5wZcXtOUka8jTA57flzMg",205278167,622940,27638,"2018-02-23",298,"10","official_mv",205263101,1,"other","tr"],[89,"9BJjEjV2J4M","Burak Bulut & Kurtuluş Kuş - Nabız","Mahzen Fabrick","UCKUwIEjEWOK8MnQ23q8MMNQ",205228810,995727,35306,"2021-07-23",199,"10","official_mv",205205132,2,"other","tr"],[90,"koN6UxeuIZA","Okan & Volkan - Halden Anlamaz","Eva Records","UCcSC5SQ7WeTZbSLEdPcgPAg",203505327,452588,15485,"2021-10-15",200,"10","official_mv",203474001,2,"other","tr"],[91,"q09c4FMSnNg","Bengü & Hakan Altun - Sanki","netd müzik","UCR5wZcXtOUka8jTA57flzMg",202533079,476718,18541,"2017-09-06",239,"10","official_mv",202511195,1,"other","tr"],[92,"dCAh-dNtPH0","Demet Akalın - Çalkala","netd müzik","UCR5wZcXtOUka8jTA57flzMg",201630280,452134,23677,"2015-10-17",196,"10","official_mv",201604374,4,"other","tr"],[93,"SwxLiuq4b2A","Ozan Doğulu, Demet Akalın - Kulüp","Ozan Doğulu","UC9xcN9l1r41S30J909gVipw",201252401,414094,19083,"2017-06-13",228,"10","official_mv",201250817,3,"other","tr"],[94,"JObUEIRsuyQ","Derya Uluğ - Okyanus","netd müzik","UCR5wZcXtOUka8jTA57flzMg",199260986,467379,22091,"2016-06-03",224,"10","official_mv",199241810,4,"other","tr"],[95,"3RmbF8i5YsI","Eli Türkoğlu feat. Tuğçe Kandemir - Bu Benim Öyküm","Dark'n Dark Music","UCzad_O8o8K2Oa30JihXaxxQ",198867741,927809,67683,"2018-04-19",220,"10","official_mv",198862421,1,"other","tr"],[96,"psC_3JKcZV8","Çağatay Akman  - Bizim Hikaye (Official Video)","2645 Records","UCVEEi9j6w-4x_i4w2hvRf4Q",198308668,1039827,94102,"2017-09-14",186,"10","official_mv",198283951,3,"other","tr"],[97,"ZYFZwIhiJ-U","Burak Bulut - Cano","Mahzen Fabrick","UCKUwIEjEWOK8MnQ23q8MMNQ",194472259,452060,15814,"2022-10-27",162,"10","official_mv",194423319,2,"other","tr"],[98,"oL7nN4gUnTc","Simge - Öpücem","netd müzik","UCR5wZcXtOUka8jTA57flzMg",190769196,523733,20386,"2018-09-27",256,"10","official_mv",190759756,3,"other","tr"],[99,"oe7hSotOYxE","İdo Tatlıses - Bileklerime Kadar Acıyo","netd müzik","UCR5wZcXtOUka8jTA57flzMg",190051083,531250,30031,"2018-07-20",213,"10","official_mv",190042303,1,"other","tr"],[100,"soEGH6Akf5A","Canbay & Wolker - Elbet Bir Gün ( Official Video )","3 Adım Müzik","UCtWd7k5O4PeEvJdrGCV9llw",189029682,810981,29998,"2018-06-09",246,"10","official_mv",189013368,1,"other","tr"],[101,"5tagYL3W1rk","Bahadır Tatlıöz - Takvim","netd müzik","UCR5wZcXtOUka8jTA57flzMg",188500720,588619,29816,"2017-07-24",244,"10","official_mv",188488209,1,"other","tr"],[102,"sprukwRl9ZQ","Hande Yener - Naber (Official Video)","Poll Production","UCzZ1I1j--g9sFVB-6-1yzWw",188449255,327216,13691,"2014-09-15",201,"10","official_mv",188383885,3,"other","tr"],[103,"q66KuJfPT_Y","Doğukan Manço feat. Tuğba Yurt - Sakin Ol","netd müzik","UCR5wZcXtOUka8jTA57flzMg",187968061,468009,19422,"2014-05-08",204,"10","official_mv",187967536,3,"other","tr"],[104,"QW9nTO47ncU","Tuğçe Kandemir - Kurban Olduğum","Tuğçe Kandemir","UCjMgK6YFTyR9bq9XXEEEptg",186911797,795719,36728,"2020-05-16",140,"10","official_mv",186887198,3,"other","tr"],[105,"qAX_O2e3hx4","Tuğçe Kandemir - Ah Ellerim Kırılaydı","Tuğçe Kandemir","UCjMgK6YFTyR9bq9XXEEEptg",186145462,680201,46858,"2021-03-19",193,"10","official_mv",186125672,3,"other","tr"],[106,"Jjy3VOMZNi4","Oğuzhan Koç - Küsme Aşka","netd müzik","UCR5wZcXtOUka8jTA57flzMg",185191572,564859,28681,"2017-04-07",280,"10","official_mv",185171418,1,"other","tr"],[107,"i1cl71a7uSA","Hande Yener - Mor ( Official Video )","Poll Production","UCzZ1I1j--g9sFVB-6-1yzWw",185186539,336162,19172,"2016-06-02",189,"10","official_mv",185095287,2,"other","tr"],[108,"FqZG6J1z3Iw","Tuğçe Kandemir - Gülü Soldurmam","netd müzik","UCR5wZcXtOUka8jTA57flzMg",184546097,724451,23706,"2019-04-26",208,"10","official_mv",184499323,1,"other","tr"],[109,"Q3cj3lVCxr0","Semicenk & Reynmen - Yana Yana","netd müzik","UCR5wZcXtOUka8jTA57flzMg",183947931,433009,11052,"2023-02-03",166,"10","official_mv",183918007,2,"other","tr"],[110,"DUcv3S-EwDs","Gülşen - Dan Dan","netd müzik","UCR5wZcXtOUka8jTA57flzMg",181957643,381699,20240,"2015-08-10",196,"10","official_mv",181931178,2,"other","tr"],[111,"OL9SO0byhLY","ikikardesh - Bana Ne (Official Music Video)","Ikikardesh","UCl3JXXWYK4f3NKWo_CuwXqQ",181434584,913632,53532,"2018-03-07",188,"10","official_mv",181432466,1,"other","tr"],[112,"1aOTsDvuY5o","Burak Bulut & Ebru Yaşar & Kurtuluş Kuş - İçime Ata Ata","netd müzik","UCR5wZcXtOUka8jTA57flzMg",180214899,672228,21137,"2021-12-09",172,"10","official_mv",180188250,2,"other","tr"],[113,"zU2_jPxz9q4","Ara - Zeynep Bastık (Paro Official ZB Version) | Music Video","Zeynep Bastık","UCJWZnZvzKKZAxzS3ENuqbsg",179121979,579868,24721,"2022-07-28",201,"10","official_mv",179118948,1,"other","tr"],[114,"8lpU_PbzT9A","Buray - Seni Sevmiyorum Artık","BurayVEVO","UCafkm3qubuux_YsrUlhbe7A",177418977,734793,20758,"2017-03-03",212,"10","official_mv",177384964,2,"other","tr"],[115,"Ve1Y2vmgBGw","Sefo, Yağmuradam - Bonita (prod. by Aerro)","Sefo","UCD4eRzEPeQBgRLwFtL8ORQQ",177215618,570808,26172,"2021-06-25",139,"10","official_mv",177213414,4,"other","tr"],[116,"8P8fDjjYFi4","Buray - Aşk Mı Lazım","BurayVEVO","UCafkm3qubuux_YsrUlhbe7A",176368053,674498,21917,"2016-11-11",211,"10","official_mv",176344077,2,"other","tr"],[117,"sui9MKrDnQk","Hadise - Sıfır Tolerans (Official Video)","paga play","UClRC4y1C7Ub_FbzzhUlR2Bg",176169623,647752,50387,"2017-11-09",225,"10","official_mv",176152861,2,"other","tr"],[118,"JZAIB1vJ1JM","Tuğçe Kandemir - Yanlış","Dark'n Dark Music","UCzad_O8o8K2Oa30JihXaxxQ",175226325,641550,23073,"2018-09-24",222,"10","official_mv",175209161,1,"other","tr"],[119,"fzty7IvvKmU","Toygar Işıklı - Hayat Gibi (Official Video)","Poll Production","UCzZ1I1j--g9sFVB-6-1yzWw",173849883,664499,26424,"2013-08-20",294,"10","official_mv",173824422,3,"other","tr"],[120,"laaargEoAz0","Mustafa Ceceli - Emri Olur","netd müzik","UCR5wZcXtOUka8jTA57flzMg",173502987,630144,32483,"2016-02-05",202,"10","official_mv",173489314,2,"other","tr"],[121,"aYDgvuuVNQQ","Koray Avcı - Hoş Geldin (Official Video)","DokuzSekiz Müzik","UCbCFxJq-fCwiEo9CgowI7CQ",172954443,437916,17820,"2016-01-11",269,"10","official_mv",172950735,2,"other","tr"],[122,"7RW8n4iXZbA","mor ve ötesi - Bir Derdim Var (Official Video)","mor ve ötesi","UCqvzFW0qco9B_9rirRoRldg",171968167,816338,40569,"2014-03-04",202,"10","official_mv",171887422,2,"other","tr"],[123,"JgjJuYNEn7s","Irmak Arıcı - Yağmurum Ol","netd müzik","UCR5wZcXtOUka8jTA57flzMg",171930260,642078,29744,"2020-07-08",175,"10","official_mv",171895331,2,"other","tr"],[124,"qDxfNmR95dM","Norm Ender X Ebru Gündeş - Bir Çift Göz","Norm Ender","UCiAr3BkNuPdjP-sT1W-uK-w",171094054,550351,18897,"2025-06-26",207,"10","official_mv",170908615,2,"other","tr"],[125,"s0EYOiNJUbI","Ben Fero - 3 2 1 [Official Video]","Ben Fero","UCKMTRoD5hevbfTMYX_QhW6w",170879602,862388,44771,"2018-11-30",217,"10","official_mv",170879090,2,"other","tr"],[126,"hyPnLpRBZBE","İkiye On Kala - Kafamda Kentsel Dönüşümler","İkiye On Kala","UCecXkDBTuS4ujpxYbh19iWQ",170768828,636169,25192,"2020-03-14",182,"10","official_mv",0,1,"other","tr"],[127,"bmFaaLLF56c","Reynmen - Renklensin (Official Premiere Video)","Reynmen","UCRBLdLVbiPnKYZ94qE4z3gg",169885954,568125,21103,"2024-04-21",198,"10","official_mv",169872291,2,"other","tr"],[128,"NAHRpEqgcL4","TARKAN - Kuzu Kuzu (Official Music Video)","Tarkan","UCnxZBLfmnZwjh8vSg6Kt-Dg",169804242,560984,31117,"2012-05-01",242,"10","official_mv",169764031,3,"other","tr"],[129,"KCfGih2HhJI","Hadise - Farkımız Var (Official Video)","paga play","UClRC4y1C7Ub_FbzzhUlR2Bg",169289518,522591,34650,"2018-03-14",205,"10","official_mv",169272087,2,"other","tr"],[130,"0ifEkZB6J40","Fatih Bulut & Elmas - Gör Bak","Dark'n Dark Music","UCzad_O8o8K2Oa30JihXaxxQ",169081001,277924,11230,"2024-03-07",220,"10","official_mv",168966939,1,"other","tr"],[131,"f57C6tXYPhE","Derya Uluğ - Canavar","netd müzik","UCR5wZcXtOUka8jTA57flzMg",168236444,396695,21286,"2017-01-13",202,"10","official_mv",168179982,2,"other","tr"],[132,"4KC75a-eW88","Muti & Azer Bülbül  - İlle de Sen (Official Video)","Barış Müzik","UCwwZvHgUqj-dJXpIgZJIwyw",167867116,357026,7602,"2023-11-16",158,"10","official_mv",167853321,1,"other","tr"],[133,"AcDn9hAKMso","Sinan Akçıl - Tabi Tabi","netd müzik","UCR5wZcXtOUka8jTA57flzMg",167832863,398618,19883,"2014-06-03",191,"10","official_mv",167809138,2,"other","tr"],[134,"xR6SzS9JtnA","Kolpa - Gurur Benim Neyime (Official Video)","paga play","UClRC4y1C7Ub_FbzzhUlR2Bg",166669771,492837,21569,"2014-12-01",262,"10","official_mv",166653009,2,"other","tr"],[135,"OzXmvO_M6ic","Mustafa Ceceli & İrem Derici - Kıymetlim","netd müzik","UCR5wZcXtOUka8jTA57flzMg",166031831,675728,30279,"2017-02-07",187,"10","official_mv",166020956,3,"other","tr"],[136,"OGX-ny-3ztI","Mustafa Ceceli - Simsiyah","netd müzik","UCR5wZcXtOUka8jTA57flzMg",165906619,495879,22956,"2018-02-14",218,"10","official_mv",165891253,2,"other","tr"],[137,"de9EvO-qAVo","Ebru Yaşar - Kalmam","netd müzik","UCR5wZcXtOUka8jTA57flzMg",165592453,493522,13763,"2020-03-11",209,"10","official_mv",165543127,1,"other","tr"],[138,"tuAYyDO5fEs","Mustafa Ceceli - Sultanım","netd müzik","UCR5wZcXtOUka8jTA57flzMg",162982043,520813,27528,"2015-12-01",287,"10","official_mv",162974525,2,"other","tr"],[139,"Mx7GBw1bpko","Edis - Yalan","netd müzik","UCR5wZcXtOUka8jTA57flzMg",162972725,521510,27282,"2018-06-16",180,"10","official_mv",162958432,1,"other","tr"],[140,"HFc4zYLQDso","Enbe Orkestrası Feat. İlyas Yalçıntaş & Büsra Periz - Olmazsa Olmazımsın","netd müzik","UCR5wZcXtOUka8jTA57flzMg",162850922,411308,15080,"2015-04-21",248,"10","official_mv",162795637,1,"other","tr"],[141,"MfVImTgX2iA","Fatih Bulut - Kurban Olduğum","Dark'n Dark Music","UCzad_O8o8K2Oa30JihXaxxQ",162735045,294136,11136,"2023-08-25",201,"10","official_mv",162681775,2,"other","tr"],[142,"MT6I1GCFNkE","Zakkum - Ben Ne Yangınlar Gördüm","netd müzik","UCR5wZcXtOUka8jTA57flzMg",161739623,373105,16430,"2014-04-14",272,"10","official_mv",161728867,2,"other","tr"],[143,"1ZeiF1muZig","Bora Duran - Sana Doğru (Official Video)","paga play","UClRC4y1C7Ub_FbzzhUlR2Bg",159508554,576682,18999,"2018-08-31",261,"10","official_mv",159498913,1,"other","tr"],[144,"Kk1_0uGNooc","Tuğçe Kandemir - Aradan Çok Yıllar Geçti (Sen Nasıl Bir İnsansın)","Tuğçe Kandemir","UCjMgK6YFTyR9bq9XXEEEptg",159412588,333047,24738,"2024-07-02",171,"10","official_mv",159272390,2,"other","tr"],[145,"51Vn6pnLgBc","Semicenk - Unutmak Öyle Kolay Mı Sandın","Eva Records","UCcSC5SQ7WeTZbSLEdPcgPAg",159404736,494878,11890,"2022-08-24",145,"10","official_mv",159352820,2,"other","tr"],[146,"seM8oqrU2qA","Buray - Kabahat Bende","BurayVEVO","UCafkm3qubuux_YsrUlhbe7A",159036244,372157,10197,"2019-02-15",201,"10","official_mv",159018161,2,"other","tr"],[147,"LWBWF2z_d1c","Serdar Ortaç - Poşet","netd müzik","UCR5wZcXtOUka8jTA57flzMg",158896821,349230,13361,"2014-03-04",317,"10","official_mv",158799048,2,"other","tr"],[148,"YoO0gLyC214","İrem Derici - Dur Yavaş","netd müzik","UCR5wZcXtOUka8jTA57flzMg",158459917,273161,13156,"2016-08-31",236,"10","official_mv",158443971,2,"other","tr"],[149,"h_xzYCYf4TY","İdo Tatlıses - Mavişim","netd müzik","UCR5wZcXtOUka8jTA57flzMg",156476645,251724,6523,"2022-11-25",140,"10","official_mv",156319174,2,"other","tr"],[150,"Q2AvjHeTo2U","Sibel Can - Tarkan - Çakmak Çakmak","netd müzik","UCR5wZcXtOUka8jTA57flzMg",155907415,265932,7595,"2014-03-04",252,"10","official_mv",155803812,1,"other","tr"],[151,"t4UdbmfIFAc","Gülşen feat. Murat Boz - İltimas","netd müzik","UCR5wZcXtOUka8jTA57flzMg",155831775,225837,9019,"2014-04-28",253,"10","official_mv",155782287,3,"other","tr"],[152,"idizwemw02U","Hadise - Küçük Bir Yol (Official Video)","paga play","UClRC4y1C7Ub_FbzzhUlR2Bg",155466031,659801,42428,"2020-09-03",278,"10","official_mv",155441641,2,"other","tr"],[153,"Ntc99gibwVo","Demet Akalın - Koltuk","Seyhan Müzik","UCh-d8OYom5pN09mt_38GvMg",152736204,223378,10297,"2014-10-10",248,"10","official_mv",152726610,2,"other","tr"],[154,"5wzntE1XNrs","Pera - Sensiz Ben (Official Video)","DokuzSekiz Müzik","UCbCFxJq-fCwiEo9CgowI7CQ",152437427,523279,22270,"2014-01-29",272,"10","official_mv",152420832,1,"other","tr"],[155,"GXcWgtvMbGc","Murat Boz & Ebru Gündeş - Gün Ağardı","netd müzik","UCR5wZcXtOUka8jTA57flzMg",150053407,537556,23086,"2016-12-31",281,"10","official_mv",149739812,2,"other","tr"],[156,"qooEhxBfY4E","Zakkum - Hatıran Yeter","netd müzik","UCR5wZcXtOUka8jTA57flzMg",148198800,326035,14991,"2018-01-19",226,"10","official_mv",148105441,1,"other","tr"],[157,"2sdGfRn4APw","Tuğçe Kandemir - Yağmur","Tuğçe Kandemir","UCjMgK6YFTyR9bq9XXEEEptg",148143825,522359,18309,"2019-05-24",252,"10","official_mv",148129796,2,"other","tr"],[158,"VNZuTrvXfPE","İbrahim Tatlıses - Aramam","netd müzik","UCR5wZcXtOUka8jTA57flzMg",147657140,726347,24416,"2014-03-04",296,"10","official_mv",147560450,1,"other","tr"],[159,"llnICQ-iOxs","Aleyna Tilki - Nasılsın Aşkta?","netd müzik","UCR5wZcXtOUka8jTA57flzMg",147503537,686448,76816,"2019-05-04",179,"10","official_mv",147488633,2,"other","tr"],[160,"oXFK37PVXwI","Sefo - Tutsak (prod. by Aerro)","Sefo","UCD4eRzEPeQBgRLwFtL8ORQQ",147424621,509290,10266,"2022-04-28",183,"10","official_mv",147422676,3,"other","tr"],[161,"hYaRoS71Mf8","INNA - INNdiA | Rock the Roof @ Istanbul","INNA","UCr8RbU-D7iSvpy0ZO-AasoQ",147326195,517986,39405,"2012-12-07",230,"10","official_mv",147310745,2,"other","tr"],[162,"O5tf_tSCqdc","Burak Bulut & Kurtuluş Kuş - Manolya","Mahzen Fabrick","UCKUwIEjEWOK8MnQ23q8MMNQ",145826055,290869,14098,"2023-07-07",186,"10","official_mv",145816979,1,"other","tr"],[163,"Dz0SIT0B6o0","Buray - Deli Divane","BurayVEVO","UCafkm3qubuux_YsrUlhbe7A",145635460,377035,11162,"2018-05-11",236,"10","official_mv",145611472,2,"other","tr"],[164,"rg4zB8vpcU4","Semicenk & Funda Arar - Al Sevgilim","Eva Records","UCcSC5SQ7WeTZbSLEdPcgPAg",144703191,566625,12811,"2022-04-08",193,"10","official_mv",144682885,2,"other","tr"],[165,"XJHjSb98xnE","Koray Avcı - Yanımda Sen Olmayınca (Official Video)","DokuzSekiz Müzik","UCbCFxJq-fCwiEo9CgowI7CQ",144227246,421073,13596,"2016-10-24",242,"10","official_mv",144221138,2,"other","tr"],[166,"9n3xmlI0vbE","Koray Avcı - Unutamam Seni (Akustik)","Koray Avcı","UCfuvUMB2xPn26i-tZwbNjag",143984285,490300,10611,"2014-10-05",311,"10","official_mv",143975423,2,"other","tr"],[167,"QjRYopBRUIc","Murat Boz - Janti","netd müzik","UCR5wZcXtOUka8jTA57flzMg",142392853,397948,21530,"2016-04-08",250,"10","official_mv",142365733,2,"other","tr"],[168,"V6EmPyyjopU","Berna Tan - Kına","Seyhan Müzik","UCh-d8OYom5pN09mt_38GvMg",142264879,450562,17102,"2017-08-10",265,"10","official_mv",142257148,1,"other","tr"],[169,"BYBGnwwfh9A","Oğuzhan Koç - Vermem Seni Ellere (Yol Arkadaşım Film Müziği)","netd müzik","UCR5wZcXtOUka8jTA57flzMg",141823176,484617,25188,"2017-10-11",200,"10","official_mv",141814952,1,"other","tr"],[170,"VREnTCTeS4k","Simge  - Aşkın Olayım (Onurr)","netd müzik","UCR5wZcXtOUka8jTA57flzMg",141735480,486107,29327,"2019-02-23",236,"10","official_mv",141724270,2,"other","tr"],[171,"G0igyZgfr0M","Hande Yener Ft. Serdar Ortaç - İki Deli ( Official Video )","Poll Production","UCzZ1I1j--g9sFVB-6-1yzWw",141460095,352005,17235,"2015-12-04",273,"10","official_mv",141422811,2,"other","tr"],[172,"JGOfDctPKRo","Ayse Hatun Önal - Güm Güm ft. Onurr","aysehatunVEVO","UCAwO7X46Bq9JTxtdcF1Jqqg",140586092,305109,12879,"2015-01-06",224,"10","official_mv",140550597,2,"other","tr"],[173,"mY8BZsIgg74","İlyas Yalçıntaş - Gel Be Gökyüzüm","netd müzik","UCR5wZcXtOUka8jTA57flzMg",140495702,476559,18180,"2017-05-17",239,"10","official_mv",140480017,1,"other","tr"],[174,"CwR3chrDskY","Murat Boz - Adını Bilen Yazsın","netd müzik","UCR5wZcXtOUka8jTA57flzMg",139654431,421381,45546,"2016-07-13",235,"10","official_mv",139588155,2,"other","tr"],[175,"_GOZDXq7I-I","TARKAN - Yolla (Official Music Video)","Tarkan","UCnxZBLfmnZwjh8vSg6Kt-Dg",138865048,483947,27164,"2017-06-27",286,"10","official_mv",138833212,2,"other","tr"],[176,"aX6SXLfexco","Irmak Arıcı - Gece Gibi Gönlün","Wovie","UCr1YUBJMTXpX_N1ydlWRlnw",138316016,728033,25980,"2019-03-25",176,"10","official_mv",138311389,1,"other","tr"],[177,"5JJ4etAJ_BQ","Ceylan Ertem - Zalım (Çukur Dizi Müziği) | Mahzuni'ye Saygı | © Arda Müzik 2017","Arda Müzik","UC8RV7VMlB79LVdUrZe6YK6Q",138259510,390133,14668,"2017-12-11",268,"10","official_mv",138252071,1,"other","tr"],[178,"D2G24CwNtwE","Ebru Yaşar - Havadan Sudan","netd müzik","UCR5wZcXtOUka8jTA57flzMg",137913952,277484,8431,"2017-08-28",200,"10","official_mv",137893116,1,"other","tr"],[179,"Ku9vMdqalOk","Reynmen - Çatma Yarim (Official Backstage Video)","Reynmen","UCRBLdLVbiPnKYZ94qE4z3gg",137666668,360075,13303,"2025-02-13",186,"10","official_mv",137635687,2,"other","tr"],[180,"ytbhQ7cSA_k","Buray - Sahiden","BurayVEVO","UCafkm3qubuux_YsrUlhbe7A",137432014,436381,23271,"2017-10-13",232,"10","official_mv",137422498,2,"other","tr"],[181,"DnLgcXnT9d4","Mustafa Sandal - Ben Olsaydım","netd müzik","UCR5wZcXtOUka8jTA57flzMg",134682726,323369,10084,"2015-08-25",269,"10","official_mv",134625779,1,"other","tr"],[182,"USNTRwH1Tu8","Güliz Ayla - Bahsetmem Lazım","GulizAylaVEVO","UCcGNQitMq20p-yD7kStVTLA",133321882,424478,13767,"2015-10-02",206,"10","official_mv",133321692,2,"other","tr"],[183,"Ze0-2_GmzWk","Serdar Ortaç - Gıybet","netd müzik","UCR5wZcXtOUka8jTA57flzMg",133232299,232213,10385,"2016-05-11",219,"10","official_mv",133220017,1,"other","tr"],[184,"nuGg9GIvldM","Burak Bulut & Mustafa Ceceli & Kurtuluş Kuş - Leyla Mecnun","Mahzen Fabrick","UCKUwIEjEWOK8MnQ23q8MMNQ",132781374,554060,21852,"2021-07-08",140,"10","official_mv",132773063,1,"other","tr"],[185,"CKThDnCf2C8","Semicenk - Geri Dönemedim","Eva Records","UCcSC5SQ7WeTZbSLEdPcgPAg",132651686,285125,8695,"2023-05-05",140,"10","official_mv",132648818,1,"other","tr"],[186,"XxCFvfFEVAk","Velet - Salına Salına","netd müzik","UCR5wZcXtOUka8jTA57flzMg",132081813,490198,10399,"2020-02-21",162,"10","official_mv",132068822,1,"other","tr"],[187,"HjVl8a9gR20","Ece Seçkin - Aman Aman","Ozan Doğulu","UC9xcN9l1r41S30J909gVipw",129994944,237215,12818,"2015-05-13",233,"10","official_mv",129994146,3,"other","tr"],[188,"cbXBSWwnvCo","Gülden - Yatsın Yanıma (Official Video)","paga play","UClRC4y1C7Ub_FbzzhUlR2Bg",129276762,269011,8027,"2014-11-28",221,"10","official_mv",129259275,1,"other","tr"],[189,"cOewK9n9WIM","Ece Mumay - Peri","netd müzik","UCR5wZcXtOUka8jTA57flzMg",127429281,526474,35855,"2021-06-04",174,"10","official_mv",127417461,2,"other","tr"],[190,"Pb-9g5c8cAc","Ebru Gündeş - Aynı Aşklar","netd müzik","UCR5wZcXtOUka8jTA57flzMg",126364222,214451,5223,"2015-07-20",266,"10","official_mv",126209249,1,"other","tr"],[191,"yPcQ3nAs2sQ","Yusuf Güney - Melekler Seni Bana Yazmış","netd müzik","UCR5wZcXtOUka8jTA57flzMg",125775046,0,0,"2014-06-10",217,"10","official_mv",125758188,1,"other","tr"],[192,"FZ_paWpT9Mo","Mahmut Orhan - Save Me feat. Eneli (Official Video) [Ultra Music]","Ultra Records","UC4rasfm9J-X4jNl9SvXp8xA",125644654,494596,10344,"2017-05-17",173,"10","official_mv",125640868,2,"other","tr"],[193,"WyGnyJZN3bI","Ziynet Sali - Ağlar mıyım? Ağlamam","netd müzik","UCR5wZcXtOUka8jTA57flzMg",125453854,289789,10479,"2017-10-03",212,"10","official_mv",125433344,1,"other","tr"],[194,"QNoC_mVojhc","TARKAN - Öp (Official Music Video)","Tarkan","UCnxZBLfmnZwjh8vSg6Kt-Dg",125066535,508831,19223,"2012-05-01",271,"10","official_mv",125035691,3,"other","tr"],[195,"DGvJoAueZmQ","Feride Hilal Akın feat. Enbe Orkestrası - Bilir mi","netd müzik","UCR5wZcXtOUka8jTA57flzMg",124065679,515160,29515,"2017-04-10",257,"10","official_mv",124052805,1,"other","tr"],[196,"P-2gl0QUQUM","Murat Dalkılıç feat. Boygar - Leyla","netd müzik","UCR5wZcXtOUka8jTA57flzMg",123777107,325747,15022,"2016-01-07",197,"10","official_mv",123771649,1,"other","tr"],[197,"X0iC274P2HA","Harun Kolçak feat. Gökhan Türkmen - Yanımda Kal","Arpej Müzik Yapım","UCiYTSI6QIT0zmpr9xcEsiug",123411759,390246,15232,"2016-09-20",283,"10","official_mv",123403594,1,"other","tr"],[198,"2uFtwsv53ZM","Koray Avcı - Hoşgeldin (Akustik)","Koray Avcı","UCfuvUMB2xPn26i-tZwbNjag",123391091,351765,6299,"2015-02-06",463,"10","official_mv",123389191,2,"other","tr"],[199,"WTx6wElGHe4","Ben Fero - Babafingo [Official Video]","Ben Fero","UCKMTRoD5hevbfTMYX_QhW6w",123362923,610007,33750,"2019-02-20",190,"10","official_mv",123362610,2,"other","tr"],[200,"nX0uME-DVkA","Emre Aydın - Beni Vurup Yerde Bırakma","netd müzik","UCR5wZcXtOUka8jTA57flzMg",122145841,474275,26014,"2017-10-27",297,"10","official_mv",122113982,1,"other","tr"],[201,"8vHqe9JA1k0","Mabel Matiz - Ya Bu İşler Ne (Official Video Clip)","Zoom Music & Management","UC44W_Bfy0m0YCFRwR6TvPgw",119585119,323048,27506,"2017-08-11",236,"10","official_mv",119568053,2,"other","tr"],[202,"IYnu4-69fTA","Tarkan - Beni Çok Sev","netd müzik","UCR5wZcXtOUka8jTA57flzMg",119023889,466414,22867,"2017-12-16",258,"10","official_mv",119022328,2,"other","tr"],[203,"cWwSBq3zlWw","MERO feat. Murda - Konum Gizli (prod. by Spanker)","MERO","UCeKMrU5GECquXiJl6tnTgPA",118339887,424029,7586,"2022-05-12",199,"10","official_mv",118323975,2,"other","tr"],[204,"xWq_S-k_b_o","Güven Yüreyi - Sen Maşallah","netd müzik","UCR5wZcXtOUka8jTA57flzMg",118303003,320901,10270,"2017-07-14",192,"10","official_mv",118296519,1,"other","tr"],[205,"gOVZscFqPss","Bengü - Sığamıyorum","netd müzik","UCR5wZcXtOUka8jTA57flzMg",117670841,254726,12511,"2016-06-28",198,"10","official_mv",117652994,1,"other","tr"],[206,"nRUsNPC57H8","Hadise - Şampiyon (Official Video)","paga play","UClRC4y1C7Ub_FbzzhUlR2Bg",115543301,445337,48548,"2017-07-01",246,"10","official_mv",115538231,1,"other","tr"],[207,"GgNSg6qIyvE","Ben Fero - Biladerim İçin [Official Video]","Ben Fero","UCKMTRoD5hevbfTMYX_QhW6w",115363954,758585,48429,"2019-09-18",183,"10","official_mv",115363207,1,"other","tr"],[208,"bdso4qwyul0","Demet Sağıroğlu - Arnavut Kaldırımı (Official Video)","Sony Music Türkiye","UCqwMBERJTzuUyUU1dGybQKg",114607937,383892,19182,"2017-01-23",315,"10","official_mv",0,1,"other","tr"],[209,"jwgEX4gVnac","Mustafa Ceceli - İlle De Aşk","netd müzik","UCR5wZcXtOUka8jTA57flzMg",114268912,346543,16866,"2015-07-03",174,"10","official_mv",114260347,1,"other","tr"],[210,"TSGnuAtEP8I","İrem Derici - Yaz Gülü","netd müzik","UCR5wZcXtOUka8jTA57flzMg",113343427,252031,6644,"2022-11-25",190,"10","official_mv",113315402,1,"other","tr"],[211,"tMUtzjSkjnY","Mabel Matiz - Mendilimde Kırmızım Var feat. Sibel Gürsoy (Official Video Clip)","Zoom Music & Management","UC44W_Bfy0m0YCFRwR6TvPgw",113207256,463663,20649,"2019-01-23",364,"10","official_mv",113181254,1,"other","tr"],[212,"o8Qaz8kf5Qw","Sura İskəndərli  - Niye?  (Official Video)","suramusic","UCxKFA50yKLcqo1gK4VDxKmQ",110783879,658855,24144,"2019-02-12",168,"10","official_mv",0,1,"other","tr"],[213,"4QQisl6jqQg","Koray Avcı - Yakarım Geceleri (Official Video)","DokuzSekiz Müzik","UCbCFxJq-fCwiEo9CgowI7CQ",110260984,200904,8253,"2017-03-24",358,"10","official_mv",110256581,1,"other","tr"],[214,"EOSJ1JKfJQw","Mustafa Ceceli - Bedel","netd müzik","UCR5wZcXtOUka8jTA57flzMg",109748171,529430,23139,"2019-10-18",202,"10","official_mv",109742345,1,"other","tr"],[215,"NoV-_VupGHU","TARKAN - Beni Çok Sev (Official Music Video)","Tarkan","UCnxZBLfmnZwjh8vSg6Kt-Dg",109592874,426048,18137,"2017-12-15",258,"10","official_mv",109554849,1,"other","tr"],[216,"mf2BF8DFFI4","Tuğçe Kandemir ft. Eypio - Seni Öptüğüm Sokak","Tuğçe Kandemir","UCjMgK6YFTyR9bq9XXEEEptg",109362866,461947,34032,"2021-01-15",190,"10","official_mv",109331732,2,"other","tr"],[217,"cpp69ghR1IM","TARKAN - Şımarık (Official Music Video)","Tarkan","UCnxZBLfmnZwjh8vSg6Kt-Dg",109330982,780554,3,"2012-05-01",192,"10","official_mv",109258577,2,"other","tr"],[218,"ywx4FMQiCdw","İrem Derici - Tektaş","netd müzik","UCR5wZcXtOUka8jTA57flzMg",109055248,315104,15744,"2017-04-21",215,"10","official_mv",109041209,1,"other","tr"],[219,"fgnP-N3E55I","Ece Seçkin - Dibine Dibine","Ozan Doğulu","UC9xcN9l1r41S30J909gVipw",108251635,374903,19658,"2018-08-15",243,"10","official_mv",108251344,2,"other","tr"],[220,"AruGxaUes8o","Norm Ender - Kaktüs","NormEnderVEVO","UCrZQUrA6BDe9ELGIcR5q3lQ",107593939,733639,57761,"2017-05-26",204,"10","official_mv",107584803,1,"other","tr"],[221,"e-nGqec1VxI","İrem Derici - Aşkımız Olay Olacak","netd müzik","UCR5wZcXtOUka8jTA57flzMg",107478095,150082,5536,"2019-09-23",152,"10","official_mv",107360046,1,"other","tr"],[222,"SsZVIvvYKd0","Ozan Doğulu, Ece Seçkin - Sayın Seyirciler","Ozan Doğulu","UC9xcN9l1r41S30J909gVipw",106670115,370975,29643,"2017-08-08",191,"10","official_mv",106669775,2,"other","tr"],[223,"EPyS2xrUDg8","Hadise - Yaz Günü (Official Video)","paga play","UClRC4y1C7Ub_FbzzhUlR2Bg",106436785,280316,18687,"2015-05-28",218,"10","official_mv",106429360,2,"other","tr"],[224,"OTgEoiFNFGo","Demet Akalın - Gölge","netd müzik","UCR5wZcXtOUka8jTA57flzMg",106429768,200705,8343,"2015-07-21",232,"10","official_mv",106421208,1,"other","tr"],[225,"A65jdf3YIps","Günel Zeynelova - Didem (Official Video)","idobay müzik","UCa85jfJwULvDbhRkUXYNpdg",106410280,343638,13520,"2014-01-13",244,"10","official_mv",0,1,"other","tr"],[226,"weVh_KolH1E","Mabel Matiz - Sarmaşık (Official Video Clip)","Zoom Music & Management","UC44W_Bfy0m0YCFRwR6TvPgw",106344118,346057,18228,"2018-09-24",279,"10","official_mv",106315894,1,"other","tr"],[227,"JhbIQ-81g4I","Koray Avcı - Senin İçin Değer (Official Video)","DokuzSekiz Müzik","UCbCFxJq-fCwiEo9CgowI7CQ",106307538,325660,8962,"2018-03-30",207,"10","official_mv",106305336,1,"other","tr"],[228,"cApyFCgSsiQ","Demet Akalın - Nazar","netd müzik","UCR5wZcXtOUka8jTA57flzMg",106202440,210568,7236,"2017-03-20",199,"10","official_mv",106175580,1,"other","tr"],[229,"ZwYB-gtHZ9c","Mustafa Ceceli & Yıldız Tilbe - Aşktan Giderken","Mustafa Ceceli","UCr1ryPolBh-nSzfaPE1RMcw",104575291,198144,7168,"2023-10-22",207,"10","official_mv",104558540,1,"other","tr"],[230,"GILi_0RamtY","Simge - Önümüz Yaz","netd müzik","UCR5wZcXtOUka8jTA57flzMg",104431072,178137,5759,"2024-06-21",187,"10","official_mv",104410864,1,"other","tr"],[231,"pqU29nHc-U0","Hande Yener - Beni Sev - (Official Video)","Poll Production","UCzZ1I1j--g9sFVB-6-1yzWw",103564574,276438,21511,"2018-07-26",270,"10","official_mv",103552775,1,"other","tr"],[232,"keApCsIWeoU","Çağatay Akman - Sensin Benim En Derin Kuyum (Official Video)","2645 Records","UCVEEi9j6w-4x_i4w2hvRf4Q",103450032,827066,104460,"2017-06-09",176,"10","official_mv",103445527,1,"other","tr"],[233,"jEwrdPOWaUM","Murat Boz - Özledim (Official Video)","DokuzSekiz Müzik","UCbCFxJq-fCwiEo9CgowI7CQ",101169490,474406,24102,"2013-08-23",266,"10","official_mv",101140850,1,"other","tr"]];
+const CAT_MAP = {"1":"영화/애니메이션","2":"자동차","10":"음악","15":"반려동물","17":"스포츠","19":"여행/이벤트","20":"게임","22":"인물/블로그","23":"코미디","24":"엔터테인먼트","25":"뉴스/정치","26":"노하우/스타일","27":"교육","28":"과학/기술","29":"비영리/사회운동"};
+const SUB_REG_MAP = {"en":"🇺🇸 영어","ja":"🇯🇵 일본어","es":"🇪🇸 스페인어","ko":"🇰🇷 한국어/K-POP","in":"🇮🇳 인도권","br":"🇧🇷 브라질/포르투갈어","fr":"🇫🇷 프랑스어","tr":"🇹🇷 터키어","it":"🇮🇹 이탈리아어","de":"🇩🇪 독일어","ru":"🇷🇺 러시아/슬라브","ar":"🇸🇦 아랍어/중동","th":"🇹🇭 태국어","id":"🇮🇩 인도네시아/말레이","vi":"🇻🇳 베트남어","zh":"🇹🇼 중화권","eu":"🇪🇺 유럽 기타","other":"🌐 기타"};
+
+const nf = new Intl.NumberFormat('ko-KR');
+
+if (location.protocol === 'file:') {
+  const fw = document.getElementById('fileProtocolWarn');
+  if (fw) fw.style.display = 'block';
+}
+
+function esc(s) {
+  if (!s) return '';
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function fmtDur(sec) {
+  if (!sec) return '-';
+  const h = Math.floor(sec / 3600);
+  const m = Math.floor((sec % 3600) / 60);
+  const s = sec % 60;
+  return h > 0
+    ? h + ':' + String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0')
+    : m + ':' + String(s).padStart(2,'0');
+}
+
+function fmtKorEok(n) {
+  return (n / 100000000).toFixed(2) + '억';
+}
+
+// ================= SINGLE-TRACK SEQUENTIAL + FISHER-YATES DECK JUKEBOX ENGINE =================
+let RAW_ROWS = [];
+let PAGE_STORAGE_KEY = 'utubeinfo_fy_deck_v1_default';
+let ytPlayer = null;
+let ytPlayerReady = false;
+let ytSdkEventsWorking = false;
+let pendingVideoId = '';
+let pendingAutoPlay = false;
+let currentFiltered = [];
+let currentIndex = -1;
+let currentVideoId = '';
+let lastHighlightedEl = null;
+// shuffleMode: 'deck' (Fisher-Yates + localStorage) | 'dice' (Independent random, no save) | 'seq' (1->2->3)
+let shuffleMode = 'deck';
+let diceHistory = [];
+let hasStartedPlayback = false;
+let skipTimer = null;
+let consecutiveErrors = 0;
+let lastEndedKey = '';
+let lastEndedTime = 0;
+
+// Persistent Fisher-Yates Deck State (for full unfiltered dataset of active view/tab)
+let mainDeck = [];
+let mainDeckPos = 0;
+let restoredFromStorage = false;
+
+// Temporary Fisher-Yates Deck State (when search/filter is active)
+let filterDeck = [];
+let filterDeckPos = 0;
+let isFilterActive = false;
+
+function buildFisherYatesDeck(size) {
+  const deck = new Array(size);
+  for (let i = 0; i < size; i++) deck[i] = i;
+  for (let i = size - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const tmp = deck[i];
+    deck[i] = deck[j];
+    deck[j] = tmp;
+  }
+  return deck;
+}
+
+function saveMainDeckToStorage() {
+  try {
+    localStorage.setItem(PAGE_STORAGE_KEY + '_deck', JSON.stringify(mainDeck));
+    localStorage.setItem(PAGE_STORAGE_KEY + '_pos', String(mainDeckPos));
+  } catch (e) {}
+}
+
+function saveMainPosToStorage() {
+  try {
+    localStorage.setItem(PAGE_STORAGE_KEY + '_pos', String(mainDeckPos));
+  } catch (e) {}
+}
+
+function loadOrInitMainDeck() {
+  const total = RAW_ROWS.length;
+  if (!total) {
+    mainDeck = [];
+    mainDeckPos = 0;
+    restoredFromStorage = false;
+    return;
+  }
+  try {
+    const rawDeck = localStorage.getItem(PAGE_STORAGE_KEY + '_deck');
+    const rawPos = localStorage.getItem(PAGE_STORAGE_KEY + '_pos');
+    if (rawDeck) {
+      const parsed = JSON.parse(rawDeck);
+      if (Array.isArray(parsed) && parsed.length === total) {
+        mainDeck = parsed;
+        const p = parseInt(rawPos || '0', 10);
+        mainDeckPos = (!isNaN(p) && p >= 0 && p < total) ? p : 0;
+        restoredFromStorage = true;
+        return;
+      }
+    }
+  } catch (e) {}
+  mainDeck = buildFisherYatesDeck(total);
+  mainDeckPos = 0;
+  restoredFromStorage = false;
+  saveMainDeckToStorage();
+}
+
+function syncDeckCursorToRowIdx(idx) {
+  if (shuffleMode === 'deck') {
+    if (isFilterActive) {
+      const foundPos = filterDeck.indexOf(idx);
+      if (foundPos !== -1) filterDeckPos = foundPos;
+    } else {
+      if (mainDeck[mainDeckPos] !== idx) {
+        const foundPos = mainDeck.indexOf(idx);
+        if (foundPos !== -1) mainDeckPos = foundPos;
+      }
+      saveMainPosToStorage();
+    }
+  } else if (shuffleMode === 'dice') {
+    if (!diceHistory.length || diceHistory[diceHistory.length - 1] !== idx) {
+      diceHistory.push(idx);
+      if (diceHistory.length > 300) diceHistory.shift();
+    }
+  }
+}
+
+function buildEmbedUrl(vid, autoplay) {
+  const originParam = (location.protocol === 'http:' || location.protocol === 'https:')
+    ? '&origin=' + encodeURIComponent(location.origin)
+    : '';
+  return `https://www.youtube.com/embed/${vid}?enablejsapi=1&playsinline=1&rel=0&fs=1&autoplay=${autoplay ? 1 : 0}${originParam}`;
+}
+
+function updateNowPlayingUI(r, titlePrefix) {
+  if (!r) return;
+  const pfx = titlePrefix || '';
+  document.getElementById('jbTitle').textContent = `${pfx}#${nf.format(r[0])} ${r[2]}`;
+  document.getElementById('jbMeta').innerHTML =
+    `채널: <strong style="color:#fff">${esc(r[3])}</strong> · 조회수: <strong style="color:var(--green)">${nf.format(r[5])} (${fmtKorEok(r[5])})</strong> · 게시일: ${r[8]} · 길이: ${fmtDur(r[9])} · ` +
+    `<a href="https://www.youtube.com/watch?v=${r[1]}" target="_blank" rel="noopener noreferrer">↗ YouTube 원곡 보기</a> · ` +
+    `<a href="#" onclick="openYouTubeQueueStartingAt('${r[1]}'); return false;">↗ 유튜브 50곡 대기열 열기</a>`;
+  document.getElementById('jbQueuePos').textContent = formatQueueStatusText();
+  highlightPlayingRow(r[1]);
+  setupMediaSession(r);
+}
+
+function dismissErrorNotice() {
+  const box = document.getElementById('jbErrorNotice');
+  if (box) box.style.display = 'none';
+}
+
+function showErrorNotice(code, failedRow) {
+  const box = document.getElementById('jbErrorNotice');
+  const txt = document.getElementById('jbErrorNoticeText');
+  if (!box || !txt) return;
+  let reason = `재생 오류(코드 ${code})`;
+  if (code === 101 || code === 150) {
+    reason = `외부 퍼가기 제한 곡(오류 ${code})`;
+  } else if (code === 100) {
+    reason = `삭제 또는 비공개 전환 영상(오류 ${code})`;
+  } else if (code === 153) {
+    reason = `플레이어 리퍼러/보안 제한(오류 ${code})`;
+  }
+  if (failedRow) {
+    const vid = failedRow[1];
+    txt.innerHTML =
+      `⚠ <strong>${esc(reason)}</strong>: ${esc(failedRow[2])} — 저작권자 정책을 준수해 우회하지 않고 다음 곡으로 전환합니다. ` +
+      `<a href="https://www.youtube.com/watch?v=${vid}" target="_blank" rel="noopener noreferrer">▶ YouTube에서 직접 보기 ↗</a>`;
+  } else {
+    txt.textContent = `⚠ ${reason} — 다음 곡으로 전환합니다.`;
+  }
+  box.style.display = 'flex';
+}
+
+function reshuffleNewDeck(autoPlayNow) {
+  if (shuffleMode !== 'deck') {
+    shuffleMode = 'deck';
+    syncShuffleModeButtons();
+  }
+  if (isFilterActive) {
+    if (!currentFiltered.length) return;
+    filterDeck = buildFisherYatesDeck(currentFiltered.length);
+    filterDeckPos = 0;
+    playTrackAtIndex(filterDeck[0]);
+    return;
+  }
+  if (!RAW_ROWS.length) return;
+  mainDeck = buildFisherYatesDeck(RAW_ROWS.length);
+  mainDeckPos = 0;
+  restoredFromStorage = false;
+  saveMainDeckToStorage();
+  if (autoPlayNow) {
+    playTrackAtIndex(mainDeck[0]);
+  } else {
+    cueInitialDeckTrack(false);
+  }
+  const badge = document.getElementById('jbStateBadge');
+  badge.textContent = '🃏 카드 새 덱 셔플 완료 (1번 카드부터 시작)';
+  badge.style.color = 'var(--green)';
+}
+
+function formatQueueStatusText() {
+  const total = currentFiltered.length;
+  if (!total) return '목록 0곡';
+  if (shuffleMode === 'deck') {
+    const pos = isFilterActive ? filterDeckPos : mainDeckPos;
+    const remain = Math.max(0, total - pos - 1);
+    const saveTag = (!isFilterActive && restoredFromStorage) ? ' · 💾 이어듣기' : ' · 💾 자동저장';
+    return `🃏 피셔 덱 ${nf.format(pos + 1)} / ${nf.format(total)}번째 (남은 ${nf.format(remain)}곡${saveTag} · 1곡 순차 로드)`;
+  }
+  if (shuffleMode === 'dice') {
+    return `🎲 주사위 랜덤(무저장) · 전체 ${nf.format(total)}곡 무작위 추첨 · 1곡 순차 로드`;
+  }
+  return `순차 ${nf.format(Math.max(1, currentIndex + 1))} / ${nf.format(total)}번째 곡 · 1곡 순차 로드`;
+}
+
+function cueInitialDeckTrack(shouldAutoPlay) {
+  loadOrInitMainDeck();
+  clearTimeout(skipTimer);
+  dismissErrorNotice();
+  if (!currentFiltered.length) {
+    currentIndex = -1;
+    currentVideoId = '';
+    pendingVideoId = '';
+    pendingAutoPlay = false;
+    hasStartedPlayback = false;
+    if (ytPlayer && typeof ytPlayer.stopVideo === 'function') {
+      try { ytPlayer.stopVideo(); } catch (e) {}
+    }
+    const panel = document.querySelector('.jukebox-panel');
+    if (panel) panel.style.display = 'none';
+    document.getElementById('jbQueuePos').textContent = '목록 0곡';
+    document.getElementById('jbTitle').textContent = '재생 가능한 영상이 없습니다 (0곡)';
+    document.getElementById('jbMeta').textContent = '선택한 조건에 해당하는 영상이 없습니다.';
+    document.getElementById('jbStateBadge').textContent = '목록 비어 있음 (0곡)';
+    document.getElementById('jbStartBtn').textContent = '▶ 연속 재생 시작';
+    return '';
+  }
+  const panel = document.querySelector('.jukebox-panel');
+  if (panel) panel.style.display = '';
+  const targetRowIdx = mainDeck[mainDeckPos] || 0;
+  if (shouldAutoPlay) {
+    playTrackAtIndex(targetRowIdx);
+    return currentVideoId;
+  }
+  currentIndex = targetRowIdx;
+  const r = currentFiltered[targetRowIdx];
+  currentVideoId = r[1];
+  pendingVideoId = '';
+  pendingAutoPlay = false;
+
+  const prefix = restoredFromStorage && mainDeckPos > 0
+    ? `💾 이어듣기 (${nf.format(mainDeckPos + 1)}번째 카드): `
+    : `🃏 첫 카드 선곡 (${nf.format(mainDeckPos + 1)}번째 카드): `;
+
+  updateNowPlayingUI(r, prefix);
+
+  const badge = document.getElementById('jbStateBadge');
+  if (restoredFromStorage && mainDeckPos > 0) {
+    badge.textContent = `💾 이전 종료 위치(${nf.format(mainDeckPos + 1)}번째 카드) 복원 완료 · 1곡 순차 로드`;
+  } else {
+    badge.textContent = '🃏 피셔-예이츠 덱 준비 완료 ([▶ 연속 재생 시작]을 누르세요)';
+  }
+  badge.style.color = 'var(--green)';
+  document.getElementById('jbStartBtn').textContent = '▶ 연속 재생 시작';
+  hasStartedPlayback = false;
+
+  if (ytPlayerReady && ytPlayer && typeof ytPlayer.cueVideoById === 'function') {
+    try { ytPlayer.cueVideoById(currentVideoId); } catch (e) {}
+  } else {
+    const iframeEl = document.getElementById('ytPlayerContainer');
+    if (iframeEl) {
+      iframeEl.src = buildEmbedUrl(currentVideoId, false);
+    }
+  }
+  return currentVideoId;
+}
+
+function initYouTubePlayerInstance() {
+  if (ytPlayer || !(window.YT && window.YT.Player)) return;
+  const iframeEl = document.getElementById('ytPlayerContainer');
+  if (!iframeEl || iframeEl.src === 'about:blank') return;
+  try {
+    ytPlayer = new YT.Player('ytPlayerContainer', {
+      events: {
+        onReady: onPlayerReady,
+        onStateChange: onPlayerStateChange,
+        onError: onPlayerError
+      }
+    });
+  } catch (e) {}
+}
+
+window.onYouTubeIframeAPIReady = function() {
+  initYouTubePlayerInstance();
+};
+
+function safeGetCurrentPlayerVideoId() {
+  if (ytPlayerReady && ytPlayer && typeof ytPlayer.getVideoData === 'function') {
+    try {
+      const vd = ytPlayer.getVideoData();
+      if (vd && vd.video_id) return vd.video_id;
+    } catch (e) {}
+  }
+  return '';
+}
+
+function loadSingleVideoIntoPlayer(vid, autoPlay) {
+  if (!vid) return;
+  if (ytPlayerReady && ytPlayer) {
+    try {
+      if (autoPlay && typeof ytPlayer.loadVideoById === 'function') {
+        ytPlayer.loadVideoById(vid);
+        pendingVideoId = '';
+        pendingAutoPlay = false;
+        return;
+      }
+      if (!autoPlay && typeof ytPlayer.cueVideoById === 'function') {
+        ytPlayer.cueVideoById(vid);
+        pendingVideoId = '';
+        pendingAutoPlay = false;
+        return;
+      }
+    } catch (e) {}
+  }
+  pendingVideoId = vid;
+  pendingAutoPlay = autoPlay;
+  const iframeEl = document.getElementById('ytPlayerContainer');
+  if (iframeEl) {
+    iframeEl.src = buildEmbedUrl(vid, autoPlay);
+    if (!ytPlayer && window.YT && window.YT.Player) {
+      initYouTubePlayerInstance();
+    }
+  }
+}
+
+function onPlayerReady() {
+  ytPlayerReady = true;
+  const badge = document.getElementById('jbStateBadge');
+  if (pendingVideoId) {
+    const targetVid = pendingVideoId;
+    const ap = pendingAutoPlay;
+    pendingVideoId = '';
+    pendingAutoPlay = false;
+    hasStartedPlayback = ap;
+    const loadedVid = safeGetCurrentPlayerVideoId();
+    const curState = (ytPlayer && typeof ytPlayer.getPlayerState === 'function') ? ytPlayer.getPlayerState() : -1;
+    if (loadedVid !== targetVid) {
+      loadSingleVideoIntoPlayer(targetVid, ap);
+    } else if (ap && curState !== 1 && curState !== 3 && typeof ytPlayer.playVideo === 'function') {
+      try { ytPlayer.playVideo(); } catch (e) {}
+    }
+  } else if (badge && !hasStartedPlayback) {
+    badge.textContent = '✅ YouTube 공식 플레이어 준비 완료 ([▶ 연속 재생 시작]을 누르세요)';
+    badge.style.color = 'var(--green)';
+  }
+}
+
+function handleStateCode(stateCode) {
+  const badge = document.getElementById('jbStateBadge');
+  const startBtn = document.getElementById('jbStartBtn');
+  if (!badge || !startBtn) return;
+
+  if (stateCode === 1) { // PLAYING
+    clearTimeout(skipTimer);
+    hasStartedPlayback = true;
+    consecutiveErrors = 0;
+    badge.textContent = '▶ 공식 플레이어 재생 중';
+    badge.style.color = 'var(--green)';
+    startBtn.textContent = '⏸ 일시정지';
+    updateMediaSessionState('playing');
+  } else if (stateCode === 2) { // PAUSED
+    badge.textContent = '⏸ 일시정지됨';
+    badge.style.color = 'var(--gold)';
+    startBtn.textContent = '▶ 계속 재생';
+    updateMediaSessionState('paused');
+  } else if (stateCode === 3) { // BUFFERING
+    badge.textContent = '⏳ 불러오는 중...';
+    badge.style.color = 'var(--accent)';
+  } else if (stateCode === 5) { // CUED
+    if (hasStartedPlayback && ytPlayerReady && ytPlayer && typeof ytPlayer.playVideo === 'function') {
+      try { ytPlayer.playVideo(); } catch (e) {}
+    }
+  } else if (stateCode === 0) { // ENDED
+    // Deduplicate rapid ENDED signals (prevents double-skipping)
+    const now = Date.now();
+    const endKey = currentVideoId;
+    if (endKey && endKey === lastEndedKey && (now - lastEndedTime) < 1500) {
+      return;
+    }
+    lastEndedKey = endKey;
+    lastEndedTime = now;
+
+    badge.textContent = '⏭ 다음 곡 불러오는 중...';
+    badge.style.color = 'var(--accent)';
+    playNextTrack(true);
+  }
+}
+
+function onPlayerStateChange(event) {
+  ytSdkEventsWorking = true;
+  handleStateCode(event.data);
+}
+
+// Fallback postMessage listener ONLY when YouTube IFrame SDK events aren't attached
+window.addEventListener('message', (e) => {
+  if (!e.origin || !e.origin.includes('youtube.com')) return;
+  try {
+    const data = typeof e.data === 'string' ? JSON.parse(e.data) : e.data;
+    if (!data) return;
+    if (data.event === 'infoDelivery' && data.info) {
+      if (!ytSdkEventsWorking && typeof data.info.playerState === 'number') {
+        handleStateCode(data.info.playerState);
+      }
+    } else if (!ytSdkEventsWorking && data.event === 'onStateChange' && typeof data.info === 'number') {
+      handleStateCode(data.info);
+    } else if (!ytSdkEventsWorking && data.event === 'onError' && typeof data.info === 'number') {
+      onPlayerError({ data: data.info });
+    }
+  } catch (err) {}
+});
+
+function onPlayerError(event) {
+  ytSdkEventsWorking = true;
+  consecutiveErrors++;
+  const code = event ? event.data : 0;
+  const failedRow = (currentIndex >= 0 && currentFiltered[currentIndex]) ? currentFiltered[currentIndex] : null;
+  showErrorNotice(code, failedRow);
+
+  const badge = document.getElementById('jbStateBadge');
+  clearTimeout(skipTimer);
+  if (consecutiveErrors > 15) {
+    if (badge) {
+      badge.textContent = '⚠ 연속 재생 제한 감지 — 위 YouTube 원곡 링크 또는 [유튜브 앱 50곡 연속 열기]를 이용해 주세요';
+      badge.style.color = 'var(--rose)';
+    }
+    return;
+  }
+  if (badge) {
+    badge.textContent = `⚠ 외부 퍼가기 제한 곡(코드 ${code}) → 잠시 후 다음 곡으로 이동합니다`;
+    badge.style.color = 'var(--rose)';
+  }
+  skipTimer = setTimeout(() => {
+    playNextTrack(true);
+  }, 1800);
+}
+
+function highlightPlayingRow(vid) {
+  if (lastHighlightedEl) {
+    lastHighlightedEl.classList.remove('now-playing');
+    lastHighlightedEl = null;
+  }
+  const row = document.getElementById('vid-row-' + vid);
+  if (row) {
+    row.classList.add('now-playing');
+    lastHighlightedEl = row;
+  }
+}
+
+function playTrackAtIndex(idx) {
+  if (!currentFiltered.length) return;
+  if (idx < 0) idx = currentFiltered.length - 1;
+  if (idx >= currentFiltered.length) idx = 0;
+
+  clearTimeout(skipTimer);
+  currentIndex = idx;
+  const r = currentFiltered[idx];
+  currentVideoId = r[1];
+  hasStartedPlayback = true;
+
+  syncDeckCursorToRowIdx(idx);
+
+  const badge = document.getElementById('jbStateBadge');
+  badge.textContent = '⏳ 곡 불러오는 중...';
+  badge.style.color = 'var(--accent)';
+  document.getElementById('jbStartBtn').textContent = '⏸ 일시정지';
+  updateNowPlayingUI(r, '');
+
+  loadSingleVideoIntoPlayer(currentVideoId, true);
+}
+
+function sendIframeCommand(funcName) {
+  const iframeEl = document.getElementById('ytPlayerContainer');
+  if (iframeEl && iframeEl.contentWindow) {
+    iframeEl.contentWindow.postMessage(JSON.stringify({ event: 'command', func: funcName, args: [] }), '*');
+  }
+}
+
+function pauseJukeboxSafely() {
+  clearTimeout(skipTimer);
+  if (ytPlayerReady && ytPlayer && typeof ytPlayer.pauseVideo === 'function') {
+    try { ytPlayer.pauseVideo(); } catch (e) {}
+  } else {
+    sendIframeCommand('pauseVideo');
+  }
+}
+
+function playByVideoId(vid) {
+  const idx = currentFiltered.findIndex(r => r[1] === vid);
+  if (idx !== -1) {
+    consecutiveErrors = 0;
+    dismissErrorNotice();
+    playTrackAtIndex(idx);
+  }
+}
+
+function startOrToggleJukebox() {
+  if (!currentFiltered.length) return;
+  if (currentIndex === -1) {
+    let firstIdx = 0;
+    if (shuffleMode === 'deck') {
+      firstIdx = isFilterActive ? filterDeck[filterDeckPos] : mainDeck[mainDeckPos];
+    } else if (shuffleMode === 'dice') {
+      firstIdx = Math.floor(Math.random() * currentFiltered.length);
+    }
+    playTrackAtIndex(firstIdx);
+    return;
+  }
+  if (!hasStartedPlayback) {
+    if (ytPlayerReady && ytPlayer && typeof ytPlayer.playVideo === 'function') {
+      const loadedVid = safeGetCurrentPlayerVideoId();
+      if (!loadedVid || loadedVid === currentVideoId) {
+        hasStartedPlayback = true;
+        try {
+          ytPlayer.playVideo();
+          return;
+        } catch (e) {}
+      }
+    }
+    playTrackAtIndex(currentIndex);
+    return;
+  }
+  if (ytPlayerReady && ytPlayer && typeof ytPlayer.getPlayerState === 'function') {
+    const st = ytPlayer.getPlayerState();
+    if (st === 1 || st === 3) {
+      ytPlayer.pauseVideo();
+    } else {
+      ytPlayer.playVideo();
+    }
+  } else {
+    const startBtn = document.getElementById('jbStartBtn');
+    if (startBtn.textContent.includes('일시정지')) {
+      sendIframeCommand('pauseVideo');
+      handleStateCode(2);
+    } else {
+      sendIframeCommand('playVideo');
+      handleStateCode(1);
+    }
+  }
+}
+
+function playNextTrack(fromAutoAdvance) {
+  if (!currentFiltered.length) return;
+  if (!fromAutoAdvance) {
+    consecutiveErrors = 0;
+    dismissErrorNotice();
+  }
+  clearTimeout(skipTimer);
+
+  if (shuffleMode === 'deck') {
+    if (isFilterActive) {
+      filterDeckPos++;
+      if (filterDeckPos >= filterDeck.length) {
+        filterDeck = buildFisherYatesDeck(currentFiltered.length);
+        filterDeckPos = 0;
+      }
+      playTrackAtIndex(filterDeck[filterDeckPos]);
+    } else {
+      mainDeckPos++;
+      if (mainDeckPos >= mainDeck.length) {
+        mainDeck = buildFisherYatesDeck(RAW_ROWS.length);
+        mainDeckPos = 0;
+        saveMainDeckToStorage();
+      } else {
+        saveMainPosToStorage();
+      }
+      playTrackAtIndex(mainDeck[mainDeckPos]);
+    }
+  } else if (shuffleMode === 'dice') {
+    let nextIdx = Math.floor(Math.random() * currentFiltered.length);
+    if (currentFiltered.length > 1 && nextIdx === currentIndex) {
+      nextIdx = (nextIdx + 1) % currentFiltered.length;
+    }
+    playTrackAtIndex(nextIdx);
+  } else {
+    playTrackAtIndex((currentIndex + 1) % currentFiltered.length);
+  }
+}
+
+function playPrevTrack() {
+  if (!currentFiltered.length) return;
+  consecutiveErrors = 0;
+  dismissErrorNotice();
+  clearTimeout(skipTimer);
+
+  if (shuffleMode === 'deck') {
+    if (isFilterActive) {
+      filterDeckPos = filterDeckPos > 0 ? filterDeckPos - 1 : 0;
+      playTrackAtIndex(filterDeck[filterDeckPos]);
+    } else {
+      mainDeckPos = mainDeckPos > 0 ? mainDeckPos - 1 : 0;
+      saveMainPosToStorage();
+      playTrackAtIndex(mainDeck[mainDeckPos]);
+    }
+  } else if (shuffleMode === 'dice') {
+    if (diceHistory.length >= 2) {
+      diceHistory.pop();
+      const prevIdx = diceHistory.pop();
+      playTrackAtIndex(prevIdx);
+    } else {
+      playNextTrack(false);
+    }
+  } else {
+    playTrackAtIndex(currentIndex > 0 ? currentIndex - 1 : 0);
+  }
+}
+
+function syncShuffleModeButtons() {
+  const deckBtn = document.getElementById('jbDeckBtn');
+  const diceBtn = document.getElementById('jbDiceBtn');
+  const reshuffleBtn = document.getElementById('jbReshuffleBtn');
+  if (!deckBtn || !diceBtn) return;
+
+  const isDeck = (shuffleMode === 'deck');
+  const isDice = (shuffleMode === 'dice');
+
+  deckBtn.textContent = isDeck ? '🃏 피셔 덱 셔플: 켜짐' : '🃏 피셔 덱 셔플: 꺼짐';
+  deckBtn.classList.toggle('active-mode', isDeck);
+
+  diceBtn.textContent = isDice ? '🎲 주사위 랜덤(무저장): 켜짐' : '🎲 주사위 랜덤(무저장): 꺼짐';
+  diceBtn.classList.toggle('active-mode', isDice);
+
+  if (reshuffleBtn) {
+    reshuffleBtn.style.opacity = isDeck ? '1' : '0.55';
+  }
+  const qEl = document.getElementById('jbQueuePos');
+  if (qEl) qEl.textContent = formatQueueStatusText();
+}
+
+function toggleDeckShuffle() {
+  if (shuffleMode === 'deck') {
+    shuffleMode = 'seq';
+    syncShuffleModeButtons();
+  } else {
+    shuffleMode = 'deck';
+    const targetIdx = isFilterActive ? filterDeck[filterDeckPos] : mainDeck[mainDeckPos];
+    syncShuffleModeButtons();
+    if (hasStartedPlayback && targetIdx !== undefined) {
+      playTrackAtIndex(targetIdx);
+    }
+  }
+}
+
+function toggleDiceShuffle() {
+  if (shuffleMode === 'dice') {
+    shuffleMode = 'seq';
+    syncShuffleModeButtons();
+  } else {
+    shuffleMode = 'dice';
+    syncShuffleModeButtons();
+    if (currentFiltered.length) {
+      const randIdx = Math.floor(Math.random() * currentFiltered.length);
+      playTrackAtIndex(randIdx);
+    }
+  }
+}
+
+function toggleTheaterMode() {
+  const panel = document.getElementById('jukeboxPanel');
+  const tBtn = document.getElementById('jbTheaterBtn');
+  const fBtn = document.getElementById('jbFullscreenBtn');
+
+  panel.classList.remove('fullscreen-mode');
+  fBtn.classList.remove('active-mode');
+  fBtn.textContent = '⛶ 꽉 찬 전체화면 (연속재생 유지)';
+
+  const isTheater = panel.classList.toggle('theater-mode');
+  tBtn.classList.toggle('active-mode', isTheater);
+  tBtn.textContent = isTheater ? '📺 기본 크기로 줄이기' : '📺 크게 보기 (극장 모드)';
+  if (isTheater) {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+}
+
+function toggleFullscreenMode() {
+  const panel = document.getElementById('jukeboxPanel');
+  const fBtn = document.getElementById('jbFullscreenBtn');
+  const tBtn = document.getElementById('jbTheaterBtn');
+
+  panel.classList.remove('theater-mode');
+  tBtn.classList.remove('active-mode');
+  tBtn.textContent = '📺 크게 보기 (극장 모드)';
+
+  const isFs = panel.classList.toggle('fullscreen-mode');
+  fBtn.classList.toggle('active-mode', isFs);
+  fBtn.textContent = isFs ? '✕ 전체화면 닫기 (목록 보기)' : '⛶ 꽉 찬 전체화면 (연속재생 유지)';
+
+  if (isFs) {
+    if (panel.requestFullscreen) {
+      panel.requestFullscreen().catch(() => {});
+    } else if (panel.webkitRequestFullscreen) {
+      panel.webkitRequestFullscreen();
+    }
+  } else {
+    if (document.fullscreenElement && document.exitFullscreen) {
+      document.exitFullscreen().catch(() => {});
+    }
+  }
+}
+
+document.addEventListener('fullscreenchange', () => {
+  const panel = document.getElementById('jukeboxPanel');
+  const fBtn = document.getElementById('jbFullscreenBtn');
+  if (panel && fBtn && !document.fullscreenElement && panel.classList.contains('fullscreen-mode')) {
+    panel.classList.remove('fullscreen-mode');
+    fBtn.classList.remove('active-mode');
+    fBtn.textContent = '⛶ 꽉 찬 전체화면 (연속재생 유지)';
+  }
+});
+
+function scrollToCurrentPlaying() {
+  const panel = document.getElementById('jukeboxPanel');
+  if (panel && panel.classList.contains('fullscreen-mode')) {
+    toggleFullscreenMode();
+  }
+  if (currentIndex < 0) return;
+  if (renderedCount <= currentIndex) {
+    appendNextTableBatch(currentIndex - renderedCount + 100);
+  }
+  const row = document.getElementById('vid-row-' + currentVideoId);
+  if (row) {
+    row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+}
+
+function build50QueueIds(startVideoId) {
+  if (!currentFiltered.length) return [];
+  const ids = [];
+  if (shuffleMode === 'deck') {
+    const deck = isFilterActive ? filterDeck : mainDeck;
+    let startPos = isFilterActive ? filterDeckPos : mainDeckPos;
+    if (startVideoId) {
+      const rowIdx = currentFiltered.findIndex(r => r[1] === startVideoId);
+      if (rowIdx !== -1) {
+        const foundPos = deck.indexOf(rowIdx);
+        if (foundPos !== -1) startPos = foundPos;
+      }
+    }
+    for (let i = 0; i < deck.length && ids.length < 50; i++) {
+      const rIdx = deck[(startPos + i) % deck.length];
+      if (currentFiltered[rIdx]) ids.push(currentFiltered[rIdx][1]);
+    }
+  } else if (shuffleMode === 'dice') {
+    const used = new Set();
+    if (startVideoId) {
+      used.add(startVideoId);
+      ids.push(startVideoId);
+    }
+    const maxTarget = Math.min(50, currentFiltered.length);
+    let guard = 0;
+    while (ids.length < maxTarget && guard < 500) {
+      guard++;
+      const rIdx = Math.floor(Math.random() * currentFiltered.length);
+      const vid = currentFiltered[rIdx][1];
+      if (!used.has(vid)) {
+        used.add(vid);
+        ids.push(vid);
+      }
+    }
+  } else {
+    let startIdx = currentIndex >= 0 ? currentIndex : 0;
+    if (startVideoId) {
+      const found = currentFiltered.findIndex(r => r[1] === startVideoId);
+      if (found !== -1) startIdx = found;
+    }
+    for (let i = 0; i < currentFiltered.length && ids.length < 50; i++) {
+      ids.push(currentFiltered[(startIdx + i) % currentFiltered.length][1]);
+    }
+  }
+  return ids;
+}
+
+function openYouTubeQueueStartingAt(startVid) {
+  const ids = build50QueueIds(startVid);
+  if (!ids.length) return;
+  const url = 'https://www.youtube.com/watch_videos?video_ids=' + ids.join(',');
+  window.open(url, '_blank', 'noopener');
+}
+
+function openYouTube50Queue() {
+  const startVid = currentVideoId || (shuffleMode !== 'seq' ? '' : (currentFiltered[0] ? currentFiltered[0][1] : ''));
+  const ids = build50QueueIds(startVid);
+  if (!ids.length) return;
+  const url = 'https://www.youtube.com/watch_videos?video_ids=' + ids.join(',');
+  window.open(url, '_blank', 'noopener');
+}
+
+function setupMediaSession(r) {
+  if (!('mediaSession' in navigator)) return;
+  try {
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: r[2],
+      artist: r[3],
+      album: 'YouTube 100M+ Music Videos',
+      artwork: [
+        { src: `https://i.ytimg.com/vi/${r[1]}/mqdefault.jpg`, sizes: '320x180', type: 'image/jpeg' },
+        { src: `https://i.ytimg.com/vi/${r[1]}/hqdefault.jpg`, sizes: '480x360', type: 'image/jpeg' }
+      ]
+    });
+    navigator.mediaSession.setActionHandler('play', () => { if (ytPlayer) ytPlayer.playVideo(); });
+    navigator.mediaSession.setActionHandler('pause', () => { if (ytPlayer) ytPlayer.pauseVideo(); });
+    navigator.mediaSession.setActionHandler('previoustrack', () => playPrevTrack());
+    navigator.mediaSession.setActionHandler('nexttrack', () => playNextTrack(false));
+  } catch (e) {}
+}
+
+function updateMediaSessionState(state) {
+  if ('mediaSession' in navigator) {
+    try { navigator.mediaSession.playbackState = state; } catch (e) {}
+  }
+}
+
+// ================= ULTRA-LIGHT PROGRESSIVE TABLE ENGINE =================
+let renderedCount = 0;
+let showThumbGlobal = false;
+let activeRegionGroupFilter = 'all';
+
+function switchRegionGroupTab(rg) {
+  activeRegionGroupFilter = rg || 'all';
+  document.querySelectorAll('.nav-row-regions a').forEach(a => a.classList.remove('active'));
+  const target = document.getElementById('nav-tab-' + activeRegionGroupFilter);
+  if (target) target.classList.add('active');
+  applyFiltersAndRender(false);
+}
+
+function buildRowHtml(r, showThumb, displayRank) {
+  const vid = r[1];
+  const views = r[5];
+  const vCls = views >= 1000000000 ? 'views-billion' : 'views-strong';
+  const activeCls = (vid === currentVideoId) ? ' class="now-playing"' : '';
+  const thumbTd = showThumb
+    ? `<td><img class="thumb-img" style="cursor:pointer" onclick="playByVideoId('${vid}')" loading="lazy" decoding="async" src="https://i.ytimg.com/vi/${vid}/mqdefault.jpg" alt=""></td>`
+    : '';
+  const catLabel = CAT_MAP[r[10]] ? `${r[10]} (${CAT_MAP[r[10]]})` : r[10];
+  const rg = r[14] || 'other';
+  const sr = r[15] || rg;
+  const regLabel = SUB_REG_MAP[sr] || sr;
+  const srcHtml = r[13] > 0
+    ? `<a class="src-link-btn" href="video_sources.html?v=${vid}" target="_blank" title="클릭하여 수집 출처 ${r[13]}곳 보기">🔗 ${r[13]}곳</a>`
+    : '-';
+
+  return `<tr id="vid-row-${vid}"${activeCls}>` +
+    `<td class="num rank-cell">${nf.format(displayRank)}</td>` +
+    thumbTd +
+    `<td style="white-space:nowrap">` +
+      `<button class="play-inline-btn" onclick="playByVideoId('${vid}')" title="상단 주크박스에서 즉시 연속 재생">▶ 재생</button>` +
+      `<a class="yt-open-btn" href="https://www.youtube.com/watch?v=${vid}" onclick="openYouTubeQueueStartingAt('${vid}'); return false;" aria-label="이 곡부터 50곡 연속 재생 대기열로 유튜브 새 탭에서 열기" title="이 곡부터 50곡 연속 재생 대기열로 유튜브 새 탭에서 열기"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>` +
+    `</td>` +
+    `<td class="title-main" onclick="playByVideoId('${vid}')" title="클릭하면 상단 주크박스에서 즉시 재생됩니다">${esc(r[2])}</td>` +
+    `<td><a style="color:var(--muted)" href="https://www.youtube.com/channel/${r[4]}" target="_blank" rel="noopener">${esc(r[3])}</a></td>` +
+    `<td><span class="badge b-reg-${rg}">${esc(regLabel)}</span></td>` +
+    `<td class="num ${vCls}">${nf.format(views)}<span class="kor-unit">${fmtKorEok(views)}</span></td>` +
+    `<td class="num">${nf.format(r[6])}</td>` +
+    `<td class="num">${nf.format(r[7])}</td>` +
+    `<td style="white-space:nowrap">${r[8]}</td>` +
+    `<td class="num">${fmtDur(r[9])}</td>` +
+    `<td style="white-space:nowrap">${esc(catLabel)}</td>` +
+    `<td><span class="badge b-${r[11]}">${r[11]}</span></td>` +
+    `<td class="num" style="color:var(--muted)">${r[12] ? nf.format(r[12]) : '-'}</td>` +
+    `<td class="num">${srcHtml}</td>` +
+    `</tr>`;
+}
+
+function updateStatusText() {
+  const total = currentFiltered.length;
+  const sentinel = document.getElementById('loadMoreSentinel');
+  if (total === 0) {
+    const tb = document.getElementById('tableBody');
+    if (tb) {
+      tb.innerHTML = '<tr><td colspan="15" style="text-align:center;padding:24px;color:var(--muted);">조건에 일치하는 영상이 없습니다 (0개).</td></tr>';
+    }
+    if (sentinel) sentinel.style.display = 'none';
+    return;
+  }
+  if (sentinel) {
+    sentinel.style.display = (renderedCount >= total) ? 'none' : 'block';
+  }
+}
+
+function appendNextTableBatch(batchSize) {
+  const total = currentFiltered.length;
+  if (renderedCount >= total) return;
+  const end = Math.min(renderedCount + batchSize, total);
+  const parts = new Array(end - renderedCount);
+  for (let i = renderedCount; i < end; i++) {
+    parts[i - renderedCount] = buildRowHtml(currentFiltered[i], showThumbGlobal, i + 1);
+  }
+  document.getElementById('tableBody').insertAdjacentHTML('beforeend', parts.join(''));
+  renderedCount = end;
+  if (currentVideoId) highlightPlayingRow(currentVideoId);
+  updateStatusText();
+}
+
+function renderAllRemainingRows() {
+  const total = currentFiltered.length;
+  if (renderedCount >= total) return;
+  const CHUNK = 1500;
+  function step() {
+    if (renderedCount < currentFiltered.length) {
+      appendNextTableBatch(CHUNK);
+      if (renderedCount < currentFiltered.length) {
+        requestAnimationFrame(step);
+      }
+    }
+  }
+  step();
+}
+
+function syncSortHeaderIndicators(sortKey) {
+  const parts = String(sortKey || 'views_desc').split('_');
+  const activeCol = parts[0];
+  const activeDir = parts[1] || 'desc';
+  document.querySelectorAll('thead th.sortable').forEach(th => {
+    const col = th.getAttribute('data-sort');
+    const arrow = th.querySelector('.sort-arrow');
+    if (col === activeCol) {
+      th.classList.add('sort-active');
+      if (arrow) arrow.textContent = activeDir === 'asc' ? '▲' : '▼';
+    } else {
+      th.classList.remove('sort-active');
+      if (arrow) arrow.textContent = '⇅';
+    }
+  });
+}
+
+function toggleColumnSort(col) {
+  const sortEl = document.getElementById('sortSelect');
+  const cur = sortEl ? sortEl.value : 'views_desc';
+  const next = (cur === col + '_desc') ? (col + '_asc') : (col + '_desc');
+  if (sortEl) sortEl.value = next;
+  applyFiltersAndRender(false);
+}
+
+function applyFiltersAndRender(isInitialSync) {
+  const searchEl = document.getElementById('searchInput');
+  const subEl = document.getElementById('subtypeFilter');
+  const subRegEl = document.getElementById('subRegionFilter');
+  const tierEl = document.getElementById('tierFilter');
+  const sortEl = document.getElementById('sortSelect');
+  const thumbEl = document.getElementById('thumbToggle');
+
+  const q = searchEl ? searchEl.value.trim().toLowerCase() : '';
+  const sub = subEl ? subEl.value : '';
+  const subReg = subRegEl ? subRegEl.value : '';
+  const minV = Number(tierEl ? (tierEl.value || 0) : 0);
+  const sortKey = sortEl ? sortEl.value : 'views_desc';
+  showThumbGlobal = thumbEl ? thumbEl.checked : false;
+  syncSortHeaderIndicators(sortKey);
+
+  const thEl = document.getElementById('thumbHeader');
+  if (thEl) thEl.style.display = showThumbGlobal ? '' : 'none';
+
+  let list = RAW_ROWS.filter(r => {
+    if (activeRegionGroupFilter !== 'all' && r[14] !== activeRegionGroupFilter) return false;
+    if (sub && r[11] !== sub) return false;
+    if (subReg && r[15] !== subReg) return false;
+    if (minV > 0 && r[5] < minV) return false;
+    if (q) {
+      const hay = (r[1] + ' ' + r[2] + ' ' + r[3] + ' ' + (SUB_REG_MAP[r[15]] || '')).toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  const cmpAscPos = (va, vb) => (!va && !vb) ? 0 : !va ? 1 : !vb ? -1 : va - vb;
+  list = list.slice();
+  if (sortKey === 'views_desc') list.sort((a,b) => b[5] - a[5]);
+  else if (sortKey === 'views_asc') list.sort((a,b) => cmpAscPos(a[5], b[5]));
+  else if (sortKey === 'likes_desc') list.sort((a,b) => b[6] - a[6]);
+  else if (sortKey === 'likes_asc') list.sort((a,b) => cmpAscPos(a[6], b[6]));
+  else if (sortKey === 'comments_desc') list.sort((a,b) => b[7] - a[7]);
+  else if (sortKey === 'comments_asc') list.sort((a,b) => cmpAscPos(a[7], b[7]));
+  else if (sortKey === 'pub_desc') list.sort((a,b) => (!a[8] && !b[8]) ? 0 : !a[8] ? 1 : !b[8] ? -1 : b[8].localeCompare(a[8]));
+  else if (sortKey === 'pub_asc') list.sort((a,b) => (!a[8] && !b[8]) ? 0 : !a[8] ? 1 : !b[8] ? -1 : a[8].localeCompare(b[8]));
+  else if (sortKey === 'dur_desc') list.sort((a,b) => b[9] - a[9]);
+  else if (sortKey === 'dur_asc') list.sort((a,b) => cmpAscPos(a[9], b[9]));
+  else if (sortKey === 'seed_desc') list.sort((a,b) => b[12] - a[12]);
+  else if (sortKey === 'seed_asc') list.sort((a,b) => cmpAscPos(a[12], b[12]));
+
+  currentFiltered = list;
+  isFilterActive = Boolean(activeRegionGroupFilter !== 'all' || q || sub || subReg || minV > 0 || sortKey !== 'views_desc');
+  if (isFilterActive) {
+    filterDeck = buildFisherYatesDeck(currentFiltered.length);
+    filterDeckPos = 0;
+  }
+  if (currentVideoId) {
+    currentIndex = currentFiltered.findIndex(r => r[1] === currentVideoId);
+  }
+  const qPosEl = document.getElementById('jbQueuePos');
+  if (qPosEl) qPosEl.textContent = formatQueueStatusText();
+
+  document.getElementById('tableBody').innerHTML = '';
+  renderedCount = 0;
+  lastHighlightedEl = null;
+
+  appendNextTableBatch(250);
+  if (currentFiltered.length === 0) updateStatusText();
+}
+
+function jumpToRow(rankNum) {
+  if (!currentFiltered.length) return;
+  const targetIdx = Math.min(Math.max(0, rankNum - 1), currentFiltered.length - 1);
+  if (renderedCount <= targetIdx) {
+    appendNextTableBatch(targetIdx - renderedCount + 50);
+  }
+  const rows = document.querySelectorAll('#tableBody tr');
+  if (!rows.length) return;
+  const el = rows[Math.min(targetIdx, rows.length - 1)];
+  el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  el.style.outline = '2px solid var(--accent)';
+  setTimeout(() => { if (el) el.style.outline = ''; }, 1800);
+}
+
+function initTableObserverAndListeners() {
+  if ('IntersectionObserver' in window) {
+    const sentinel = document.getElementById('loadMoreSentinel');
+    if (sentinel) {
+      const io = new IntersectionObserver((entries) => {
+        if (entries[0] && entries[0].isIntersecting) {
+          appendNextTableBatch(300);
+        }
+      }, { rootMargin: '600px' });
+      io.observe(sentinel);
+    }
+  }
+  let debounceTimer = null;
+  const searchEl = document.getElementById('searchInput');
+  if (searchEl) {
+    searchEl.addEventListener('input', () => {
+      clearTimeout(debounceTimer);
+      debounceTimer = setTimeout(() => applyFiltersAndRender(false), 120);
+    });
+  }
+  ['subtypeFilter', 'subRegionFilter', 'tierFilter', 'sortSelect'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener('change', () => applyFiltersAndRender(false));
+  });
+  const thumbEl = document.getElementById('thumbToggle');
+  if (thumbEl) thumbEl.addEventListener('change', () => applyFiltersAndRender(true));
+}
+
+function loadYouTubeIframeApiScript() {
+  if (window.YT && window.YT.Player) {
+    initYouTubePlayerInstance();
+    return;
+  }
+  if (document.getElementById('yt-iframe-api-script')) return;
+  const tag = document.createElement('script');
+  tag.id = 'yt-iframe-api-script';
+  tag.src = 'https://www.youtube.com/iframe_api';
+  tag.async = true;
+  document.head.appendChild(tag);
+}
+
+
+RAW_ROWS = INITIAL_ROWS;
+currentFiltered = RAW_ROWS;
+PAGE_STORAGE_KEY = 'utubeinfo_fy_deck_v1_region_tr';
+
+initTableObserverAndListeners();
+cueInitialDeckTrack(false);
+applyFiltersAndRender(true);
+loadYouTubeIframeApiScript();
+</script>
+</body>
+</html>
