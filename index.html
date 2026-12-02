@@ -1993,19 +1993,27 @@ function applySelectedRegions(fromHash) {
   if (includeOfficial && includeNonOfficial) modePrefix = '[공식 MV + 공식 MV 외 전체] ';
   else if (!includeOfficial && includeNonOfficial) modePrefix = '[공식 MV 외] ';
 
+  const titleEl = document.getElementById('activeTabTitle');
   if (tabKey === 'none') {
-    document.getElementById('activeTabTitle').textContent = `${modePrefix}선택된 언어권 없음 (0곡)`;
+    titleEl.textContent = `${modePrefix}선택된 언어권 없음 (0곡)`;
+    titleEl.removeAttribute('title');
     document.getElementById('activeTabSubtitle').textContent = '상단에서 원하는 언어권을 체크하세요.';
     PAGE_STORAGE_KEY = TAB_META.all.storage_key;
   } else if (tabKey === 'multi') {
-    const labels = ALL_REGION_KEYS.filter(k => selectedRegions.has(k)).map(k => (TAB_META[k] ? TAB_META[k].title.replace(/\s*\([^)]*\)$/, '') : k));
-    document.getElementById('activeTabTitle').textContent = `${modePrefix}${labels.join(' + ')} (${nf.format(rows.length)}곡)`;
+    const checkedKeys = ALL_REGION_KEYS
+      .filter(k => selectedRegions.has(k))
+      .sort((a, b) => (TAB_ROWS[b] || []).length - (TAB_ROWS[a] || []).length);
+    const flags = checkedKeys.map(k => (SUB_REG_MAP[k] ? SUB_REG_MAP[k].split(' ')[0] : k));
+    const fullNames = checkedKeys.map(k => (SUB_REG_MAP[k] || k));
+    titleEl.textContent = `${modePrefix}${flags.join(' ')} (${nf.format(rows.length)}곡)`;
+    titleEl.title = fullNames.join(' + ');
     document.getElementById('activeTabSubtitle').textContent = TAB_META.all.subtitle;
     PAGE_STORAGE_KEY = TAB_META.all.storage_key;
   } else {
     const meta = TAB_META[tabKey] || TAB_META.all;
     const baseTitle = meta.title.replace(/\s*\([^)]*\)$/, '');
-    document.getElementById('activeTabTitle').textContent = `${modePrefix}${baseTitle} (${nf.format(rows.length)}곡)`;
+    titleEl.textContent = `${modePrefix}${baseTitle} (${nf.format(rows.length)}곡)`;
+    titleEl.removeAttribute('title');
     document.getElementById('activeTabSubtitle').textContent = meta.subtitle;
     PAGE_STORAGE_KEY = meta.storage_key;
   }
